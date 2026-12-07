@@ -329,8 +329,11 @@
    "slug": "fritz-overbeck",
    "name": "Fritz Overbeck",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T11:45:49Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T11:45:49Z",
+   "done_at": "2026-12-07T12:04:23Z",
+   "lots": 11,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); nur 11 belegte Lose (8 Zuschläge): Stahl 5, Van Ham 4, Ketterer 1, Dorotheum 1. Offen: Stahl-Künstlerseite /en/artist/1168-fritz-overbeck, Van-Ham-Künstlerseite und Lempertz-Künstlerverzeichnis PROVENANCE_REQUIRED; Grisebach Juni 2021 „Buchweizenfeld I“/„Abend am Moorkanal II“, Lempertz 12/2021 „Im Schluh“ (Los 108), Karl & Faber 06/2022 „Studie mit Buschsilhouette“ nur über art.salon – Neuversuch lohnt"
   },
   {
    "slug": "carl-vinnen",

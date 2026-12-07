@@ -1,0 +1,508 @@
+{
+ "slug": "fritz-overbeck",
+ "name": "Fritz Overbeck",
+ "status": "published",
+ "region": "moor",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1869-09-15",
+  "place": "Bremen",
+  "text": "15. September 1869 Bremen"
+ },
+ "death": {
+  "date": "1909-06",
+  "place": "Bröcken bei Vegesack (Bremen)",
+  "text": "Juni 1909 Bröcken bei Vegesack (Bremen)"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Fritz_Overbeck_(Maler)",
+  "https://d-nb.info/gnd/118590979",
+  "https://www.deutsche-biographie.de/118590979.html"
+ ],
+ "sort_name": "Overbeck",
+ "split_year": 2024,
+ "ort": "Worpswede",
+ "list_line": "Worpsweder Landschaftsmaler · Bilder meist {q1_all}–{q3_all} €",
+ "lead": "Landschaftsmaler aus Bremen, der zu den ersten Malern der Künstlerkolonie Worpswede gehörte. Er malte Moor, Birken, Kanäle und große Wolkenhimmel, später auch Dünen und Meer. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Kunstakademie Düsseldorf 1889–1893, unter anderem bei Peter Janssen und Eugen Dücker; Radieren bei Paul Vorberg"
+  ],
+  [
+   "Kreis",
+   "Worpsweder Maler um Otto Modersohn, Fritz Mackensen und Hans am Ende; 1895 Ausstellung im Münchner Glaspalast"
+  ],
+  [
+   "Wirkungsorte",
+   "Worpswede 1894–1905, danach Bröcken bei Vegesack (Bremen)"
+  ],
+  [
+   "Hauptmotive",
+   "Moorlandschaften, Birken, Kanäle und Wolkenhimmel; ab 1903 auch Dünen und Meer nach Studien auf Sylt"
+  ],
+  [
+   "Werkverzeichnis",
+   "Archiv des Overbeck-Museums in Bremen-Vegesack; Werkverzeichnis im Katalog „Ich bin nicht sentimental“ (2009) laut Stahl"
+  ]
+ ],
+ "marktwert": "Bilder meist {q1_all}–{q3_all} € Zuschlag, bis {max_hammer} €; Ölstudien auf Karton 3.500–5.000 €",
+ "absatzmarkt": "Hamburg (Stahl)",
+ "headline": "Bilder meist {q1_all}–{q3_all} €, Spitze {max_hammer} €; Ölstudien 3.500–5.000 €",
+ "kurz": "Für {period} ließen sich nur {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Die {n_paint} verkauften Bilder, Leinwände wie Ölstudien auf Karton, brachten {min_all} bis {max_hammer} €, im Median {med_all} €. Den höchsten Zuschlag erzielte „{max_title}“ (1903, {max_size}) bei {max_house} {max_year}, bei einem Startpreis von 9.000 €. Einige Ergebnisse anderer Häuser ließen sich nicht prüfen; die Zahlen beruhen daher auf wenigen Losen.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“ (1903), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} verkauften Bilder, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "3.500–5.000 €",
+   "Zuschlag für Ölstudien auf Karton bei Stahl und Van Ham, 2024–2025"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Bei Overbeck zählt vor allem, ob es ein ausgeführtes Bild auf Leinwand oder eine Ölstudie auf Karton ist. Die vier verkauften Ölstudien brachten 3.500 bis 5.000 €, etwa „Rotes Haus mit Birken“ (45 × 59 cm) bei Van Ham 2024 mit 5.000 € und „Große Wolke über dem Heidehügel“ (45,5 × 65 cm) bei Stahl 2025 mit rund 4.800 €.",
+   "Bilder auf Leinwand lagen höher, schwanken aber stark. „{max_title}“ (1903, {max_size}) brachte bei Stahl im September 2025 rund {max_hammer} €, mehr als das Doppelte des Startpreises von 9.000 €. „Callmeyers Haus“ (1904, 62,5 × 93 cm) erzielte bei Ketterer im Dezember 2025 rund 11.000 € bei einer Schätzung von 15.000 €. „Im Teufelsmoor“ (1903, 49 × 71,5 cm) kam bei Stahl 2021 auf rund 7.000 €, das Bild mit Figuren „Badende Kinder in Aschersleben“ (1907, 90,5 × 71,5 cm) 2025 auf rund 4.500 €, den Startpreis.",
+   "Stahl nennt statt Schätzungen Startpreise; die Zuschläge dort lagen am Startpreis oder darüber. Bei Van Ham blieben beide verkauften Studien unter der unteren Schätzung. Die Ölstudie „Atelier mit Sandkuhle und Kirche“ (Schätzung 8.000–12.000 €) blieb dort 2021 ohne Ergebnis, eine Kohlezeichnung (Schätzung 300–500 €) fand 2022 keinen Käufer.",
+   "Radierungen erschienen in Mappen und sind Auflagenblätter. Ein Zuschlag ließ sich seit 2021 nicht belegen; im Dorotheum stand „Die Windmühle“ (1893) 2022 mit 140 € Startpreis ohne Ergebnis."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld: bei Stahl 22 % zuzüglich Umsatzsteuer auf das Aufgeld, zusammen 26,18 % (bei Live-Geboten über Online-Plattformen 3 % mehr), bei Van Ham 32 %. Stahl und Ketterer veröffentlichen nur Preise mit Aufgeld; die Zuschläge sind daraus zurückgerechnet und geschätzt. Bei Ketterer ergibt der Satz von 29 % (Dezember 2025) einen runden Zuschlag, ist aber nicht geprüft."
+ },
+ "absatz": {
+  "text": [
+   "Der belegte Markt liegt in Norddeutschland. {house1} in Hamburg brachte {n_house1} der {n_lots} Lose, alle mit Zuschlag, darunter den höchsten. 2025 hatte Stahl Overbeck in drei Auktionen im Angebot.",
+   "Van Ham in Köln bot {n_house2} Werke an und verkaufte zwei Ölstudien. Ketterer in München verkaufte im Dezember 2025 ein Leinwandbild für rund 11.000 €. Auch Grisebach, Lempertz und Karl & Faber boten seit 2021 Werke von Overbeck an; ihre Ergebnisse ließen sich aber nicht auf einer Seite des Hauses prüfen."
+  ],
+  "liquiditaet": "Mittel. Von den belegten Losen fanden {sold_rate} einen Käufer: bei Stahl alle, bei Van Ham zwei von vier. Es kommen wenige Werke zur Auktion, die Quote beruht daher auf wenigen Fällen."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur und Tagesdatum",
+    "Ausgeführte Bilder sind meist „F. Overbeck“ signiert, unten links oder rechts, bei Worpsweder Bildern teils mit Ortsangabe „F. Overbeck. Worpswede“ („Stürmischer Tag“, 1900, Kunsthalle Bremen). Ölstudien sind oft unsigniert und tragen nur ein Tagesdatum wie „10/8“ (Van Ham 2024)."
+   ],
+   [
+    "Nachlassstempel",
+    "Studien aus dem Nachlass tragen auf der Rückseite den Stempel „Fritz Overbeck, Worpswede, 1869-1909, Nachlass“, so eine Ölstudie (2021) und eine Kohlezeichnung (2022) bei Van Ham."
+   ],
+   [
+    "Archiv und Nummern",
+    "Das Overbeck-Museum in Bremen-Vegesack führt ein Archiv mit Nummern aus Jahr und laufender Nummer, etwa „1903/5“ für „Im Teufelsmoor“ (Stahl 2021) und „1907/6“ für „Badende Kinder in Aschersleben“ (Stahl 2025). Daneben gibt es ein internes Verzeichnis der Familie mit W-Nummern (W 86 für „Rotes Haus mit Birken“)."
+   ],
+   [
+    "Expertisen",
+    "Ältere Bestätigungen stammen von der Enkelin Gertrud Overbeck, oft als Fotoexpertise (1994, 2003); sie gründete 1990 das Overbeck-Museum und starb 2019. Neuere Lose nennen eine Bestätigung oder Auskünfte des Museums unter Dr. Katja Pourshirazi, etwa „Graben und Weg“ (Stahl 2025, Bestätigung von 2015)."
+   ],
+   [
+    "Fritz oder Hermine",
+    "Seine Frau Hermine Overbeck-Rohte malte ähnliche Motive; nach ihrem Tod 1937 fanden sich über 200 ihrer Studien im Atelier ihres Mannes. Bei unsignierten Studien ist die Zuschreibung daher besonders wichtig. Unter „Friedrich Overbeck“ erscheinen außerdem Werke des Nazareners Johann Friedrich Overbeck (1789–1869), eines anderen Malers."
+   ],
+   [
+    "Radierung oder Unikat",
+    "Radierungen erschienen in Mappen wie „Vom Weyerberg“ (1893) und „Aus Worpswede“ (1896). Es sind Auflagenblätter, in der Platte signiert; Ölstudien und Zeichnungen sind Unikate."
+   ]
+  ],
+  "preis_drueckt": "Unsichere Zuschreibung bei unsignierten Studien, fehlende Bestätigung durch das Overbeck-Museum, Retuschen und andere Schäden.",
+  "werkverzeichnis": "Stahl zitierte 2020 ein Werkverzeichnis der Gemälde im Katalog „Fritz Overbeck. Ich bin nicht sentimental“ des Overbeck-Museums (2009). Die Familie führte ein internes Verzeichnis mit W-Nummern, das Overbeck-Museum in Bremen-Vegesack führt ein Archiv mit Nummern nach Jahr. Ältere Literatur: Gertrud Overbeck und Wolfgang Werner, „Fritz Overbeck. Gemälde, Gouachen, Zeichnungen“; Renate Damsch-Wiehager, „Fritz Overbeck“ (1991). Ein Verzeichnis der Radierungen ließ sich nicht belegen.",
+  "provenienz": "Mehrere Werke kamen über den Bremer Kunsthandel Wolfgang Werner in den Markt (Van Ham 2021, Ketterer 2025), andere über Worpsweder Galerien wie Cohrs-Zirus (Van Ham 2024). Auf Rückseiten finden sich Etiketten zeitgenössischer Händler wie Commeter in Hamburg oder Gerstenberger in Chemnitz."
+ },
+ "leben": {
+  "text": [
+   "Fritz Overbeck wurde am 15. September 1869 in Bremen geboren. Sein Vater Theodor Overbeck war technischer Direktor des Norddeutschen Lloyd. Nach dem Abitur studierte er von 1889 bis 1893 an der Kunstakademie Düsseldorf, unter anderem bei Peter Janssen und in der Landschaftsklasse von Eugen Dücker. Das Radieren lernte er 1891 bei Paul Vorberg.",
+   "1892 nahm ihn Otto Modersohn mit nach Worpswede, wo er Fritz Mackensen und Hans am Ende kennenlernte. 1894 ließ er sich dort nieder. 1895 stellten die Worpsweder in der Kunsthalle Bremen und im Münchner Glaspalast aus; diese Ausstellungen machten sie über die Region hinaus bekannt. 1897 heiratete er die Malerin Hermine Rohte und erhielt Goldmedaillen in München und Dresden.",
+   "Bis 1900 entstanden rund 60 Radierungen und etwa 110 große Ölgemälde. Seine Bilder zeigen Moor, Birken, Kanäle und Wolken; ab etwa 1898 setzte er leuchtendes Blau gegen die dunklen Farben des Moors. 1903 und 1904 malte er Studien auf Sylt.",
+   "1905 zog die Familie nach Bröcken bei Vegesack. Dort entstanden über hundert Gemälde nach Eindrücken von Sylt und aus den Alpen. Fritz Overbeck starb im Juni 1909 mit 39 Jahren an einem Schlaganfall.",
+   "1990 gründete seine Enkelin Gertrud Overbeck das Overbeck-Museum in Bremen-Vegesack und brachte einen Großteil des Nachlasses in eine Stiftung ein. Seit 2011 leitet Dr. Katja Pourshirazi das Museum."
+  ],
+  "museen": "Werke unter anderem im Overbeck-Museum in Bremen-Vegesack (Nachlass, darunter „Das letzte Bild“, 1909), in der Kunsthalle Bremen („Stürmischer Tag“, 1900), in der Neuen Pinakothek München („Im Moor“, 1902/03), im Hessischen Landesmuseum Darmstadt, im Landesmuseum Oldenburg und in der Großen Kunstschau Worpswede.",
+  "timeline": [
+   [
+    "1869",
+    "geboren in Bremen"
+   ],
+   [
+    "1889",
+    "Studium an der Kunstakademie Düsseldorf"
+   ],
+   [
+    "1892",
+    "erster Sommer in Worpswede"
+   ],
+   [
+    "1894",
+    "Niederlassung in Worpswede"
+   ],
+   [
+    "1895",
+    "Ausstellung im Münchner Glaspalast"
+   ],
+   [
+    "1897",
+    "Heirat mit Hermine Rohte, Goldmedaillen in München und Dresden"
+   ],
+   [
+    "1903",
+    "Studien auf Sylt"
+   ],
+   [
+    "1905",
+    "Umzug nach Bröcken bei Vegesack"
+   ],
+   [
+    "1909",
+    "gestorben in Bröcken"
+   ],
+   [
+    "1990",
+    "Gründung des Overbeck-Museums"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Ölstudien auf Karton",
+   "d": "Kleinere Studien nach der Natur, oft unsigniert, mit Tagesdatum oder Nachlassstempel.",
+   "bsp": "3.500–5.000 € (2024–2025)"
+  },
+  {
+   "t": "Worpsweder Landschaften auf Leinwand",
+   "d": "Moor, Birken, Kanäle und Wolkenhimmel der Jahre um 1900.",
+   "bsp": "rund 7.000 € bis {max_hammer} €"
+  },
+  {
+   "t": "Späte Bilder aus Bröcken",
+   "d": "Ab 1905 Dünen und Meer nach Eindrücken von Sylt, Alpenmotive, auch Bilder mit Figuren wie „Badende Kinder in Aschersleben“ (1907).",
+   "bsp": "„Badende Kinder“: rund 4.500 €"
+  },
+  {
+   "t": "Radierungen",
+   "d": "Rund 60 Blätter bis 1900, erschienen in Mappen wie „Vom Weyerberg“ (1893) und „Aus Worpswede“ (1896).",
+   "bsp": "kein belegter Zuschlag seit 2021"
+  },
+  {
+   "t": "Zeichnungen",
+   "d": "Kohle- und Bleistiftstudien, teils mit Nachlassstempel.",
+   "bsp": "Schätzung 300–500 €, 2022 unverkauft"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Fritz Overbeck wert?",
+   "a": "Seit 2021 brachten {n_paint} Bilder {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Ölstudien auf Karton lagen bei 3.500 bis 5.000 €, Leinwände bei rund 4.500 bis {max_hammer} €. Dazu kommt das Aufgeld, bei Stahl 26,18 %, bei Van Ham 32 %."
+  },
+  {
+   "q": "Wo wird Overbeck versteigert?",
+   "a": "Die meisten belegten Lose kamen von {house1} in Hamburg ({n_house1} von {n_lots}), alle mit Zuschlag. Van Ham in Köln und Ketterer in München verkauften einzelne Werke. Das Overbeck-Museum in Bremen-Vegesack unterstützt Auktionshäuser bei Bestätigung und Datierung."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Ausgeführte Bilder sind meist „F. Overbeck“ signiert. Studien sind oft unsigniert und tragen ein Tagesdatum oder auf der Rückseite den Nachlassstempel. Wichtig ist eine Bestätigung des Overbeck-Museums oder eine ältere Expertise von Gertrud Overbeck; viele Werke sind im Archiv des Museums mit Nummer verzeichnet."
+  },
+  {
+   "q": "Ist das Bild von Fritz oder von Hermine Overbeck?",
+   "a": "Hermine Overbeck-Rohte, seine Frau, malte ähnliche Motive, und über 200 ihrer Studien lagen nach ihrem Tod im Atelier ihres Mannes. Bei unsignierten Studien sollte das Overbeck-Museum die Zuschreibung prüfen. Der Nazarener Friedrich Overbeck (1789–1869) ist ein anderer Maler."
+  },
+  {
+   "q": "Was sind Radierungen von Overbeck wert?",
+   "a": "Overbeck schuf bis 1900 rund 60 Radierungen, die in Mappen erschienen. Seit 2021 ließ sich kein Zuschlag belegen; im Dorotheum stand „Die Windmühle“ 2022 mit 140 € Startpreis ohne Ergebnis."
+  }
+ ],
+ "methodik_extra": "Stahl zeigt auf den Losseiten nur den Erlös mit Aufgeld (22 % zuzüglich Umsatzsteuer = 26,18 %, auf volle hundert Euro gerundet); die Zuschläge sind daraus zurückgerechnet und geschätzt, die Gegenprobe ergibt jeweils wieder den veröffentlichten Erlös. Stahl nennt Startpreise statt Schätzungen; sie stehen in der Spalte Schätzung. Die Stahl-Auktion vom 23./24. Mai 2025 ist auf den 24. Mai datiert. Ketterer: Preis mit Aufgeld ÷ 1,29 (Satz nicht geprüft). Van Ham: 32 % laut Losseiten; „Rotes Haus mit Birken“ zeigt den Zuschlag direkt (unter Vorbehalt erteilt, Los als verkauft gemeldet); Daten der Van-Ham-Lose über veryimportantlot.com. Die Künstlerseiten von Stahl und Van Ham und das Lempertz-Künstlerverzeichnis waren nicht abrufbar; es fehlen daher vermutlich Lose. Nicht aufgenommen: Grisebach Juni 2021 („Buchweizenfeld I“, „Abend am Moorkanal II“), Lempertz Dezember 2021 („Im Schluh“) und Karl & Faber Juni 2022 („Studie mit Buschsilhouette“), deren Ergebnisse nur aus Übersichten Dritter bekannt sind; Lose kleinerer Häuser ohne belegtes Datum; Werke von Hermine Overbeck-Rohte und Friedrich Overbeck.",
+ "quellen": [
+  {
+   "t": "Auktionshaus Stahl, Los 299 „Im Teufelsmoor“ (8.5.2021)",
+   "u": "https://auktionshaus-stahl.de/en/article/100959-fritz-overbeck-in-the-moor"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 8. Mai 2021 Kunst und Antiquitäten",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/155-8-may-2021-art-and-antiques/10"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 543 „Graben und Weg“ (März 2025)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/110530-fritz-overbeck-ditch-and-path"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 504 „Badende Kinder“ (Mai 2025)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/111263-fritz-overbeck-bathing-children"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 479 „Große Wolke über dem Heidehügel“ (September 2025)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/112242-fritz-overbeck-large-cloud-over-the-heath"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 480 „Die Pappel – Ein Sommerwind“ (September 2025)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/112241-fritz-overbeck-the-poplar-a-summer-brise"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 165 „Sommerliche Felder“ (2020, Werkverzeichnis-Hinweis)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/97902-fritz-overbeck-landscape"
+  },
+  {
+   "t": "veryimportantlot.com, Stahl Los 504 (Startpreis, Archiv-Nr. 1907/6)",
+   "u": "https://veryimportantlot.com/en/lot/view/fritz-overbeck-bremen-1869-worpswede-1909-bad-1434741"
+  },
+  {
+   "t": "veryimportantlot.com, Stahl Los 480 (Startpreis, Datum)",
+   "u": "https://veryimportantlot.com/en/lot/view/fritz-overbeck-bremen-1869-worpswede-1909-die-1469786"
+  },
+  {
+   "t": "the-saleroom, Stahl (Aufgeldsatz)",
+   "u": "https://cdn.the-saleroom.com/en-gb/auction-catalogues/stahl/catalogue-id-stahl10025/lot-bea9b24b-42a8-4735-9ab0-a9e0010d0960"
+  },
+  {
+   "t": "Van Ham, Los 1362 „Rotes Haus mit Birken“",
+   "u": "https://auction.van-ham.com/en/fritz-overbeck-red-house-with-birches--id-69291-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1329 „Frühling im Moor“",
+   "u": "https://auction.van-ham.com/en/fritz-overbeck-spring-in-the-moor--id-76144-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1 „Atelier mit Sandkuhle und Kirche“ (Nachlassstempel)",
+   "u": "https://auction.van-ham.com/en/fritz-overbeck-atelier-mit-sandkuhle-und-kirche--id-37915-item.html"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 601, Los 125 „Callmeyers Haus“ (6.12.2025)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125001297&anummer=601"
+  },
+  {
+   "t": "Ketterer Kunst, Biografie Fritz Overbeck",
+   "u": "https://kettererkunst.com/bio/fritz-overbeck-1869.php"
+  },
+  {
+   "t": "Dorotheum, „Die Windmühle“ (20.1.2022)",
+   "u": "https://dorotheum.com/en/l/7504507"
+  },
+  {
+   "t": "Renate Wiehager: Overbeck, Fritz. In: Neue Deutsche Biographie 19 (1999)",
+   "u": "https://www.deutsche-biographie.de/118590979.html"
+  },
+  {
+   "t": "Wikipedia: Fritz Overbeck (Maler)",
+   "u": "https://de.wikipedia.org/wiki/Fritz_Overbeck_(Maler)"
+  },
+  {
+   "t": "Overbeck-Museum Bremen: Das Museum",
+   "u": "https://overbeck-museum.de/en/?p=16286"
+  },
+  {
+   "t": "Katja Pourshirazi: Eröffnungsrede „Fritz Overbeck – Das Frühwerk“, Overbeck-Museum 2019 (PDF)",
+   "u": "https://overbeck-museum.de/wp-content/uploads/2019/11/Er%C3%B6ffnungsrede-Fr%C3%BChwerk.pdf"
+  },
+  {
+   "t": "Overbeck-Museum (museum-digital): „Das letzte Bild“, 1909",
+   "u": "https://bremen.museum-digital.de/pdf/object/696.pdf?lang=en"
+  },
+  {
+   "t": "Kunsthalle Bremen, Onlinekatalog: „Stürmischer Tag“, 1900",
+   "u": "https://onlinekatalog.kunsthalle-bremen.de/werk/download-pdf?id=1925"
+  },
+  {
+   "t": "ifa-Sammlung: „Ein stiller Winkel“ (Mappe „Aus Worpswede“)",
+   "u": "https://agora.ifa.de/en/work/ein-stiller-winkel-blatt-5-aus-der-mappe-aus-worpswede-19467"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Stahl",
+   "date": "2021-05-08",
+   "sale": "351 Kunst und Antiquitäten",
+   "lot": "299",
+   "title": "Im Teufelsmoor",
+   "year": "1903",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "lw",
+   "h": 49,
+   "w": 71.5,
+   "lo": 5000,
+   "hammer": 7000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/100959-fritz-overbeck-in-the-moor",
+   "note": "Losseite Stahl (engl. Titel 'In the Moor'): Proceeds 8.800 €; Katalogseite 'Auction Catalogue 8 May 2021: Art and Antiques' bestätigt Los 299, Proceeds 8.800 €. 8.800 ÷ 1,2618 = 6.974 → ca. 7.000 € (7.000 × 1,2618 = 8.833 → 8.800). Startpreis 5.000 € (Startpreis; nur aus VIL-Suchliste 'Lot 299 Im Teufelsmoor, Auktionshaus Stahl, €5,000', VIL-Losseite nicht abrufbar). Technik laut Stahl 'oil/canvas/wood'. L. u. bez. 'F. Overbeck' und 'F. Th. O.'. Im Archiv des Overbeck-Museums Bremen als 1903/5 verzeichnet."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-12-01",
+   "sale": "Modern, Post War & Contemporary (Online)",
+   "lot": "1",
+   "title": "Atelier mit Sandkuhle und Kirche",
+   "year": "um 1896",
+   "tech": "Öl auf Karton, auf Holzrahmen montiert",
+   "medium": "karton",
+   "h": 39,
+   "w": 58,
+   "lo": 8000,
+   "hi": 12000,
+   "status": "n",
+   "url": "https://auction.van-ham.com/en/fritz-overbeck-atelier-mit-sandkuhle-und-kirche--id-37915-item.html",
+   "note": "Losseite: 'Lot closed', kein Ergebnis. VIL: kein Preis, Startpreis 8.000 €, Auktion 01.12.2021 (https://veryimportantlot.com/en/lot/view/atelier-mit-sandkuhle-und-kirche-659748). Nachlassstempel verso 'Fritz Overbeck, Worpswede, 1869-1909, Nachlass'. Im Werkverzeichnis der Ölstudien auf Karton unter W84. Dank an Dr. Katja Pourshirazi, Overbeck-Museum Bremen. Provenienz: Kunsthandel Wolfgang Werner, Bremen (Etikett); Privatsammlung Berlin."
+  },
+  {
+   "house": "Dorotheum",
+   "date": "2022-01-20",
+   "sale": "Juwelen, Kunst & Antiquitäten (online, Salzburg)",
+   "lot": "195-039565/0004",
+   "title": "Die Windmühle",
+   "year": "1893",
+   "tech": "Radierung/Aquatinta auf braunem Velin",
+   "medium": "druck",
+   "h": 17.8,
+   "w": 23.8,
+   "lo": 140,
+   "status": "n",
+   "url": "https://dorotheum.com/en/l/7504507",
+   "note": "Startpreis, keine Schätzung. Losseite: Auktion 20.01.2022 15:19 beendet, kein Ergebnis und kein Gebot angezeigt. Plattenmaß ca. 17,8 x 23,8 cm, gerahmt. In der Platte signiert u. r. 'F. Overbeck'. Stockfleckig. Lebensdaten auf der Seite: Bremen 1869–1909 Bröcken bei Vegesack. Den Auktionsnamen habe ich aus dem Englischen übersetzt ('Jewellery, Works of Art and art')."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-09-07",
+   "sale": "A1144 Modern Art",
+   "lot": "87",
+   "title": "Studienblatt mit Birke und Busch",
+   "year": "um 1893",
+   "tech": "Kohle auf Papier",
+   "medium": "papier",
+   "h": 26.5,
+   "w": 34,
+   "lo": 300,
+   "hi": 500,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/fritz-overbeck-studienblatt-mit-birke-und-busch--id-47665-item.html",
+   "note": "Losseite: 'Unsold'. Schätzung 300–500 €. Auktion A1144 und Datum über VIL (https://veryimportantlot.com/en/lot/view/fritz-overbeck-812008): '07.09.2022 18:00'. Die Vorbesichtigung steht dort widersprüchlich als '31.08.2022 – 07.10.2022'. art.salon nennt 'Sep 2022'. Verso Nachlassstempel. U. r. von fremder Hand bez. 'CK 23'. Blattmaß."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-14",
+   "sale": "A524 Fine Art",
+   "lot": "1362",
+   "title": "Rotes Haus mit Birken",
+   "tech": "Öl auf Karton, auf Karton kaschiert",
+   "medium": "karton",
+   "h": 45,
+   "w": 59,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 5000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-overbeck-red-house-with-birches--id-69291-item.html",
+   "note": "Losseite (engl. 'Red House with Birches'): 'Lot was sold', Zuschlag 5.000 € 'under reserve' (Zuschlag unter Vorbehalt), kein Preis mit Aufgeld genannt. VIL zeigt 'Sold € 5 000'. Auktion A524 und Datum 14.11.2024 über VIL (https://veryimportantlot.com/en/lot/view/fritz-overbeck-rotes-haus-mit-birkenfritz-overbec-1319929). Den deutschen Titel habe ich aus der VIL-Adresse übernommen. Nicht signiert, u. r. bez. '10/8'. Steht im internen Werkverzeichnis der Familie Overbeck unter W 209 (aktualisiert W 86). Fotoexpertise Gertrud Overbeck (Freunde der Fritz-und-Hermine-Overbeck-Stiftung, Bremen-Vegesack) vom 11.05.1994. Provenienz: 1994 bei Galerie Cohrs-Zirus, Worpswede, erworben."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Schmuck- und Kunstauktion",
+   "lot": "543",
+   "title": "Graben und Weg",
+   "tech": "Öl auf Karton auf Leinwand",
+   "medium": "karton",
+   "h": 36,
+   "w": 58.5,
+   "lo": 4000,
+   "hammer": 4000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/110530-fritz-overbeck-ditch-and-path",
+   "note": "Losseite Stahl: Proceeds 5.000 € (28.2./1.3.2025); 5.000 ÷ 1,2618 = 3.963 → ca. 4.000 € (4.000 × 1,2618 = 5.047 → 5.000), also Zuschlag zum Startpreis. Startpreis 4.000 € (Startpreis; VIL-Losseite, Auktionstag dort 01.03.2025). Katalogtext 'Öl/Karton/Lw.'. Expertise von Gertrud Overbeck, 20.03.1994; Echtheitsbestätigung Katja Pourshirazi, Overbeck-Museum Bremen, 29.03.2015. Keine WV-Nr. genannt; Signatur nicht erwähnt."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-05-16",
+   "sale": "A532 Fine Art",
+   "lot": "1329",
+   "title": "Frühling im Moor",
+   "year": "um 1895",
+   "tech": "Öl auf Karton, auf Holz kaschiert",
+   "medium": "karton",
+   "h": 44.5,
+   "w": 35.5,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 3500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-overbeck-spring-in-the-moor--id-76144-item.html",
+   "note": "Losseite (engl. 'Spring in the Moor'): 4.620 € inkl. 32 % Aufgeld; ÷ 1,32 = 3.500 € (glatt). Schätzung 4.000–6.000 €. Auktion A532 und Datum 16.05.2025 über VIL (https://veryimportantlot.com/en/lot/view/fruhling-im-moorspring-in-the-moor-1424208). Den deutschen Titel habe ich aus der VIL-Adresse übernommen. Signiert u. r. 'F. Overbeck'. Expertise Gertrud Overbeck, Bremen, 10.02.2003. Provenienz: Privatbesitz Deutschland, erworben bei Galerie Neher, Essen."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Schmuck- und Kunstauktion",
+   "lot": "504",
+   "title": "Badende Kinder in Aschersleben",
+   "year": "1907",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 90.5,
+   "w": 71.5,
+   "lo": 4500,
+   "hammer": 4500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111263-fritz-overbeck-bathing-children",
+   "note": "Losseite Stahl: Proceeds 5.700 €; 5.700 ÷ 1,2618 = 4.517 → ca. 4.500 € (4.500 × 1,2618 = 5.678 → 5.700). Startpreis 4.500 € (Startpreis; VIL-Losseite). R. u. sign. 'F. Overbeck'. Im Archiv des Overbeck-Museums Bremen unter Nr. 1907/6 verzeichnet, Dank an das Museum für 'die freundliche Bestätigung der Authentizität' (VIL-Losseite). Datum unsicher: Stahl nennt '23 and 24 May 2025: Jewellery and Art Auction' ohne Tag der Kunstsitzung, VIL nennt 25.05.2025 (Sonntag, unplausibel); 24.05. (Samstag) analog zu den anderen Stahl-Auktionen angenommen."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Schmuck- und Kunstauktion",
+   "lot": "479",
+   "title": "Große Wolke über dem Heidehügel",
+   "year": "1900/1908",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 45.5,
+   "w": 65,
+   "lo": 4000,
+   "hammer": 4800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112242-fritz-overbeck-large-cloud-over-the-heath",
+   "note": "Losseite Stahl: Proceeds 6.100 € (26./27.9.2025); 6.100 ÷ 1,2618 = 4.834 → ca. 4.800 € (4.800 × 1,2618 = 6.057 → 6.100). Startpreis 4.000 € (Startpreis; nur als Preisangabe neben dem Link in der VIL-Liste zu Los 480 gesehen, eigene VIL-Losseite nicht abrufbar). Rückseitig sign. 'F. Overbeck'. Verstreute Retuschen. Ausgestellt Overbeck-Museum 2019. Datum 27.09. wie bei Los 480 (gleiche Sitzung, Nachbarlos)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Schmuck- und Kunstauktion",
+   "lot": "480",
+   "title": "Die Pappel – Ein Sommerwind",
+   "year": "1903",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 76,
+   "w": 91,
+   "lo": 9000,
+   "hammer": 22000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112241-fritz-overbeck-the-poplar-a-summer-brise",
+   "note": "Losseite Stahl: Proceeds 27.800 € (Auktion 369, 26./27.9.2025); 27.800 ÷ 1,2618 = 22.032 → ca. 22.000 € (22.000 × 1,2618 = 27.760 → 27.800). Startpreis 9.000 € (Startpreis, keine Schätzung; VIL-Losseite, Auktionstag dort 27.09.2025). L. u. sign. 'F. Overbeck'. Kleine Retuschen. Provenienz Kunsthandel Gerstenberger Chemnitz. Ausgestellt: 'Fritz und Hermine Overbeck – Stationen ihres Lebens', Overbeck-Museum 2019. Kein Werkverzeichnis-Nr. genannt."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-12-06",
+   "sale": "601 Day Sale",
+   "lot": "125",
+   "title": "Callmeyers Haus",
+   "year": "1904",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 62.5,
+   "w": 93,
+   "lo": 15000,
+   "hammer": 11000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125001297&anummer=601",
+   "note": "Losseite: 14.190 € inkl. Aufgeld; ÷ 1,29 = 11.000 € (glatt). Den Satz von 29 % habe ich nicht auf der Losseite geprüft, er stammt aus früheren Läufen (ab Dez. 2025). Schätzung nur ein Wert: 15.000 €. Day Sale München, 06.12.2025. Unten links signiert. Provenienz: Kunsthandel Wolfgang Werner, Bremen; Privatsammlung NRW. Dank an Dr. Katja Pourshirazi, Overbeck-Museum Bremen, für Informationen. Kein Werkverzeichnis und keine Expertise genannt."
+  }
+ ]
+}
