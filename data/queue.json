@@ -329,7 +329,8 @@
    "slug": "fritz-overbeck",
    "name": "Fritz Overbeck",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T11:45:49Z"
   },
   {
    "slug": "carl-vinnen",
