@@ -269,8 +269,9 @@
    "slug": "heinrich-nauen",
    "name": "Heinrich Nauen",
    "wave": 1,
-   "status": "open",
-   "eigener_bestand": true
+   "status": "claimed",
+   "eigener_bestand": true,
+   "claimed_at": "2026-12-07T08:11:52Z"
   },
   {
    "slug": "wilhelm-velten",
