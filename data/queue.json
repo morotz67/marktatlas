@@ -389,7 +389,8 @@
    "slug": "carl-lohse",
    "name": "Carl Lohse",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T22:11:45Z"
   },
   {
    "slug": "otto-niemeyer-holstein",
