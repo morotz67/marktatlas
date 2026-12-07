@@ -269,9 +269,12 @@
    "slug": "heinrich-nauen",
    "name": "Heinrich Nauen",
    "wave": 1,
-   "status": "claimed",
+   "status": "done",
    "eigener_bestand": true,
-   "claimed_at": "2026-12-07T08:11:52Z"
+   "claimed_at": "2026-12-07T08:11:52Z",
+   "done_at": "2026-12-07T08:41:17Z",
+   "lots": 12,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); nur 12 belegte Lose (10 Zuschläge): Bassenge 4, Van Ham 3, Ketterer 3, Lempertz 1, Historia 1; offen: Karl & Faber 330 (5.12.2024, „Herbstwald in Dilborn“ laut Appraisily 14.000 €, „Felsenküste“ unverkauft, 2025 Timed erneut; Website mit Serverfehler), Van Ham „Sonnenblumen“ (Gouache 1919, 8.833 € inkl. 27 % + 7 % USt = 6.500 €, vermutlich A1268 Aug./Sept. 2025, Datum nicht prüfbar), Van Ham „Kopfstudie … zu dem Schnitter“ (id 31213, 1.419 € inkl. 29 %, ohne Datum), Bassenge 118 Los 2957 „Zigeunergeiger Mungo“ (Zuschlag 12.000 €, ohne Tagesdatum), Lempertz 1224 Los 110 (7.6.2023, Gladiolen und Dahlien, vermutlich unverkauft) und Juni 2021 „Mohnblüten“ (Losseiten nicht abrufbar), Dorotheum 22.06.2021 Los 103 (12–16 T, Losseite PROVENANCE_REQUIRED), Dannenberg, Sturies, Schmidt, Hargesheimer (Dez. 2022) ohne prüfbare Ergebnisse"
   },
   {
    "slug": "wilhelm-velten",

@@ -1,0 +1,492 @@
+{
+ "slug": "heinrich-nauen",
+ "name": "Heinrich Nauen",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1880-06-01",
+  "place": "Krefeld",
+  "text": "1. Juni 1880 Krefeld"
+ },
+ "death": {
+  "date": "1940-11-26",
+  "place": "Kalkar",
+  "text": "26. November 1940 Kalkar"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Heinrich_Nauen",
+  "https://www.wikidata.org/wiki/Q461828",
+  "https://d-nb.info/gnd/11873816X",
+  "https://www.deutsche-biographie.de/sfz68107.html"
+ ],
+ "sort_name": "Nauen",
+ "split_year": 2024,
+ "ort": "Düsseldorf",
+ "eigener_bestand": "Der Betreiber von Marktatlas besitzt ein Werk von Heinrich Nauen und könnte es verkaufen. Alle Zahlen auf dieser Seite stammen aus den verlinkten Auktionsergebnissen.",
+ "list_line": "Rheinischer Expressionist · Gemälde seit 2021 {min_all} bis rund {max_hammer} €",
+ "lead": "Maler des Rheinischen Expressionismus aus Krefeld. Er lebte ab 1911 rund zwanzig Jahre auf Schloss Dilborn am Niederrhein und lehrte ab 1921 an der Düsseldorfer Kunstakademie. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Kunstakademie Düsseldorf; 1900–1902 Meisterschüler von Leopold von Kalckreuth in Stuttgart"
+  ],
+  [
+   "Kreis",
+   "Rheinischer Expressionismus; 1919 Mitgründer von „Das Junge Rheinland“"
+  ],
+  [
+   "Lehrtätigkeit",
+   "Professor an der Kunstakademie Düsseldorf ab 1921, 1937 vom NS-Staat aus dem Lehramt gedrängt"
+  ],
+  [
+   "Hauptmotive",
+   "Blumenstillleben, Park und Landschaft um Dilborn, Bildnisse, religiöse und figürliche Szenen"
+  ],
+  [
+   "Werkverzeichnis",
+   "Fritz Malcomess und Klara Drenker-Nagels, 1996"
+  ]
+ ],
+ "marktwert": "Gemälde 2021–2026 {min_all} € bis rund {max_hammer} € Zuschlag; Aquarelle und Zeichnungen 800–2.500 €, Druckgrafik 200 € bis rund 1.300 €",
+ "absatzmarkt": "Überregional: Berlin, München, Köln",
+ "headline": "Selten im Handel: Gemälde brachten {min_all} € bis rund {max_hammer} €, Druckgrafik oft nur wenige Hundert Euro",
+ "kurz": "Heinrich Nauen kommt selten zur Auktion. Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, davon {n_sold} mit Zuschlag. Die vier verkauften Gemälde lagen weit auseinander: Ein Blumenstillleben mit Schmetterling von 1919 brachte bei Ketterer rund {max_hammer} €, die große „Madonna mit den Tieren“ bei Bassenge {max_house1} €, „Gladiolen und Dahlien in zwei Vasen“ bei Lempertz 8.000 € und eine „Kapuzinerkresse“ bei Van Ham {min_all} €. Aquarelle und Zeichnungen erzielten 800 bis 2.500 €, Radierungen und Lithografien 200 bis rund 1.300 €. Zwei Angebote von 2024, ein großes Aquarell bei Van Ham und ein Stillleben bei Historia, blieben ohne belegten Zuschlag.",
+ "figs": [
+  [
+   "rund {max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1919), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{max_house1} €",
+   "„Madonna mit den Tieren“ (um 1931, 149,5 × 209,7 cm), Bassenge 2021"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_houses} Häuser",
+   "mit belegten Nauen-Losen seit 2021; keines mit mehr als {n_house1} Losen"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den Preis bestimmen vor allem Technik, Format und Entstehungszeit. Die vier verkauften Gemälde reichen von {min_all} € für die „Kapuzinerkresse“ (um 1925, 45 × 90 cm, Van Ham 2024) bis rund {max_hammer} € für das „Blumenstillleben mit Schmetterling“ (1919, 96 × 81 cm, Ketterer 2022). Dort lag die Schätzung bei 10.000 €. „Gladiolen und Dahlien in zwei Vasen“ (um 1914) brachte bei Lempertz 2024 8.000 €, so viel wie der Schätzpreis im Künstlerverzeichnis des Hauses.",
+   "Arbeiten auf Papier sind deutlich günstiger. Ein Porträt in Mischtechnik von 1919 brachte bei Van Ham 2.500 €, eine Pinselzeichnung von 1915 bei Bassenge 800 €. Das große Aquarell „Kirche mit blauem Dach in Dilborn“ (1914, 76 × 53 cm) stand bei Van Ham 2024 mit 6.000–8.000 € im Katalog; einen Zuschlag weist die Losseite nicht aus.",
+   "Druckgrafik ist ein eigener, kleiner Markt. Die Radierungen „Park am Morgen“ (1919) und „Zwei Badende“ (1920) brachten bei Bassenge 2025 200 und 350 €, die Radierung „Badende“ bei Ketterer 2022 rund 1.300 €, die Lithografie „Porträt Alfred Flechtheim“ (1919) 2026 rund 700 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Bassenge 25 % (zuzüglich Umsatzsteuer), bei Lempertz 26 %, bei Van Ham laut Losseiten 29 % (2021) und 32 % (2024). Ketterer veröffentlicht nur Preise mit Aufgeld; die Zuschläge sind mit 25 % (2022) und 27 % (2026) zurückgerechnet und daher geschätzt."
+ },
+ "euro_ok": [
+  "18.750",
+  "10.080",
+  "8.833",
+  "12.000",
+  "35.000"
+ ],
+ "absatz": {
+  "text": [
+   "Für Nauen gibt es keinen Hauptmarkt. Die {n_lots} belegten Lose seit 2021 verteilen sich auf {n_houses} Häuser: {house1} in Berlin ({n_house1}), {house2} in Köln ({n_house2}), {house3} ({n_house3}, zwei Online-Auktionen und eine Buchauktion in Hamburg), dazu je ein Los bei Lempertz in Köln und Historia in Berlin.",
+   "Die beiden höchsten Zuschläge kamen von Ketterer (Online-Auktion) und aus Berlin, nicht aus dem Rheinland, wo Nauen lebte und wo viele seiner Hauptwerke in Museen hängen. In Köln verkauften Lempertz und Van Ham 2024 zwei Blumenbilder für 8.000 € und {min_all} €. Auch Düsseldorfer Häuser wie Hargesheimer boten Nauen an (Dezember 2022, zwei Papierarbeiten); Ergebnisse dazu ließen sich nicht prüfen."
+  ],
+  "liquiditaet": "Gering, gemessen an der Zahl der Angebote. Seit 2021 kamen nur wenige Gemälde zur Auktion, meist einzeln und bei wechselnden Häusern. Von den belegten Losen fanden {sold_rate} einen Käufer."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur und Datierung",
+    "Meist „H. Nauen“, oft unten rechts. Arbeiten der 1910er Jahre sind häufig mit vorangestellter Null datiert, etwa „H. Nauen 0.14“ (Van Ham 2024), „H. Nauen 013“ (Van Ham) oder „H. Nauen. 015“ (Bassenge 2021); Blätter von 1919 tragen etwa „H. Nauen 19“."
+   ],
+   [
+    "Werkverzeichnis-Nummer",
+    "Gemälde und viele Papierarbeiten werden mit der Nummer aus dem Werkverzeichnis von Malcomess und Drenker-Nagels angeboten, etwa „Kapuzinerkresse“ Nr. 570 (Van Ham 2024) oder „Madonna mit den Tieren“ Nr. 368 (Bassenge 2021). Fehlt die Nummer, beim Haus nachfragen, ob das Werk verzeichnet ist."
+   ],
+   [
+    "Expertise",
+    "Van Ham dankte 2024 bei einem Aquarell Dr. Klara Drenker-Nagels für ihre wissenschaftliche Unterstützung; sie ist Herausgeberin des Werkverzeichnisses. Ein eigenes Nauen-Archiv, das Zertifikate ausstellt, ließ sich nicht feststellen."
+   ],
+   [
+    "Druckgrafik oder Unikat",
+    "Radierungen, Kaltnadelarbeiten und Lithografien sind Originale, aber in Auflage gedruckt. Bassenge verweist bei „Park am Morgen“ auf Söhns Handbuch der Originalgraphik in deutschen Zeitschriften und Mappenwerken. Grafik bringt nur einen Bruchteil eines Aquarells oder Gemäldes."
+   ],
+   [
+    "Montierte Studien",
+    "Manche Papierarbeiten hat Nauen selbst aufgezogen. Bei der Aquarellstudie „Kopfstudie vor blau-gelbem Grund zu dem Schnitter“ (1913, WV 172) beschreibt Van Ham ein an allen Seiten eingerissenes Blatt, das der Künstler montiert und mit Bleistift signiert hat."
+   ]
+  ],
+  "preis_drueckt": "Bräunung, Knicke und Montierungsreste bei Papierarbeiten (Ketterer beschreibt solche Mängel beim „Porträt Alfred Flechtheim“ 2026), eine fehlende Werkverzeichnis-Nummer, Restaurierungen bei Gemälden.",
+  "werkverzeichnis": "Klara Drenker-Nagels (Hg.) mit Fritz Malcomess: Heinrich Nauen (1880–1940). Monographie und Werkverzeichnis, Köln 1996, zugleich Katalog der Ausstellung in Bonn und Wuppertal. Die Häuser zitieren es als „Drenker-Nagels“, „Malcomess“ oder „Malcomess/Drenker-Nagels“ mit Nummer.",
+  "provenienz": "1937 wurden zahlreiche Werke Nauens als „entartet“ aus Museen beschlagnahmt; einige wurden über Händler wie Bernhard A. Böhmer, Karl Buchholz und Hildebrand Gurlitt verkauft, andere gelten als verschollen. Bei Werken mit Museumsherkunft oder Besitzwechsel zwischen 1933 und 1945 gehört die Provenienz geprüft."
+ },
+ "leben": {
+  "text": [
+   "Heinrich Nauen wurde am 1. Juni 1880 in Krefeld als Sohn eines Bäckermeisters geboren. Er lernte zuerst beim Kirchen- und Dekorationsmaler Wilhelm Pastern, ging dann an die Düsseldorfer Akademie, kurz an die Malschule Heinrich Knirr in München und 1900 bis 1902 als Meisterschüler von Leopold von Kalckreuth nach Stuttgart. Dort lernte er die Malerin Marie von Malachowski kennen, seine spätere Frau.",
+   "Es folgten Jahre im Künstlerkreis um George Minne im belgischen Sint-Martens-Latem, 1905 ein Aufenthalt in Paris an der Académie Julian und ab 1906 Berlin, wo er der Secession und dem Deutschen Künstlerbund angehörte. 1910 zerstörte er einen großen Teil seiner bisherigen Arbeiten.",
+   "1911 zog Nauen auf Schloss Dilborn bei Brüggen am Niederrhein. Park und Umgebung wurden zu seinen Motiven; August und Helmuth Macke, Heinrich Campendonk und Erich Heckel kamen zu Besuch. Ab 1912 malte er für Burg Drove bei Düren sechs große Leinwandbilder, die Alfred Flechtheim 1914 in Düsseldorf ausstellte und die heute in den Kunstmuseen Krefeld sind. Nauen gilt als einer der wichtigsten Vertreter des Rheinischen Expressionismus.",
+   "Nach dem Kriegsdienst 1916 bis 1918 gehörte er 1919 zu den Gründern des „Jungen Rheinlands“. 1921 wurde er Professor an der Düsseldorfer Kunstakademie, wo unter anderen Paul Klee und Heinrich Campendonk lehrten. 1931 zog er nach Neuss. 1937 drängte ihn der NS-Staat aus dem Lehramt, viele seiner Werke wurden aus Museen beschlagnahmt. 1938 übersiedelte er nach Kalkar, wo er am 26. November 1940 starb."
+  ],
+  "museen": "Kunstmuseen Krefeld (Drove-Zyklus, Selbstbildnis 1909), Kunstmuseum Bonn, Museum Abteiberg Mönchengladbach, Kunstpalast Düsseldorf, Wallraf-Richartz-Museum Köln, Clemens-Sels-Museum Neuss, Osthaus Museum Hagen.",
+  "timeline": [
+   [
+    "1880",
+    "geboren in Krefeld"
+   ],
+   [
+    "1900",
+    "Meisterschüler bei Kalckreuth in Stuttgart"
+   ],
+   [
+    "1905",
+    "Académie Julian, Paris"
+   ],
+   [
+    "1906",
+    "Berlin, Secession"
+   ],
+   [
+    "1911",
+    "Schloss Dilborn am Niederrhein"
+   ],
+   [
+    "1912",
+    "Auftrag für den Drove-Zyklus"
+   ],
+   [
+    "1919",
+    "Mitgründer „Das Junge Rheinland“"
+   ],
+   [
+    "1921",
+    "Professor an der Kunstakademie Düsseldorf"
+   ],
+   [
+    "1937",
+    "aus dem Lehramt gedrängt, Werke beschlagnahmt"
+   ],
+   [
+    "1940",
+    "gestorben in Kalkar"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Blumenstillleben",
+   "d": "Gladiolen, Dahlien, Sonnenblumen, Kapuzinerkresse in kräftigen Farben, von den 1910er bis in die 1930er Jahre. Die häufigste Gemäldegruppe unter den belegten Losen.",
+   "bsp": "{min_all} € bis rund {max_hammer} €"
+  },
+  {
+   "t": "Figurenbilder und Bildnisse",
+   "d": "Große religiöse und figürliche Kompositionen wie „Madonna mit den Tieren“ (um 1931), dazu Bildnisse. Selten im Handel.",
+   "bsp": "Bassenge 2021: {max_house1} €"
+  },
+  {
+   "t": "Aquarelle und Zeichnungen",
+   "d": "Dilborner Landschaften, Kopf- und Figurenstudien, meist signiert und mit Jahreszahl.",
+   "bsp": "800–2.500 €"
+  },
+  {
+   "t": "Druckgrafik",
+   "d": "Radierungen, Kaltnadel und Lithografien um 1915 bis 1920: Badende, Parklandschaften, Bildnisse.",
+   "bsp": "200 € bis rund 1.300 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Heinrich Nauen wert?",
+   "a": "Seit 2021 wurden vier Gemälde mit Zuschlag verkauft, für {min_all} € bis rund {max_hammer} €. Format und Entstehungszeit machen viel aus: Ein großes Blumenstillleben von 1919 (96 × 81 cm) brachte rund {max_hammer} €, die kleinere „Kapuzinerkresse“ (um 1925) {min_all} €. Dazu kommt das Aufgeld des Hauses, je nach Haus 25 bis 32 %."
+  },
+  {
+   "q": "Was bringen Aquarelle, Zeichnungen und Grafik?",
+   "a": "Papierarbeiten erzielten seit 2021 800 bis 2.500 €, Radierungen und Lithografien 200 bis rund 1.300 €. Ein großes Aquarell von 1914 (76 × 53 cm) stand 2024 bei Van Ham mit 6.000–8.000 € im Katalog; einen Zuschlag nennt die Losseite nicht."
+  },
+  {
+   "q": "Wo werden Werke von Nauen verkauft?",
+   "a": "Einen festen Hauptmarkt gibt es nicht. Seit 2021 kamen Nauen-Lose bei Bassenge, Van Ham, Ketterer, Lempertz und Historia zum Aufruf. Die höchsten Zuschläge erzielten Ketterer (Online-Auktion) und Bassenge in Berlin; Lempertz und Van Ham in Köln verkauften 2024 Blumenbilder für 8.000 € und {min_all} €."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Auf die Signatur „H. Nauen“ und die typische Datierung der 1910er Jahre mit vorangestellter Null achten (etwa „013“ für 1913) und die Nummer im Werkverzeichnis von Malcomess und Drenker-Nagels (1996) prüfen lassen. Bei Grafik ist zu klären, ob es sich um eine Radierung oder Lithografie in Auflage handelt."
+  },
+  {
+   "q": "Warum sind so wenige Werke im Handel?",
+   "a": "Nauen zerstörte 1910 einen großen Teil seines frühen Werks, 1937 wurden viele Bilder aus Museen beschlagnahmt, manche gelten als verschollen. Viele Hauptwerke hängen in rheinischen Museen, etwa der Drove-Zyklus in Krefeld."
+  }
+ ],
+ "methodik_extra": "Bassenge nennt Ergebnisse mit 25 % Regelaufgeld (ohne Umsatzsteuer); die Zuschläge sind damit zurückgerechnet, etwa „Madonna mit den Tieren“: 18.750 € ÷ 1,25 = 15.000 €. Van Ham nennt den Aufgeldsatz auf der Losseite (29 % im Oktober 2021, 32 % im Mai 2024); Online-Auktionen sind auf ihren letzten Tag datiert. Lempertz: 10.080 € mit Aufgeld laut Künstlerverzeichnis, ÷ 1,26 = 8.000 €. Ketterer zeigt nur Preise mit Aufgeld (35.000 € für das Blumenstillleben); 25 % (2022) und 27 % (2026) ergeben runde Zuschläge, die Sätze dieser Auktionen sind aber nicht geprüft. Nicht aufgenommen, weil Datum oder Ergebnis nicht prüfbar waren: Van Ham „Sonnenblumen“ (Gouache, 1919, 8.833 € mit Aufgeld, Online-Auktion 2025), Van Ham „Kopfstudie … zu dem Schnitter“, Bassenge „Bildnis des Zigeunergeigers Mungo“ (Auktion 118, Zuschlag 12.000 €, ohne Tagesdatum), Karl & Faber Dezember 2024 („Herbstwald in Dilborn“, „Felsenküste“; Website nicht abrufbar), Dorotheum Juni 2021 (Losseite nicht abrufbar) sowie kleinere Häuser ohne veröffentlichte Ergebnisse.",
+ "quellen": [
+  {
+   "t": "Bassenge, Künstlerverzeichnis Heinrich Nauen (Ergebnisse, Auktionen 107–125)",
+   "u": "https://bassenge.com/extras/artistindexquery?search=Nauen,+Heinrich&page=1&limit=30&view=list&destination=onlyCurrentCatalogues&lotFilter=bestMatch"
+  },
+  {
+   "t": "Bassenge, Auktion 118, Los 8079 (Auktionsdatum 4.12.2021, 25 % Regelaufgeld)",
+   "u": "https://bassenge.com/lots/118/80790"
+  },
+  {
+   "t": "Bassenge, Auktion 117, Zeichnungen des 15. bis 19. Jahrhunderts (11. Juni 2021)",
+   "u": "https://bassenge.com/kataloge/117/ZN?page=6&limit=50&view=list"
+  },
+  {
+   "t": "Bassenge, Auktion 125, Moderne Kunst II (31. Mai 2025)",
+   "u": "https://bassenge.com/kataloge/125/MKII?page=8&limit=15"
+  },
+  {
+   "t": "Van Ham, A1109 Sensual to Radical (online, 6.–14. Oktober 2021)",
+   "u": "https://www.van-ham.com/en/auctioncatalogue/a1109-sensual-to-radical-a-survey-of-figurative-art.html"
+  },
+  {
+   "t": "Van Ham, A1218 Modern Art (online, 30. April – 13. Mai 2024)",
+   "u": "https://www.van-ham.com/en/a1218-modern-art.html"
+  },
+  {
+   "t": "Van Ham, Kopfstudie vor blau-gelbem Grund zu dem Schnitter (1913, WV 172)",
+   "u": "https://auction.van-ham.com/en/heinrich-nauen-kopfstudie-vor-blau-gelbem-grund-zu-dem-schnitter--id-31213-item.html"
+  },
+  {
+   "t": "Van Ham, Sonnenblumen (1919), Losseite ohne Datum",
+   "u": "https://auction.van-ham.com/en/heinrich-nauen-sonnenblumen--id-78519-item.html"
+  },
+  {
+   "t": "Ketterer Kunst, Künstlerseite Heinrich Nauen",
+   "u": "https://www.kettererkunst.com/bio/HeinrichNauen-1880-1940.php"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Heinrich Nauen (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/nauen-heinrich.html"
+  },
+  {
+   "t": "Lempertz, Ergebnisse Auktion 1248, Modern Art Day Sale (5.6.2024)",
+   "u": "https://www.lempertz.com/en/auctions/sale-results/detail/1248-1-modern-art-day-sale.html"
+  },
+  {
+   "t": "Bassenge, Auktion 118, Los 2957 „Bildnis des Zigeunergeigers Mungo“",
+   "u": "https://bassenge.com/lots/118/29570"
+  },
+  {
+   "t": "Dorotheum, Moderne, 22.06.2021 (Los 103, Heinrich Nauen)",
+   "u": "https://www.dorotheum.com/de/a/78262/"
+  },
+  {
+   "t": "Hargesheimer, Moderne & Zeitgenössische Kunst, 9.12.2022 (lot-tissimo)",
+   "u": "https://www.lot-tissimo.com/de-de/auction-catalogues/hargesheimer/catalogue-id-hg-dd10071"
+  },
+  {
+   "t": "Wikipedia: Heinrich Nauen",
+   "u": "https://de.wikipedia.org/wiki/Heinrich_Nauen"
+  },
+  {
+   "t": "Hans Peter Tavernier: Nauen, Heinrich, in: Neue Deutsche Biographie 18 (1997)",
+   "u": "https://www.deutsche-biographie.de/sfz68107.html"
+  },
+  {
+   "t": "Wikipedia: Schloss Dilborn",
+   "u": "https://de.wikipedia.org/wiki/Schloss_Dilborn"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Bassenge",
+   "date": "2021-06-11",
+   "sale": "117 Zeichnungen des 15. bis 19. Jahrhunderts",
+   "lot": "6964",
+   "title": "Kopfstudie mit Hand vor dem Mund",
+   "year": "1915",
+   "tech": "Pinsel in Blau auf dünnem Papier",
+   "medium": "papier",
+   "h": 29,
+   "w": 26.2,
+   "hammer": 800,
+   "status": "v",
+   "url": "https://bassenge.com/lots/117/69640",
+   "note": "Ergebnis 1.000 € inkl. 25 % Regelaufgeld laut Bassenge-Künstlerverzeichnis; signiert und datiert „H. Nauen. 015“; Datum laut Katalogseite 117 ZN"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-10-14",
+   "sale": "A1109 Sensual to Radical (online)",
+   "lot": "96",
+   "title": "Ohne Titel (Porträt)",
+   "year": "1919",
+   "tech": "Mischtechnik auf graubraunem Karton",
+   "medium": "papier",
+   "h": 32.5,
+   "w": 26.5,
+   "lo": 2500,
+   "hi": 3500,
+   "hammer": 2500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/heinrich-nauen-untitled-portraet--id-36575-item.html",
+   "note": "Losseite: Ergebnis 3.225 € inkl. 29 % Aufgeld = 2.500 €; links unten signiert und datiert „H. Nauen 19“; Auktion A1109 laut veryimportantlot.com, Online-Auktion 6.–14. Oktober 2021, auf den letzten Tag datiert"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2021-12-04",
+   "sale": "118 Moderne und Zeitgenössische Kunst I",
+   "lot": "8079",
+   "title": "Madonna mit den Tieren",
+   "year": "um 1931",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 149.5,
+   "w": 209.7,
+   "hammer": 15000,
+   "status": "v",
+   "url": "https://bassenge.com/lots/118/80790",
+   "note": "Losseite: Ergebnis 18.750 € inkl. 25 % Regelaufgeld = 15.000 €; unten rechts signiert „H. Nauen“; Malcomess/Drenker-Nagels 368; Auktionsdatum 4.12.2021 laut Losseite"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-05-15",
+   "sale": "Online Sale",
+   "lot": "Obj. 121003075",
+   "src": "Ketterer Online Sale, Obj. 121003075",
+   "title": "Blumenstillleben mit Schmetterling",
+   "year": "1919",
+   "tech": "Öl und Tempera auf Leinwand",
+   "medium": "lw",
+   "h": 96,
+   "w": 81,
+   "lo": 10000,
+   "hammer": 28000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121003075&anummer=22",
+   "note": "Losseite: Ergebnis 35.000 € inklusive Aufgeld; mit 25 % zurückgerechnet 28.000 € (Satz für diese Online-Auktion nicht geprüft); Malcomess 523; Provenienz Sammlung G. F. Jung, Hagen, Sotheby's London 2.12.1981, Galerie Ludorff, Düsseldorf"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-07-15",
+   "sale": "Online Sale",
+   "lot": "Obj. 120001227",
+   "src": "Ketterer Online Sale, Obj. 120001227",
+   "title": "Badende",
+   "year": "um 1915",
+   "tech": "Radierung auf Japan",
+   "medium": "druck",
+   "h": 18.5,
+   "w": 26.5,
+   "lo": 500,
+   "hammer": 1300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=120001227&anummer=22",
+   "note": "Losseite: Ergebnis 1.625 € inklusive Aufgeld; mit 25 % zurückgerechnet 1.300 € (Satz nicht geprüft); signiert; Darstellung 18,5 × 26,5 cm, Blatt 25,5 × 37,5 cm; Provenienz Ketterer, 33. Auktion 1979, Los 926"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-13",
+   "sale": "A1218 Modern Art (online)",
+   "lot": "17",
+   "title": "Kapuzinerkresse",
+   "year": "um 1925",
+   "tech": "Öl auf Leinwand, auf Faserplatte",
+   "medium": "lw",
+   "h": 45,
+   "w": 90,
+   "lo": 2500,
+   "hi": 3500,
+   "hammer": 3500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/heinrich-nauen-kapuzinerkresse--id-66519-item.html",
+   "note": "Losseite: Ergebnis 4.620 € inkl. 32 % Aufgeld = 3.500 €; links unten signiert; Drenker-Nagels 570; Online-Auktion A1218 (30. April – 13. Mai 2024), auf den letzten Tag datiert"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-05",
+   "sale": "Modern, Post War & Contemporary – Evening Sale",
+   "lot": "159",
+   "title": "Ohne Titel (Kirche mit blauem Dach in Dilborn)",
+   "year": "1914",
+   "tech": "Aquarell auf Bütten",
+   "medium": "papier",
+   "h": 76,
+   "w": 53,
+   "lo": 6000,
+   "hi": 8000,
+   "status": "n",
+   "url": "https://auction.van-ham.com/en/heinrich-nauen-untitled-kirche-mit-blauem-dach-in-dilborn--id-66842-item.html",
+   "note": "Losseite zeigt „Price 6.000 €“ ohne Vermerk „Lot was sold“, daher ohne Zuschlag geführt; rechts unten signiert und datiert „H. Nauen 0.14“; Provenienz Dr. Franz Goerger, seitdem in Familienbesitz; Dank an Dr. Klara Drenker-Nagels"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-06-05",
+   "sale": "1248 Moderne Kunst Day Sale",
+   "lot": "151",
+   "title": "Gladiolen und Dahlien in zwei Vasen",
+   "year": "um 1914",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "lo": 8000,
+   "hammer": 8000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/nauen-heinrich.html",
+   "note": "Lempertz-Künstlerverzeichnis: Auktion 1248, Los 151, Schätzung 8.000 €, Ergebnis 10.080 € inkl. Aufgeld; ÷ 1,26 = 8.000 €; Datum laut Ergebnisseite 1248 (5.6.2024); Technik laut Katalog-PDF 1248, Maße nicht geprüft (Losseite nicht abrufbar)"
+  },
+  {
+   "house": "Historia",
+   "date": "2024-11-15",
+   "sale": "171. Auktion",
+   "lot": "8048",
+   "title": "Großes Stillleben mit Krug und Vase",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 100,
+   "status": "n",
+   "url": "https://historia.de/auction/171-auktion/8048-heinrich-nauen-1880-1940-v-a/",
+   "note": "Losseite: Startpreis 6.500 €, kein Ergebnis angezeigt; unten rechts signiert"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-05-31",
+   "sale": "125 Moderne Kunst II (online)",
+   "lot": "8137",
+   "title": "Park am Morgen",
+   "year": "1919",
+   "tech": "Radierung auf festem Velin",
+   "medium": "druck",
+   "h": 31.8,
+   "w": 24,
+   "hammer": 200,
+   "status": "v",
+   "url": "https://bassenge.com/lots/125/81370",
+   "note": "Ergebnis 250 € inkl. 25 % Regelaufgeld laut Bassenge-Künstlerverzeichnis; signiert „H. Nauen“; Söhn HdO 72705-8; Blatt 41 × 31,2 cm; Datum laut Katalogseite 125 MKII"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-05-31",
+   "sale": "125 Moderne Kunst II (online)",
+   "lot": "8138",
+   "title": "Zwei Badende",
+   "year": "1920",
+   "tech": "Kaltnadel auf handgeschöpftem Velin",
+   "medium": "druck",
+   "h": 18.5,
+   "w": 26,
+   "hammer": 350,
+   "status": "v",
+   "url": "https://bassenge.com/lots/125/81380",
+   "note": "Ergebnis 438 € inkl. 25 % Regelaufgeld laut Bassenge-Künstlerverzeichnis (350 × 1,25 = 437,50); signiert „H. Nauen“; Blatt 25 × 31,4 cm; Datum laut Katalogseite 125 MKII"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-05-18",
+   "sale": "604 Rare Books (Hamburg)",
+   "lot": "372",
+   "title": "Porträt Alfred Flechtheim",
+   "year": "1919",
+   "tech": "Lithografie auf festem Karton",
+   "medium": "druck",
+   "h": 48,
+   "w": 32,
+   "lo": 1000,
+   "hammer": 700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=426000018&anummer=604",
+   "note": "Losseite: Ergebnis 889 € inkl. Aufgeld; 889 ÷ 1,27 = 700 € (Satz nicht geprüft); signiert; Blattformat 48 × 32 cm; papierbedingt gebräunt, Montierungsreste, Knicke"
+  }
+ ]
+}
