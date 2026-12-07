@@ -376,7 +376,8 @@
    "slug": "conrad-felixmueller",
    "name": "Conrad Felixmüller",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T17:12:05Z"
   },
   {
    "slug": "carl-lohse",
