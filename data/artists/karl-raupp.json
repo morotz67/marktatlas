@@ -1,0 +1,1104 @@
+{
+ "slug": "karl-raupp",
+ "name": "Karl Raupp",
+ "status": "published",
+ "region": "alpen",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1837-03-02",
+  "place": "Darmstadt",
+  "text": "2. März 1837 Darmstadt"
+ },
+ "death": {
+  "date": "1918-06-14",
+  "place": "München",
+  "text": "14. Juni 1918 München"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Karl_Raupp",
+  "https://en.wikipedia.org/wiki/Karl_Raupp",
+  "https://d-nb.info/gnd/119455803",
+  "https://www.deutsche-biographie.de/sfzR1060.html"
+ ],
+ "sort_name": "Raupp",
+ "split_year": 2025,
+ "ort": "Chiemsee",
+ "eigener_bestand": "Der Betreiber von Marktatlas besitzt ein Werk von Karl Raupp und könnte es verkaufen. Alle Zahlen auf dieser Seite stammen aus den verlinkten Auktionsergebnissen.",
+ "list_line": "Chiemseemaler, Fraueninsel · Zuschlag meist {q1_new_main}–{q3_new_main} €",
+ "lead": "Maler der Münchner Schule, der ab 1869 die Sommer auf der Fraueninsel im Chiemsee verbrachte und als „Chiemsee-Raupp“ bekannt wurde. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Städelsches Institut Frankfurt bei Jakob Becker, Akademie München bei Karl Piloty"
+  ],
+  [
+   "Lehrtätigkeit",
+   "Professor an der Kunstgewerbeschule Nürnberg (ab 1868), ab 1880 an der Akademie München"
+  ],
+  [
+   "Hauptmotive",
+   "Frauen, Kinder und Fischer im Kahn, Ufer und Gärten der Fraueninsel, Sturm auf dem Chiemsee"
+  ],
+  [
+   "Beiname",
+   "„Chiemsee-Raupp“"
+  ],
+  [
+   "Werkverzeichnis",
+   "in Arbeit bei Gailer (Chiemsee); Kataloge zitieren Boetticher"
+  ]
+ ],
+ "marktwert": "Ölbilder und Ölstudien bei Gailer {years_new} meist {q1_new_main}–{q3_new_main} € Zuschlag (Median {med_new_main} €); Menschen im Kahn bis {max_house1} €, ein großes Bild von 1883 rund {max_hammer} €",
+ "absatzmarkt": "Chiemsee (Gailer)",
+ "headline": "Ein Markt am Chiemsee: Ölbilder im Median {med_house1} €, Menschen im Kahn bis {max_house1} €",
+ "kurz": "Karl Raupp wird vor allem am Chiemsee gehandelt: {n_house1} der {n_lots} geprüften Lose von {period} versteigerte {house1} in Breitbrunn. Den Preis bestimmt das Motiv mehr als das Format. Bilder mit Frauen und Kindern im Kahn oder am Ufer brachten bei Gailer 1.600 bis {max_house1} €, im Median 2.700 €, auch auf kleinen Tafeln von rund 9 × 15 cm. Reine Uferpartien, Gärten und Wolkenstudien lagen oft bei 400 bis 1.200 €. Alle {n_paint} verkauften Ölbilder und Ölstudien zusammen brachten im Median {med_all} €. Das teuerste Los war ein großes Familienbild von 1883: rund {max_hammer} € bei {max_house} {max_year}.",
+ "figs": [
+  [
+   "rund {max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1883), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{max_house1} €",
+   "höchster Zuschlag bei Gailer: „Mutter mit Kind im Kahn vor der Fraueninsel“ (1907, 39 × 31,7 cm), 2023"
+  ],
+  [
+   "{med_house1} €",
+   "Median-Zuschlag der 32 verkauften Ölbilder und Ölstudien bei Gailer, {period}"
+  ],
+  [
+   "{n_house1} von {n_lots}",
+   "geprüften Losen bei Gailer am Chiemsee; die übrigen bei Karl & Faber, Ketterer und dem Dorotheum"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den Preis bestimmt vor allem das Motiv. Am höchsten liegen Szenen mit Menschen im Kahn und am Ufer: „Mutter mit Kind im Kahn vor der Fraueninsel“ (1907) brachte bei Gailer {max_house1} €, „Schilfschneiderin am Ufer der Fraueninsel“ 6.000 €, „Stürmische Heimfahrt“ 4.300 €. Das Format zählt weniger: „Mädchen im Kahn vor der Fraueninsel“ (9,3 × 14 cm) erzielte 3.000 €, die viel größere „Überfahrt zur Fraueninsel“ (50 × 76,5 cm) 1.300 €.",
+   "Uferpartien, Gärten und Studien sind der günstige Teil des Marktes, oft 400 bis 1.200 €. Abendstimmungen lagen darüber: „Abendsonne am Chiemsee“ und „Mondaufgang am Chiemsee“ brachten je etwa 2.200 €. Bleistiftzeichnungen und kleine Aquarelle auf Postkarten brachten bei Gailer 50 bis 400 €.",
+   "Über die Zeit hat sich wenig verändert: Bei {main} lag der Median der Ölbilder und Ölstudien {years_old} bei {med_old_main} €, {years_new} bei {med_new_main} €. Ein „Fischerbub von Frauenchiemsee“ im Format 31,5 × 43,5 cm brachte im Januar 2023 rund 580 €, im September 2024 als Studie gleichen Formats 380 €; vermutlich ist es dasselbe Bild.",
+   "Außerhalb des Chiemsees kommen wenige, dafür größere Bilder auf den Markt. Bei Karl & Faber in München brachte „Lustige Fahrt (Familienausflug)“ (1883, 71,4 × 129,8 cm) im Juni 2021 rund {max_hammer} €. Dasselbe Bild blieb im Oktober 2024 beim Dorotheum in Wien bei einer Schätzung von 16.000 bis 22.000 € ohne Zuschlag. Ketterer verkaufte im Dezember 2022 „Kahnfahrt auf dem Chiemsee vor der Fraueninsel“ (57,7 × 39,5 cm) für 4.800 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Gailer 28 % einschließlich Umsatzsteuer, beim Dorotheum 30 % (der veröffentlichte Kaufpreis enthält Gebühr und Umsatzsteuer), bei Karl & Faber im Juni 2021 und bei Ketterer im Dezember 2022 bei Regelbesteuerung 25 % (Karl & Faber 2024: 27 %). Gailer veröffentlicht nur den Preis mit Aufgeld; die Gailer-Zuschläge auf dieser Seite sind zurückgerechnet.",
+  "spitzen": "Beim Dorotheum in Wien erzielten zwei weitere Gemälde je 14.300 € mit Aufgeld, also 11.000 € Zuschlag: im April 2024 bei einer Schätzung von 4.000 bis 6.000 €, im Oktober 2024 bei 8.000 bis 12.000 €. Ihre Titel ließen sich nicht prüfen, sie fehlen deshalb in der Tabelle. Vor 2021 brachte „Frau im Kahn vor Frauenchiemsee“ bei Ketterer 14.040 € mit Aufgeld (Dezember 2004)."
+ },
+ "euro_ok": [
+  "2.700",
+  "14.300",
+  "11.000",
+  "8.000",
+  "12.000",
+  "14.040",
+  "1.024",
+  "3.600",
+  "89",
+  "294"
+ ],
+ "absatz": {
+  "text": [
+   "Raupps Markt ist der Chiemsee. {n_house1} der {n_lots} geprüften Lose versteigerte {house1}, ein Haus in Breitbrunn am Chiemsee, in zwölf Auktionen zwischen Mai 2021 und September 2026, oft mehrere Raupp-Lose nebeneinander. Gailer erarbeitet nach eigenen Angaben ein Werkverzeichnis zu Raupp und stellt auf Wunsch Gutachten aus. Das Haus ist damit Hauptmarkt und Anlaufstelle für Echtheitsfragen zugleich.",
+   "Das größte Bild, „Lustige Fahrt“, kam in München und Wien zum Aufruf. Insgesamt verkauften Karl & Faber und Ketterer 2021 und 2022 drei Bilder für 1.700 € bis rund {max_hammer} €, das Dorotheum 2024 zwei Gemälde für je 14.300 € mit Aufgeld. Lempertz führt seit 2021 kein Raupp-Los. Van Ham und Neumeister waren für diese Seite nicht abrufbar."
+  ],
+  "liquiditaet": "Gut am Chiemsee: Gailer verkaufte seit 2021 in zwölf Auktionen Raupp-Werke. Die Künstlerseite zeigt allerdings nur verkaufte Lose; wie viele unverkauft blieben, ist nicht bekannt. Bei großen Bildern ist die Nachfrage dünner: „Lustige Fahrt“ fand 2024 beim Dorotheum keinen Käufer, die Pendants „Im Birkenwald“ bei Karl & Faber 2021 haben kein veröffentlichtes Ergebnis."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Meist „K. Raupp“, bei ausgeführten Bildern mit Ort und Jahr, etwa „K. Raupp München 1883“ (Dorotheum 2024), oft unten links. Die Normdaten führen auch die Schreibweise „Carl Raupp“."
+   ],
+   [
+    "Nachlass und Witwe",
+    "Manche Bilder tragen einen Nachlassstempel, etwa die Pendants „Im Birkenwald“ (Karl & Faber 2021) auf der Rückseite und dem Keilrahmen. Ein Bild bei Karl & Faber hatte rückseitig eine handschriftliche Echtheitsbestätigung der Witwe vom 20. April 1920."
+   ],
+   [
+    "Werkverzeichnis und Gutachten",
+    "Gailer am Chiemsee arbeitet seit einigen Jahren an einem Werkverzeichnis und erstellt auf Wunsch nach Prüfung Gutachten. Kataloge verweisen außerdem auf Friedrich von Boetticher, „Malerwerke des 19. Jahrhunderts“, Band II,1, S. 365."
+   ],
+   [
+    "Studie oder ausgeführtes Bild",
+    "Ein großer Teil des Angebots sind kleine Ölstudien auf Karton, Holz oder aufgezogener Leinwand, dazu Bleistiftskizzen. Sie sind eigenhändig, bringen aber meist nur einen Bruchteil eines ausgeführten Bildes."
+   ],
+   [
+    "Andere Maler namens Raupp",
+    "Gailer führt eine eigene Künstlerseite für Fritz Raupp. Werke anderer Maler dieses Namens nicht mit Karl Raupp vergleichen."
+   ],
+   [
+    "Zuschreibungen",
+    "Lose mit „zugeschrieben“, „Umkreis“ oder „Art des“ nicht mit Originalpreisen vergleichen."
+   ]
+  ],
+  "preis_drueckt": "Verschmutzung, Doublierung und Studiencharakter. Eine als verschmutzt beschriebene „Uferpartie am Chiemsee“ (Öl auf Karton, 37 × 60 cm) brachte bei Gailer 100 €, nicht mehr als manche Bleistiftskizze.",
+  "werkverzeichnis": "Ein Werkverzeichnis ist in Arbeit: Gailer am Chiemsee sammelt dafür Werke und nimmt Einsendungen an. Bis dahin zitieren Kataloge Friedrich von Boetticher, „Malerwerke des 19. Jahrhunderts“.",
+  "provenienz": "Größere Bilder lassen sich oft über frühere Auktionen verfolgen. „Lustige Fahrt“ etwa lief 2008 bei Neumeister, 2021 bei Karl & Faber und 2024 beim Dorotheum. Bei Bildern, die 1933–1945 den Besitzer wechselten, gehört die Provenienz geprüft."
+ },
+ "leben": {
+  "text": [
+   "Karl Raupp wurde am 2. März 1837 in Darmstadt geboren. Er lernte zuerst bei dem Landschaftsmaler August Lucas, dann von 1856 bis 1858 bei Jakob Becker am Städelschen Institut in Frankfurt. Ab 1860 studierte er an der Münchner Akademie bei Karl Piloty und führte danach ein eigenes Atelier mit einer kleinen Malschule.",
+   "1868 wurde er Professor der Malerei an der Kunstgewerbeschule Nürnberg. 1880 kehrte er nach München zurück und lehrte an der Akademie, zuletzt in der Naturklasse; laut Gailer bis 1914. Zu seinen Schülern zählen Karl Arnold, Hans Brand und Walter Queck.",
+   "1869 kam er zum ersten Mal auf die Fraueninsel im Chiemsee. Von da an verbrachte er die Sommer dort und malte Fischer und Landleute in Booten und am Ufer; man nannte ihn den „Chiemsee-Raupp“. Mit Franz Wolter gab er die Künstlerchronik von Frauenchiemsee heraus, die 1918 erschien. Er schrieb außerdem ein „Handbuch der Malerei“ und Lebenserinnerungen (1907).",
+   "Raupp starb am 14. Juni 1918 in München. In Prien am Chiemsee und in München-Solln sind Straßen nach ihm benannt. Das Heimatmuseum Prien zeigte 2018 eine Ausstellung zum 100. Todestag."
+  ],
+  "museen": "Neue Pinakothek München („Aufziehendes Gewitter am Chiemsee“, um 1885), LWL-Landesmuseum Münster („Ernste Begegnung“, 1889).",
+  "timeline": [
+   [
+    "1837",
+    "geboren in Darmstadt"
+   ],
+   [
+    "1856",
+    "Städelsches Institut Frankfurt, bei Jakob Becker"
+   ],
+   [
+    "1860",
+    "Akademie München, bei Karl Piloty"
+   ],
+   [
+    "1868",
+    "Professor an der Kunstgewerbeschule Nürnberg"
+   ],
+   [
+    "1869",
+    "erster Besuch der Fraueninsel im Chiemsee"
+   ],
+   [
+    "1880",
+    "Lehrer an der Akademie München"
+   ],
+   [
+    "1918",
+    "Künstlerchronik von Frauenchiemsee; gestorben in München"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Menschen im Kahn",
+   "d": "Frauen, Kinder und Fischer im Boot vor der Fraueninsel, auch bei Sturm. Die gefragteste Gruppe, auch in sehr kleinen Formaten.",
+   "bsp": "bei Gailer bis {max_house1} €"
+  },
+  {
+   "t": "Uferpartien und Gärten der Fraueninsel",
+   "d": "Landschaftsstudien in Öl auf Karton oder Holz, meist ohne Figuren.",
+   "bsp": "oft 400–1.200 €"
+  },
+  {
+   "t": "Große Genrebilder",
+   "d": "Ausgeführte Atelierbilder der 1880er Jahre, selten im Handel.",
+   "bsp": "„Lustige Fahrt“ (1883): rund {max_hammer} €"
+  },
+  {
+   "t": "Zeichnungen und Postkarten",
+   "d": "Bleistiftskizzen, Studienblätter und kleine Aquarelle auf Postkarten.",
+   "bsp": "50–400 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Karl Raupp wert?",
+   "a": "Ölbilder und Ölstudien brachten bei Gailer am Chiemsee {years_new} meist {q1_new_main} bis {q3_new_main} € Zuschlag; der Median aller {n_paint} seit 2021 verkauften liegt bei {med_all} €. Szenen mit Menschen im Kahn liegen darüber, bei Gailer bis {max_house1} €; ein großes Bild von 1883 brachte rund {max_hammer} €. Dazu kommt das Aufgeld des Hauses."
+  },
+  {
+   "q": "Wo werden Raupp-Bilder verkauft?",
+   "a": "Vor allem am Chiemsee: {n_house1} der {n_lots} geprüften Lose versteigerte Gailer in Breitbrunn. Einzelne Bilder, darunter das große Familienbild „Lustige Fahrt“, kamen bei Karl & Faber und Ketterer in München und beim Dorotheum in Wien zum Aufruf."
+  },
+  {
+   "q": "Warum bringt ein kleines Bild manchmal mehr als ein großes?",
+   "a": "Bei Raupp zählt das Motiv mehr als das Format. „Mädchen im Kahn vor der Fraueninsel“ (9,3 × 14 cm) brachte 3.000 €, die „Überfahrt zur Fraueninsel“ (50 × 76,5 cm) 1.300 €. Gefragt sind vor allem Menschen im Boot."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "An der Signatur „K. Raupp“, bei ausgeführten Bildern oft mit „München“ und Jahr, an Pinselspuren statt eines gleichmäßigen Druckbildes und an der Herkunft. Nachlassstempel auf der Rückseite kommen vor. Gutachten erstellt Gailer am Chiemsee, das an einem Werkverzeichnis arbeitet."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Noch nicht veröffentlicht. Gailer am Chiemsee arbeitet daran und nimmt Werke zur Aufnahme an. Kataloge verweisen bis dahin auf Boetticher, „Malerwerke des 19. Jahrhunderts“."
+  },
+  {
+   "q": "Was ist eine Bleistiftskizze von Raupp wert?",
+   "a": "Wenig: Zeichnungen, Studienblätter und kleine Postkartenaquarelle brachten bei Gailer seit 2021 zwischen 50 und 400 € Zuschlag."
+  }
+ ],
+ "methodik_extra": "Gailer nennt auf der Künstlerseite nur verkaufte Lose, mit Ergebnis einschließlich Aufgeld, ohne Losnummer und ohne Schätzung. Laut Versteigerungsbedingungen (Stand Januar 2026) beträgt das Aufgeld 28 % einschließlich Umsatzsteuer, auf volle Euro gekürzt; die Ergebnisse ab August 2023 ergeben so runde Zuschläge. Die Ergebnisse der Auktionen 1 bis 7 (Mai 2021 bis Januar 2023) passen nicht zu 28 %, aber genau zu 25 %; diese acht Zuschläge sind geschätzt. Vier Konvolute mehrerer Zeichnungen (Gailer 2023 und 2024, 89 bis 294 € mit Aufgeld) sind nicht aufgenommen. Die beiden Karl-&-Faber-Ergebnisse stammen nur von art.salon und sind mit dem Regelaufgeld von 25 % laut Katalog 302 zurückgerechnet (geschätzt); die Losangaben stammen aus den Katalogen. Ketterer: Ergebnis 6.000 € inklusive Aufgeld aus der Ketterer-Liste verkaufter Raupp-Objekte; das Los war für Regel- und Differenzbesteuerung gekennzeichnet, nur 25 % (Regelbesteuerung laut Katalog 532) ergibt einen runden Zuschlag. Die zwei Dorotheum-Gemälde von 2024 (Lose 631 und 652, je 14.300 € einschließlich Käufergebühr und Umsatzsteuer, mit 30 % laut Tarif ab März 2023 je 11.000 €) fehlen in der Tabelle, weil ihre Losseiten nicht abrufbar und Titel und Technik deshalb unbekannt waren. Ebenso fehlen zwei Dorotheum-Lose ohne Titel aus Online-Auktionen (April 2022, 1.024 € mit Aufgeld; April 2026, ohne Ergebnis), zwei undatierte Zuschläge bei Yves Siebers („Gemüsehändlerin“ und „Stürmische Überfahrt“, je 3.600 €) und ein undatiertes Los bei Mehlis. Van Ham (englische Seiten nicht abrufbar, deutsche per robots.txt gesperrt) und Neumeister (Website nicht abrufbar) sind nicht geprüft; Lempertz führt seit 2021 kein Raupp-Los.",
+ "quellen": [
+  {
+   "t": "Gailer Kunstauktionshaus am Chiemsee, Künstlerseite Karl Raupp (Ergebnisse, Werkverzeichnis)",
+   "u": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp"
+  },
+  {
+   "t": "Gailer, Versteigerungsbedingungen (Stand Januar 2026)",
+   "u": "https://www.gailerauktionen.de/kaufen/versteigerungsbedingungen"
+  },
+  {
+   "t": "Gailer, Impressum (Breitbrunn am Chiemsee)",
+   "u": "https://www.gailerauktionen.de/impressum"
+  },
+  {
+   "t": "Gailer, Künstlerseite Fritz Raupp",
+   "u": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/fritz-raupp"
+  },
+  {
+   "t": "Karl & Faber, Katalog Auktion 302 (16. Juni 2021), Los 158, mit Versteigerungsbedingungen",
+   "u": "https://www.karlundfaber.de/_media/2021/02/karlundfaber_katalog_auktion302_am_19jh.pdf"
+  },
+  {
+   "t": "art.salon, Karl Raupp „Lustige Fahrt (Familienausflug)“, Karl & Faber 16. Juni 2021",
+   "u": "https://www.art.salon/artwork/karl-raupp_lustige-fahrt-familienausflug_AID1034774"
+  },
+  {
+   "t": "Karl & Faber, Katalog Auktion 306 (24. November 2021), Los 82",
+   "u": "https://www.karlundfaber.de/_media/2021/11/306_am_online.pdf"
+  },
+  {
+   "t": "art.salon, Karl Raupp „Stillende Frau in einem Kahn am Chiemseeufer“, Karl & Faber 18. Mai 2022",
+   "u": "https://www.art.salon/artwork/karl-raupp_stillende-frau-in-einem-kahn-am-chiemseeufer_AID1037516"
+  },
+  {
+   "t": "Karl & Faber, Auktion 255, Karl Raupp (Echtheitsbestätigung der Witwe)",
+   "u": "https://www.karlundfaber.de/en/auctions/255/old-masters-19th-century-art/2550209/"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 532 (10. Dezember 2022), Los 370, mit Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-532-AM.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Liste „Karl Raupp – von Ketterer Kunst verkaufte Objekte“",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?anummer=394&detail=1&obnr=112003036"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 291 (7. Dezember 2004), Los 107 „Frau im Kahn vor Frauenchiemsee“",
+   "u": "https://www.kettererkunst.com/details-e.php?obnr=103007400&anummer=291"
+  },
+  {
+   "t": "Dorotheum, Künstlerseite Karl Raupp (Lose und erzielte Preise)",
+   "u": "https://www.dorotheum.com/en/k/karl-raupp/"
+  },
+  {
+   "t": "Dorotheum, Gemälde des 19. Jahrhunderts, 25. April 2024 (Los 631)",
+   "u": "https://www.dorotheum.com/de/a/104408/"
+  },
+  {
+   "t": "Dorotheum, Gemälde des 19. Jahrhunderts, 23. Oktober 2024 (Lose 646 und 652)",
+   "u": "https://www.dorotheum.com/de/a/108171/"
+  },
+  {
+   "t": "Dorotheum, „Lustige Fahrt“, Los 646 (Losseite mit Provenienz)",
+   "u": "https://www.dorotheum.com/de/l/9207059/"
+  },
+  {
+   "t": "Dorotheum, Gebührentarif für Versteigerungen (gültig ab 1. März 2023)",
+   "u": "https://fahrzeuge.dorotheum.com:443/fileadmin/user_upload/Download/Agb/VSTGB_2023/Gebuehrentarif_Vstg_E_2023.pdf"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Karl Raupp",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/raupp-karl.html"
+  },
+  {
+   "t": "Wikipedia: Karl Raupp",
+   "u": "https://de.wikipedia.org/wiki/Karl_Raupp"
+  },
+  {
+   "t": "Wikipedia: Künstlerkolonie Frauenchiemsee",
+   "u": "https://de.wikipedia.org/wiki/K%C3%BCnstlerkolonie_Frauenchiemsee"
+  },
+  {
+   "t": "Wikipedia (englisch): Karl Raupp",
+   "u": "https://en.wikipedia.org/wiki/Karl_Raupp"
+  },
+  {
+   "t": "Deutsche Biographie: Raupp, Karl (GND 119455803)",
+   "u": "https://www.deutsche-biographie.de/sfzR1060.html"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Gailer",
+   "date": "2023-08-05",
+   "sale": "10",
+   "lot": "o. Nr. (Mutter mit Kind im Kahn vor der Fraueninsel)",
+   "src": "Gailer, Auktion 10",
+   "title": "Mutter mit Kind im Kahn vor der Fraueninsel",
+   "year": "1907",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 39,
+   "w": 31.7,
+   "hammer": 6600,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 8.448 € (mit Aufgeld); mit 28 % zurückgerechnet 6.600 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-09-26",
+   "sale": "27",
+   "lot": "o. Nr. (Schilfschneiderin am Ufer der Fraueninsel)",
+   "src": "Gailer, Auktion 27",
+   "title": "Schilfschneiderin am Ufer der Fraueninsel",
+   "tech": "Öl auf Leinwand, doubliert",
+   "medium": "lw",
+   "h": 18.5,
+   "w": 39,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 7.680 € (mit Aufgeld); mit 28 % zurückgerechnet 6.000 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-07-19",
+   "sale": "22",
+   "lot": "o. Nr. (Stürmische Heimfahrt)",
+   "src": "Gailer, Auktion 22",
+   "title": "Stürmische Heimfahrt",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 30.5,
+   "w": 50.5,
+   "hammer": 4300,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 5.504 € (mit Aufgeld); mit 28 % zurückgerechnet 4.300 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2021-05-29",
+   "sale": "1",
+   "lot": "o. Nr. (Stürmische Überfahrt)",
+   "src": "Gailer, Auktion 1",
+   "title": "Stürmische Überfahrt",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 30,
+   "w": 50,
+   "hammer": 3700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 4.625 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 3.700 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-07-19",
+   "sale": "22",
+   "lot": "o. Nr. (Erste Fahrt (Chiemsee))",
+   "src": "Gailer, Auktion 22",
+   "title": "Erste Fahrt (Chiemsee)",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 26.5,
+   "w": 17,
+   "hammer": 3400,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 4.352 € (mit Aufgeld); mit 28 % zurückgerechnet 3.400 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Mädchen im Kahn vor der Fraueninsel)",
+   "src": "Gailer, Auktion 25",
+   "title": "Mädchen im Kahn vor der Fraueninsel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 9.3,
+   "w": 14,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 3.840 € (mit Aufgeld); mit 28 % zurückgerechnet 3.000 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Plausch am Ufer der Fraueninsel)",
+   "src": "Gailer, Auktion 14",
+   "title": "Plausch am Ufer der Fraueninsel",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 14,
+   "w": 21,
+   "hammer": 2800,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 3.584 € (mit Aufgeld); mit 28 % zurückgerechnet 2.800 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-01-14",
+   "sale": "7",
+   "lot": "o. Nr. (Fischersfrau mit Kindern im Kahn)",
+   "src": "Gailer, Auktion 7",
+   "title": "Fischersfrau mit Kindern im Kahn",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 9.5,
+   "w": 16.5,
+   "hammer": 2400,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 3.000 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 2.400 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-01-14",
+   "sale": "7",
+   "lot": "o. Nr. (Abendsonne am Chiemsee)",
+   "src": "Gailer, Auktion 7",
+   "title": "Abendsonne am Chiemsee",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 40,
+   "w": 60,
+   "hammer": 2200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.750 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 2.200 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-01-18",
+   "sale": "20",
+   "lot": "o. Nr. (Mondaufgang am Chiemsee)",
+   "src": "Gailer, Auktion 20",
+   "title": "Mondaufgang am Chiemsee",
+   "year": "um 1900",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 30,
+   "w": 50,
+   "hammer": 2200,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.816 € (mit Aufgeld); mit 28 % zurückgerechnet 2.200 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2022-01-15",
+   "sale": "3",
+   "lot": "o. Nr. (Mutter mit Kind am Chiemseeufer)",
+   "src": "Gailer, Auktion 3",
+   "title": "Mutter mit Kind am Chiemseeufer",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 19.3,
+   "w": 29.2,
+   "hammer": 2200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.750 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 2.200 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2021-05-29",
+   "sale": "1",
+   "lot": "o. Nr. (Uferpartie auf der Fraueninsel)",
+   "src": "Gailer, Auktion 1",
+   "title": "Uferpartie auf der Fraueninsel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 28.1,
+   "w": 44,
+   "hammer": 1900,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.375 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 1.900 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Feierabend)",
+   "src": "Gailer, Auktion 25",
+   "title": "Feierabend",
+   "tech": "Öl auf Leinwand, doubliert",
+   "medium": "lw",
+   "h": 23.5,
+   "w": 43,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.304 € (mit Aufgeld); mit 28 % zurückgerechnet 1.800 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Viehtransport am Chiemsee)",
+   "src": "Gailer, Auktion 18",
+   "title": "Viehtransport am Chiemsee",
+   "year": "1898",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 24,
+   "w": 41,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.304 € (mit Aufgeld); mit 28 % zurückgerechnet 1.800 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Mutter mit Kind, im Kahn sitzend)",
+   "src": "Gailer, Auktion 18",
+   "title": "Mutter mit Kind, im Kahn sitzend",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 28,
+   "w": 24,
+   "hammer": 1600,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 2.048 € (mit Aufgeld); mit 28 % zurückgerechnet 1.600 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Garten auf der Krautinsel mit Schmetterlingen)",
+   "src": "Gailer, Auktion 14",
+   "title": "Garten auf der Krautinsel mit Schmetterlingen",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 41,
+   "w": 24,
+   "hammer": 1400,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 1.792 € (mit Aufgeld); mit 28 % zurückgerechnet 1.400 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-01-18",
+   "sale": "20",
+   "lot": "o. Nr. (Überfahrt zur Fraueninsel)",
+   "src": "Gailer, Auktion 20",
+   "title": "Überfahrt zur Fraueninsel",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50,
+   "w": 76.5,
+   "hammer": 1300,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 1.664 € (mit Aufgeld); mit 28 % zurückgerechnet 1.300 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-08-05",
+   "sale": "10",
+   "lot": "o. Nr. (Partie am Uferweg auf der Fraueninsel im Chiemsee)",
+   "src": "Gailer, Auktion 10",
+   "title": "Partie am Uferweg auf der Fraueninsel im Chiemsee",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 61,
+   "w": 38.4,
+   "hammer": 1200,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 1.536 € (mit Aufgeld); mit 28 % zurückgerechnet 1.200 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Auf der Fraueninsel)",
+   "src": "Gailer, Auktion 14",
+   "title": "Auf der Fraueninsel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 39.9,
+   "w": 48.2,
+   "hammer": 1100,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 1.408 € (mit Aufgeld); mit 28 % zurückgerechnet 1.100 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Gartenecke auf der Fraueninsel mit Schierling)",
+   "src": "Gailer, Auktion 18",
+   "title": "Gartenecke auf der Fraueninsel mit Schierling",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 40,
+   "w": 22.1,
+   "hammer": 850,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 1.088 € (mit Aufgeld); mit 28 % zurückgerechnet 850 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-01-18",
+   "sale": "20",
+   "lot": "o. Nr. (Chiemseeidyll)",
+   "src": "Gailer, Auktion 20",
+   "title": "Chiemseeidyll",
+   "tech": "Öl auf Holz (vom Künstler vorgesehen als Fächerbild)",
+   "medium": "karton",
+   "h": 9.5,
+   "w": 28.5,
+   "hammer": 650,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 832 € (mit Aufgeld); mit 28 % zurückgerechnet 650 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Uferpartie auf der Fraueninsel)",
+   "src": "Gailer, Auktion 25",
+   "title": "Uferpartie auf der Fraueninsel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 34.5,
+   "w": 61,
+   "hammer": 600,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 768 € (mit Aufgeld); mit 28 % zurückgerechnet 600 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-01-14",
+   "sale": "7",
+   "lot": "o. Nr. (Fischerbub von Frauenchiemsee)",
+   "src": "Gailer, Auktion 7",
+   "title": "Fischerbub von Frauenchiemsee",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 31.5,
+   "w": 43.5,
+   "hammer": 580,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 725 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 580 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben; gleiches Format 31,5 × 43,5 cm wie „Fischerbub von Frauenchiemsee“ (Auktion 7 / Auktion 18), vermutlich dasselbe Bild"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-01-18",
+   "sale": "20",
+   "lot": "o. Nr. (Plätte mit Ruder in der Lände auf Frauenchiemsee)",
+   "src": "Gailer, Auktion 20",
+   "title": "Plätte mit Ruder in der Lände auf Frauenchiemsee",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "karton",
+   "h": 25,
+   "w": 32,
+   "hammer": 550,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 704 € (mit Aufgeld); mit 28 % zurückgerechnet 550 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-08-05",
+   "sale": "10",
+   "lot": "o. Nr. (Motiv auf der Krautinsel im Chiemsee)",
+   "src": "Gailer, Auktion 10",
+   "title": "Motiv auf der Krautinsel im Chiemsee",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 39,
+   "w": 60.4,
+   "hammer": 550,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 704 € (mit Aufgeld); mit 28 % zurückgerechnet 550 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2023-01-14",
+   "sale": "7",
+   "lot": "o. Nr. (Fischerin von Frauenchiemsee mit Ruder)",
+   "src": "Gailer, Auktion 7",
+   "title": "Fischerin von Frauenchiemsee mit Ruder",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 40,
+   "w": 27,
+   "hammer": 500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 625 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 500 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben; Maße: ca."
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Wolken über dem Chiemsee)",
+   "src": "Gailer, Auktion 25",
+   "title": "Wolken über dem Chiemsee",
+   "tech": "Öl auf Leinwand auf Hartfaser",
+   "medium": "karton",
+   "h": 24.8,
+   "w": 33.5,
+   "hammer": 450,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 576 € (mit Aufgeld); mit 28 % zurückgerechnet 450 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Postkarte: Josef Wopfner am Chiemsee malend)",
+   "src": "Gailer, Auktion 14",
+   "title": "Postkarte: Josef Wopfner am Chiemsee malend",
+   "year": "1905",
+   "tech": "Bleistift, Aquarell auf Papier",
+   "medium": "papier",
+   "h": 9,
+   "w": 14.1,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 512 € (mit Aufgeld); mit 28 % zurückgerechnet 400 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-07-19",
+   "sale": "22",
+   "lot": "o. Nr. (Voralpenlandschaft)",
+   "src": "Gailer, Auktion 22",
+   "title": "Voralpenlandschaft",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 16.3,
+   "w": 35.5,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 512 € (mit Aufgeld); mit 28 % zurückgerechnet 400 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Fischerbub von Frauenchiemsee, im Kahn stehend mit Ruder (Studie))",
+   "src": "Gailer, Auktion 18",
+   "title": "Fischerbub von Frauenchiemsee, im Kahn stehend mit Ruder (Studie)",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 31.5,
+   "w": 43.5,
+   "hammer": 380,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 486 € (mit Aufgeld); mit 28 % zurückgerechnet 380 €; Losnummer auf der Künstlerseite nicht angegeben; gleiches Format 31,5 × 43,5 cm wie „Fischerbub von Frauenchiemsee“ (Auktion 7 / Auktion 18), vermutlich dasselbe Bild"
+  },
+  {
+   "house": "Gailer",
+   "date": "2025-01-18",
+   "sale": "20",
+   "lot": "o. Nr. (Stilles Ufer (Chiemsee))",
+   "src": "Gailer, Auktion 20",
+   "title": "Stilles Ufer (Chiemsee)",
+   "year": "um 1890",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "karton",
+   "h": 24,
+   "w": 34,
+   "hammer": 380,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 486 € (mit Aufgeld); mit 28 % zurückgerechnet 380 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Schilfufer)",
+   "src": "Gailer, Auktion 18",
+   "title": "Schilfufer",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "karton",
+   "h": 21.1,
+   "w": 32.7,
+   "hammer": 360,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 460 € (mit Aufgeld); mit 28 % zurückgerechnet 360 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Adelholzen im Chiemgau)",
+   "src": "Gailer, Auktion 25",
+   "title": "Adelholzen im Chiemgau",
+   "year": "um 1900",
+   "tech": "Gouache auf Papier",
+   "medium": "papier",
+   "h": 9.2,
+   "w": 14.1,
+   "hammer": 300,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 384 € (mit Aufgeld); mit 28 % zurückgerechnet 300 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Blattgröße"
+  },
+  {
+   "house": "Gailer",
+   "date": "2021-10-30",
+   "sale": "2",
+   "lot": "o. Nr. (Die Leiden des jungen Werther)",
+   "src": "Gailer, Auktion 2",
+   "title": "Die Leiden des jungen Werther",
+   "year": "1875",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 26,
+   "w": 19.5,
+   "hammer": 250,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 312 € (mit Aufgeld); 28 % ergibt keinen runden Zuschlag, 25 % ergibt 250 €; Satz 2021 bis Januar 2023 nicht prüfbar; Losnummer auf der Künstlerseite nicht angegeben; Maße: Blattgröße"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Bäuerin am Chiemseeufer)",
+   "src": "Gailer, Auktion 18",
+   "title": "Bäuerin am Chiemseeufer",
+   "tech": "Aquarell auf Blanko-Postkarte",
+   "medium": "papier",
+   "h": 9.1,
+   "w": 13.9,
+   "hammer": 240,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 307 € (mit Aufgeld); mit 28 % zurückgerechnet 240 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Blattgröße"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Auf der Fraueninsel)",
+   "src": "Gailer, Auktion 25",
+   "title": "Auf der Fraueninsel",
+   "tech": "Bleistift auf festem Papier",
+   "medium": "papier",
+   "h": 22.5,
+   "w": 29,
+   "hammer": 190,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 243 € (mit Aufgeld); mit 28 % zurückgerechnet 190 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2026-04-18",
+   "sale": "25",
+   "lot": "o. Nr. (Uferpartie auf der Fraueninsel mit Blick auf Gstadt)",
+   "src": "Gailer, Auktion 25",
+   "title": "Uferpartie auf der Fraueninsel mit Blick auf Gstadt",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 18.3,
+   "w": 27.5,
+   "hammer": 150,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 192 € (mit Aufgeld); mit 28 % zurückgerechnet 150 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-06-01",
+   "sale": "16",
+   "lot": "o. Nr. (Möwen (beidseitig))",
+   "src": "Gailer, Auktion 16",
+   "title": "Möwen (beidseitig)",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 15,
+   "w": 22.3,
+   "hammer": 110,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 140 € (mit Aufgeld); mit 28 % zurückgerechnet 110 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Garten auf der Fraueninsel)",
+   "src": "Gailer, Auktion 14",
+   "title": "Garten auf der Fraueninsel",
+   "year": "1903",
+   "tech": "Bleistift auf getöntem Papier",
+   "medium": "papier",
+   "h": 18,
+   "w": 19.6,
+   "hammer": 100,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 128 € (mit Aufgeld); mit 28 % zurückgerechnet 100 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Uferpartie am Chiemsee)",
+   "src": "Gailer, Auktion 14",
+   "title": "Uferpartie am Chiemsee",
+   "tech": "Öl auf Karton (verschmutzt)",
+   "medium": "karton",
+   "h": 37,
+   "w": 60,
+   "hammer": 100,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 128 € (mit Aufgeld); mit 28 % zurückgerechnet 100 €; Losnummer auf der Künstlerseite nicht angegeben"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-01-13",
+   "sale": "14",
+   "lot": "o. Nr. (Bauernmädchen)",
+   "src": "Gailer, Auktion 14",
+   "title": "Bauernmädchen",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 21.2,
+   "w": 15,
+   "hammer": 90,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 115 € (mit Aufgeld); mit 28 % zurückgerechnet 90 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Studienblatt mit Dame)",
+   "src": "Gailer, Auktion 18",
+   "title": "Studienblatt mit Dame",
+   "year": "1890",
+   "tech": "Feder auf Papier",
+   "medium": "papier",
+   "h": 20,
+   "w": 15.1,
+   "hammer": 50,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 64 € (mit Aufgeld); mit 28 % zurückgerechnet 50 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Gailer",
+   "date": "2024-09-21",
+   "sale": "18",
+   "lot": "o. Nr. (Chiemseeufer)",
+   "src": "Gailer, Auktion 18",
+   "title": "Chiemseeufer",
+   "tech": "Bleistift auf Papier (aus einem Skizzenbuch)",
+   "medium": "papier",
+   "h": 24.3,
+   "w": 21.5,
+   "hammer": 50,
+   "status": "v",
+   "url": "https://www.gailerauktionen.de/kuenstlersuche/unsere-kuenstler/karl-raupp",
+   "note": "Gailer-Künstlerseite: Ergebnis 64 € (mit Aufgeld); mit 28 % zurückgerechnet 50 €; Losnummer auf der Künstlerseite nicht angegeben; Maße: Sichtmaß"
+  },
+  {
+   "house": "Karl & Faber",
+   "date": "2021-06-16",
+   "sale": "302 Alte Meister & Kunst des 19. Jahrhunderts",
+   "lot": "158",
+   "title": "Lustige Fahrt (Familienausflug)",
+   "year": "1883",
+   "tech": "Öl auf Leinwand, doubliert",
+   "medium": "lw",
+   "h": 71.4,
+   "w": 129.8,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 14000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.art.salon/artwork/karl-raupp_lustige-fahrt-familienausflug_AID1034774",
+   "note": "Ergebnis 17.500 € nur über art.salon (Karl & Faber nennt Ergebnisse inkl. Aufgeld); Katalog 302: Regelaufgeld 25 % bis 500.000 €, ergibt 14.000 € (27 % oder 32 % nicht rund); Losdaten aus dem Katalog-PDF; „Signiert, datiert und mit ‚München‘ ortsbezeichnet unten links“; Provenienz Neumeister 12.3.2008, Los 745"
+  },
+  {
+   "house": "Karl & Faber",
+   "date": "2021-11-24",
+   "sale": "306 Alte Meister & Kunst des 19. Jahrhunderts",
+   "lot": "82",
+   "title": "Pendants: Im Birkenwald (2 Bilder)",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65,
+   "w": 33.3,
+   "lo": 3500,
+   "hi": 4500,
+   "status": "n",
+   "url": "https://www.karlundfaber.de/_media/2021/11/306_am_online.pdf",
+   "note": "Katalog 306; zwei Bilder, 65 × 33,3 cm und 65 × 33,6 cm; „Signiert unten links (1). Verso und auf dem Keilrahmen mit dem Nachlassstempel“; kein Ergebnis gefunden"
+  },
+  {
+   "house": "Karl & Faber",
+   "date": "2022-05-18",
+   "sale": "309 Alte Meister & Kunst des 19. Jahrhunderts",
+   "lot": "94",
+   "title": "Stillende Frau in einem Kahn am Chiemseeufer",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 16.4,
+   "w": 32.4,
+   "hammer": 1700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.art.salon/artwork/karl-raupp_stillende-frau-in-einem-kahn-am-chiemseeufer_AID1037516",
+   "note": "Ergebnis 2.125 € nur über art.salon; 25 % ergibt 1.700 € (27 % nicht rund), Satz für Mai 2022 nicht belegt; Losseite von Karl & Faber nicht abrufbar; „Signiert unten rechts“"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-12-10",
+   "sale": "532 Kunst des 19. Jahrhunderts",
+   "lot": "370",
+   "title": "Kahnfahrt auf dem Chiemsee vor der Fraueninsel",
+   "year": "wohl 1870/80er Jahre",
+   "tech": "Öl auf Malpappe",
+   "medium": "karton",
+   "h": 57.7,
+   "w": 39.5,
+   "lo": 3000,
+   "hi": 4000,
+   "hammer": 4800,
+   "status": "v",
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?anummer=394&detail=1&obnr=112003036",
+   "note": "Ergebnis 6.000 € inkl. Aufgeld in der Ketterer-Liste „Karl Raupp – von Ketterer Kunst verkaufte Objekte“ (auf der verlinkten Ketterer-Seite); Los „R/D“; Katalog 532: Regelbesteuerung 25 % ergibt 4.800 €, Differenzbesteuerung 32 % nicht rund; Losdaten aus dem Katalog-PDF; „Links unten signiert“"
+  },
+  {
+   "house": "Dorotheum",
+   "date": "2024-10-23",
+   "sale": "Gemälde des 19. Jahrhunderts",
+   "lot": "646",
+   "title": "Lustige Fahrt",
+   "year": "1883",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 130,
+   "lo": 16000,
+   "hi": 22000,
+   "status": "n",
+   "url": "https://www.dorotheum.com/de/l/9207059/",
+   "note": "„signiert, datiert K. Raupp München 1883“; Maße 80 × 130 cm gerahmt laut Dorotheum (Karl & Faber 2021: 71,4 × 129,8 cm); Provenienz u. a. Karl & Faber 16.6.2021, Los 158; kein Ergebnis angezeigt"
+  }
+ ]
+}

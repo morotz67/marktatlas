@@ -258,9 +258,12 @@
    "slug": "karl-raupp",
    "name": "Karl Raupp",
    "wave": 1,
-   "status": "claimed",
+   "status": "done",
    "eigener_bestand": true,
-   "claimed_at": "2026-12-07T07:11:55Z"
+   "claimed_at": "2026-12-07T07:11:55Z",
+   "done_at": "2026-12-07T07:50:58Z",
+   "lots": 48,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); Gailer 43, Karl & Faber 3, Ketterer 1, Dorotheum 1; offen: Dorotheum Lose 631 (25.04.2024) und 652 (23.10.2024), je 14.300 € inkl., Losseiten nicht abrufbar (Titel/Technik fehlen), Dorotheum Online 14.04.2022 Los 163 und 01.04.2026 Los 236 ohne Titel; Van Ham (en-Seiten nicht abrufbar, „Fischerjunge“ nur auf gesperrter de-Seite), Neumeister (nicht abrufbar), Siebers 2 undatierte Zuschläge, Mehlis Kat. 108 ohne Datum; 4 Gailer-Konvolute nicht aufgenommen"
   },
   {
    "slug": "heinrich-nauen",
