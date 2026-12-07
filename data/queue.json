@@ -349,7 +349,8 @@
    "slug": "hans-peter-feddersen",
    "name": "Hans Peter Feddersen",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T12:39:18Z"
   },
   {
    "slug": "louis-douzette",
