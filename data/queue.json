@@ -290,8 +290,10 @@
    "slug": "carl-reiser",
    "name": "Carl Reiser",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T09:34:13Z"
+   "status": "zu_wenig_daten",
+   "claimed_at": "2026-12-07T09:34:13Z",
+   "done_at": "2026-12-07T09:41:13Z",
+   "note": "nur 3 belegte Lose seit 2021: Mehlis 104/4205 „Die freche Perle“ (Tuschezeichnung 1928, Zuschlag 170 €), Mehlis 107/4357 „Ein Faschingsbild“ (Tusche, 70 €), Neumeister 408/1191 „Straße in Garmisch im Winter“ (30.03.2023, Öl/Lw 70 × 90, VIL 1.690 € = 1.300 × 1,30). Nicht prüfbar: Karl & Faber 2022/2024 (Sonnenblumen, Blumenstillleben; Website SERVER_ERROR), Hargesheimer 03/2022 (robots.txt), Henry’s 07/2025 (robots unreachable), Schloss Ahlden 12/2025 (Losseiten ohne Ergebnis), The Bidder (USD)"
   },
   {
    "slug": "otto-ritschl",
