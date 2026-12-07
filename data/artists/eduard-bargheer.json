@@ -1,0 +1,1020 @@
+{
+ "slug": "eduard-bargheer",
+ "name": "Eduard Bargheer",
+ "status": "published",
+ "region": "moor",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1901-12-25",
+  "place": "Hamburg",
+  "text": "25. Dezember 1901 Hamburg-Finkenwerder"
+ },
+ "death": {
+  "date": "1979-07-01",
+  "place": "Hamburg",
+  "text": "1. Juli 1979 Hamburg-Blankenese"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Eduard_Bargheer",
+  "https://en.wikipedia.org/wiki/Eduard_Bargheer"
+ ],
+ "sort_name": "Bargheer",
+ "split_year": 2025,
+ "ort": "Hamburg",
+ "list_line": "Hamburg und Ischia, Aquarelle · Zuschlag meist 1.450–3.300 €",
+ "lead": "Hamburger Maler, der ab 1939 vor allem auf Ischia lebte und für seine hellen Aquarelle aus dem Süden bekannt ist. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Lebensorte",
+   "Hamburg (Finkenwerder, Blankenese), ab 1939 Forio auf Ischia"
+  ],
+  [
+   "Hauptmotive",
+   "Ischia und Forio, Elbe und Hamburger Hafen, Nordafrika"
+  ],
+  [
+   "Ausstellungen",
+   "documenta 1955 und 1959"
+  ],
+  [
+   "Werkverzeichnis",
+   "Druckgrafik (Rosenbach); für Gemälde nennt Stahl „Henze“"
+  ],
+  [
+   "Nachlass",
+   "Stiftung Eduard Bargheer Museum, Hamburg"
+  ]
+ ],
+ "marktwert": "Aquarelle und Gouachen seit 2021 meist 1.450 bis 3.300 € Zuschlag (Median 2.400 €), Ölbilder im Median {med_all} €; Spitze rund {max_hammer} € für ein großes Hamburger Hafenaquarell",
+ "absatzmarkt": "Hamburg (Stahl)",
+ "headline": "Ein Hamburger Markt: Aquarelle meist 1.450 bis 3.300 €, das Hafenpanorama rund {max_hammer} €",
+ "kurz": "Eduard Bargheer wird vor allem in Hamburg gehandelt: {n_house1} der {n_lots} geprüften Lose von {period} kamen von {house1}. Den Markt tragen Aquarelle von Ischia, aus Nordafrika und von der Elbe. Die Hälfte der 27 verkauften Aquarelle und Gouachen brachte zwischen 1.450 und 3.300 € Zuschlag, der Median liegt bei 2.400 €. Ölbilder sind selten; die {n_paint} verkauften brachten im Median {med_all} €, das teuerste rund {max_all} €. Weit darüber lag ein fast eineinhalb Meter breites Aquarell des Hamburger Hafens: rund {max_hammer} € bei {max_house} {max_year}.",
+ "figs": [
+  [
+   "rund {max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, Aquarell, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "2.400 €",
+   "Median-Zuschlag der 27 verkauften Aquarelle und Gouachen, {period}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} verkauften Ölbilder und Ölstudien"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag; die Stahl-Liste zeigt nur verkaufte Lose, die Quote ist daher zu hoch"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den Preis bestimmen Motiv, Format und Zustand. Am höchsten liegen Hamburger Motive aus den 1920er und 1930er Jahren: das „Hafenpanorama Hamburg“ rund {max_hammer} €, das Ölbild „Blumen in einer Vase“ (1920er Jahre) rund {max_all} €, Finkenwerder-Ansichten 2.200 bis 4.400 €.",
+   "Bei gleichem Format streuen die Aquarelle stark. In derselben Stahl-Auktion vom März 2025 brachte „Südliche Stadt am Abend“ (1953, 31 × 43 cm) rund 3.400 €, „Südliche Stadt bei Nacht“ (1948, 31,5 × 43 cm) rund 1.000 €. Kleine Blätter um 22 × 28 cm lagen zwischen rund 600 € (mit Fehlstelle) und 3.300 €.",
+   "Außerhalb Hamburgs ist das Angebot kleiner und die Preise sind niedriger: Van Ham verkaufte seit 2021 drei Aquarelle für 800 bis 2.800 €, Quittenbaum ein großes Blatt von 1948 für 1.000 €. Drei Lose bei Grisebach und zwei bei Van Ham blieben ohne Ergebnis.",
+   "Ein Sonderfall ist das große Fliesenbild „Fischer“ (1966, 120,5 × 144 cm): Bei Stahl stieg es im Juni 2026 vom Startpreis 2.500 € auf 11.400 € mit Aufgeld, rund 9.000 € Zuschlag."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Stahl 22 % plus Umsatzsteuer, zusammen 26,18 %, bei Van Ham 32 % (2021 bei einem Los 29 %). Stahl veröffentlicht nur den Preis mit Aufgeld; die Stahl-Zuschläge auf dieser Seite sind daher zurückgerechnet.",
+  "spitzen": "Das höchste belegte Ergebnis ist das „Hafenpanorama Hamburg“ (Aquarell, 48 × 147,5 cm): 41.600 € mit Aufgeld bei Stahl am 25. Februar 2023, in einer Auktion mit der Sammlung einer norddeutschen Finanzgesellschaft. Das teuerste Ölbild seit 2021 war „Blumen in einer Vase“ mit 13.900 € mit Aufgeld (September 2021)."
+ },
+ "euro_ok": [
+  "1.450",
+  "41.600",
+  "11.400",
+  "13.900",
+  "10.700",
+  "8.200"
+ ],
+ "absatz": {
+  "text": [
+   "Bargheers Markt ist Hamburg. {n_house1} der {n_lots} geprüften Lose kamen von {house1}; sie stammen aus 17 Auktionen zwischen Mai 2021 und Juni 2026, oft mit mehreren Bargheer-Losen nebeneinander. Außerhalb Hamburgs brachte kein geprüftes Los mehr als 2.800 € Zuschlag.",
+   "Van Ham in Köln verkauft Bargheer vor allem in Online-Auktionen und zu niedrigeren Preisen. Grisebach bot 2025 und 2026 kleine Arbeiten auf Papier mit Schätzungen von 800 bis 1.500 € an, ohne veröffentlichtes Ergebnis."
+  ],
+  "liquiditaet": "Gut in Hamburg: Bei Stahl finden Aquarelle und Ölbilder regelmäßig Käufer, die Stahl-Liste zeigt allerdings nur verkaufte Lose. Außerhalb Hamburgs dünner: Von 12 geprüften Losen bei anderen Häusern blieben 5 ohne Zuschlag."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Meist „Bargheer“ mit zweistelliger Jahreszahl, etwa „Bargheer 64“, unten rechts oder links; frühe Bilder auch „E. Bargheer“. Auf italienischen Blättern steht rückseitig manchmal „Edoardo Bargheer“ mit italienischem Titel."
+   ],
+   [
+    "Bestätigung durch den Nachlass",
+    "Stahl lässt Werke von Dirk Justus bestätigen, der mit Peter Silze den Nachlass verwaltet und 2010 die Stiftung Eduard Bargheer Museum mitgründete. Bei älteren Losen nennen die Häuser Gutachten von Wolfgang Henze oder eine Bestätigung von Detlev Rosenbach."
+   ],
+   [
+    "Rückseiten",
+    "Bargheer hat Blätter und Kartons öfter beidseitig genutzt: ein zweites Aquarell, eine Federzeichnung oder eine Porträtstudie auf der Rückseite kommen in den geprüften Losen mehrfach vor."
+   ],
+   [
+    "Galerieetiketten",
+    "Häufige Herkunft sind Galerien, die ihn ausstellten, etwa die Galerie Alex Vömel in Düsseldorf oder die Galerie Rosenbach in Hannover. Solche Etiketten stützen die Provenienz."
+   ],
+   [
+    "Druck oder Unikat",
+    "Von Bargheer gibt es viele Lithografien und Holzschnitte. Ein Druck ist oft nummeriert und zeigt keine Wasserränder und Pinselspuren; zwei Holzschnitte von 1935 brachten bei Van Ham zusammen 400 €."
+   ],
+   [
+    "Zuschreibungen",
+    "Lose mit „zugeschrieben“ oder „Umkreis“ nicht mit Originalpreisen vergleichen."
+   ]
+  ],
+  "preis_drueckt": "Risse, Fehlstellen und Lichtschäden drücken den Preis: „Vor Marrakesch“ (1961) mit kleiner Fehlstelle brachte rund 600 €. Stahl beschreibt fast alle Aquarelle als „ungeprüft im Rahmen“; Ränder und Zustand zeigen sich erst ausgerahmt.",
+  "werkverzeichnis": "Für die Druckgrafik gibt es ein Werkverzeichnis (Detlev Rosenbach, Druckgraphik 1930–1974). Für Gemälde zitiert Stahl ein Verzeichnis „Henze“ (etwa „Henze 1954/14“). Für Aquarelle nannte keines der geprüften Lose eine Verzeichnisnummer; Auskunft gibt die Stiftung Eduard Bargheer Museum in Hamburg.",
+  "provenienz": "Bei Werken, die 1933–1945 den Besitzer wechselten, gehört die Provenienz geprüft. Viele Ischia-Blätter kamen direkt vom Künstler an Sammler, etwa „Auf Ischia“ (1951), laut Stahl 1952 bei ihm erworben."
+ },
+ "leben": {
+  "text": [
+   "Eduard Bargheer wurde am 25. Dezember 1901 auf Finkenwerder in Hamburg geboren, als Sohn eines Schulleiters. Er wurde zunächst Volksschullehrer und lernte Malerei an Hamburger Kunstschulen, unter anderem bei Friedrich Ahlers-Hestermann. 1925 reiste er erstmals nach Italien und blieb länger in Florenz. 1929 wurde er Mitglied der Hamburgischen Sezession, die sich 1933 auflöste, weil sie ihre jüdischen Mitglieder nicht ausschließen wollte.",
+   "1935 kaufte er ein Fischerhaus am Süllberg in Blankenese und besuchte Paul Klee in der Schweiz. 1939 ging er nach Italien, auf die Insel Ischia. Forio machte ihn 1948 zum Ehrenbürger, 1951 erhielt er zusätzlich die italienische Staatsbürgerschaft. Er stellte auf der documenta 1955 und 1959 aus und lehrte als Gast an der Hamburger Hochschule für bildende Künste (1957) und in Berlin (1963–1965). Reisen nach Afrika lieferten Motive aus Tunesien und Marokko.",
+   "Bargheer starb am 1. Juli 1979 in seinem Haus in Hamburg-Blankenese. Die Stiftung Eduard Bargheer Museum, 2010 von den Nachlassverwaltern gegründet, zeigt seinen Nachlass seit 2017 in einem Museum im Jenischpark."
+  ],
+  "museen": "Eduard Bargheer Museum, Hamburg (Jenischpark).",
+  "timeline": [
+   [
+    "1901",
+    "geboren auf Finkenwerder (Hamburg)"
+   ],
+   [
+    "1925",
+    "erste Italienreise, längerer Aufenthalt in Florenz"
+   ],
+   [
+    "1929",
+    "Mitglied der Hamburgischen Sezession"
+   ],
+   [
+    "1935",
+    "Fischerhaus am Süllberg in Blankenese"
+   ],
+   [
+    "1939",
+    "Übersiedlung nach Ischia"
+   ],
+   [
+    "1948",
+    "Ehrenbürger von Forio"
+   ],
+   [
+    "1955",
+    "documenta I, 1959 documenta II"
+   ],
+   [
+    "1979",
+    "gestorben in Hamburg-Blankenese"
+   ],
+   [
+    "2017",
+    "Eduard Bargheer Museum im Jenischpark"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Aquarelle aus Ischia und dem Süden",
+   "d": "Der Kern des Marktes: helle, aus Farbflächen gebaute Landschaften und Städte, meist um 32 × 43 cm oder kleiner.",
+   "bsp": "meist 1.450–3.300 €"
+  },
+  {
+   "t": "Hamburg, Elbe und Finkenwerder",
+   "d": "Ölbilder der 1920er und Aquarelle der 1930er Jahre aus seiner Heimat; hier liegen die höchsten Preise.",
+   "bsp": "Hafenpanorama: rund {max_hammer} €"
+  },
+  {
+   "t": "Ölbilder",
+   "d": "Selten im Handel: {n_paint} verkaufte Ölbilder und Ölstudien seit 2021, von Finkenwerder bis Ischia.",
+   "bsp": "Median {med_all} €"
+  },
+  {
+   "t": "Nordafrika",
+   "d": "Aquarelle aus Tunesien und Marokko aus den 1960er und 1970er Jahren, meist kleiner und günstiger.",
+   "bsp": "rund 600–2.200 €"
+  },
+  {
+   "t": "Druckgrafik und Wandbilder",
+   "d": "Lithografien und Holzschnitte bilden einen eigenen, günstigen Markt; dazu kommen Entwürfe für Mosaiken und Fliesenbilder."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Aquarell von Eduard Bargheer wert?",
+   "a": "Seit 2021 brachte die Hälfte der verkauften Aquarelle und Gouachen 1.450 bis 3.300 € Zuschlag, der Median liegt bei 2.400 €. Große Blätter mit Hamburger Motiven liegen deutlich darüber, kleine oder beschädigte Blätter darunter. Dazu kommt das Aufgeld des Hauses."
+  },
+  {
+   "q": "Was bringt ein Ölbild von Bargheer?",
+   "a": "Ölbilder sind selten. Die {n_paint} seit 2021 verkauften Ölbilder und Ölstudien brachten im Median {med_all} €, die meisten {q1_all} bis {q3_all} €; ein Blumenstillleben der 1920er Jahre erreichte rund {max_all} €."
+  },
+  {
+   "q": "Wo verkauft man einen Bargheer am besten?",
+   "a": "Der Markt liegt in Hamburg: {n_house1} der {n_lots} geprüften Lose kamen von {house1}, dort lagen auch die höchsten Preise. Van Ham und Grisebach verkauften seltener und günstiger."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "An der Signatur „Bargheer“ mit Jahreszahl, an Pinselspuren und Wasserrändern statt gleichmäßiger Druckflächen und an der Herkunft. Stahl lässt Werke vom Nachlassverwalter Dirk Justus bestätigen; Auskunft gibt die Stiftung Eduard Bargheer Museum in Hamburg."
+  },
+  {
+   "q": "Ist mein Blatt ein Aquarell oder eine Lithografie?",
+   "a": "Von Bargheer gibt es viele Farblithografien. Eine Nummerierung am Rand und gleichmäßige Farbflächen ohne Wasserränder sprechen für einen Druck. Drucke bringen meist nur einen Bruchteil eines Aquarells."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Für die Druckgrafik ja (Detlev Rosenbach, 1930–1974). Für Gemälde zitiert Stahl ein Verzeichnis „Henze“. Für Aquarelle nannte keines der geprüften Lose eine Nummer."
+  }
+ ],
+ "methodik_extra": "Stahl nennt auf Künstler- und Losseiten „Proceeds“: den Preis mit Aufgeld, auf volle hundert Euro gerundet. Laut Versteigerungsbedingungen beträgt das Aufgeld 22 % zuzüglich Umsatzsteuer, zusammen 26,18 %; alle Stahl-Zuschläge sind daher zurückgerechnet und geschätzt, auf etwa 50 Euro genau. Die Stahl-Künstlerseite zeigt nur verkaufte Lose, die Verkaufsquote ist deshalb zu hoch. Stahl versteigert Kunst an zweitägigen Terminen am zweiten Tag; so sind auch die Lose von September 2025 bis Juni 2026 datiert. Das Fliesenbild „Fischer“ (Juni 2026) ist nur über die Stahl-Künstlerseite belegt, die Losseite zeigte noch den Startpreis. Van Ham nennt Ergebnisse mit 32 % Aufgeld (2021 bei einem Los 29 %); Online-Losseiten haben kein Datum, Datum und teils Ergebnis stammen von veryimportantlot.com. Bei „Studie zu: Landgewinnung“ passt das Ergebnis dort nur zu 27 % Aufgeld, der Zuschlag ist geschätzt. Median und mittlere Hälfte der Aquarelle und Gouachen sind aus den verkauften Arbeiten auf Papier dieser Liste berechnet (das Hafenpanorama eingeschlossen). Nicht aufgenommen: zehn Van-Ham-Lose einer Online-Auktion um die Jahreswende 2024/25 und weitere Van-Ham-Onlinelose ohne prüfbares Datum; Stahl-Lose, deren Technik nicht auf einer abrufbaren Losseite stand (darunter „Finkenwerder“, September 2021, 10.700 € mit Aufgeld, und „Casablanca am Morgen“, November 2024, 8.200 € mit Aufgeld) oder deren Ergebnis nur in einer unvollständigen Abschrift der Künstlerseite stand; die Lose vom November 2026; Lose vor 2021. Ketterer, Lempertz und Karl & Faber zeigten auf den abrufbaren Seiten keine Bargheer-Ergebnisse seit 2021.",
+ "quellen": [
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Eduard Bargheer (Ergebnisse als „Proceeds“)",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/1215-eduard-bargheer"
+  },
+  {
+   "t": "Auktionshaus Stahl, Versteigerungsbedingungen (22 % Aufgeld zzgl. USt)",
+   "u": "https://www.auktionshaus-stahl.de/en/conditions-of-sale"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 23./24. Mai 2025, Seite 1 (Lose 328–332)",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/236-art-of-the-20th-and-21st-century"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham: „Prozession (auf Ischia)“, 24.10.2024",
+   "u": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-prozession-auf-ischiaeduard-bar-1331243"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham 1228: „Abstrakte Komposition“, 05.09.2024",
+   "u": "https://veryimportantlot.com/en/lot/view/abstrakte-kompositionabstrakte-komposition-1291889"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1104: „Figuren am Strand“, 16.09.2021",
+   "u": "https://veryimportantlot.com/en/lot/view/untitled-figuren-am-strand-616345"
+  },
+  {
+   "t": "Wikipedia (en): Eduard Bargheer",
+   "u": "https://en.wikipedia.org/wiki/Eduard_Bargheer"
+  },
+  {
+   "t": "hamburg.de: Eduard Bargheer Museum",
+   "u": "https://www.hamburg.de/kultur/ausstellung/museum/bargheer-museum-363526"
+  },
+  {
+   "t": "Stiftung Poll, Berlin: Biografie Eduard Bargheer",
+   "u": "https://poll-berlin.de/Stiftung/en/artist/eduard-bargheer/biography/"
+  },
+  {
+   "t": "Karl & Faber, Künstlerseite Eduard Bargheer (Biografie)",
+   "u": "https://www.karlundfaber.de/en/artists/eduard-bargheer/"
+  },
+  {
+   "t": "Ketterer Kunst, Biografie Eduard Bargheer",
+   "u": "https://kettererkunst.com/bio/EduardBargheer-1901-1979.php"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Stahl",
+   "date": "2021-05-08",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "344",
+   "title": "Kakteen",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 2500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/101436-eduard-bargheer-cacti",
+   "note": "Stahl nennt „Proceeds“ 3.200 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert „Bargheer“; Datum laut Stahl-Künstlerseite",
+   "h": 31.5,
+   "w": 21.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2021-09-25",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "246",
+   "title": "Leuchtturm in Kampen",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3600,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/102110-eduard-bargheer-leuchtturm-in-kampen",
+   "note": "Stahl nennt „Proceeds“ 4.500 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 36“; Datum laut Stahl-Künstlerseite",
+   "year": "1936",
+   "h": 48,
+   "w": 66
+  },
+  {
+   "house": "Stahl",
+   "date": "2021-09-25",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "482",
+   "title": "Blumen in einer Vase",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "hammer": 11000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/102179-eduard-bargheer-flowers-in-a-vase",
+   "note": "Stahl nennt „Proceeds“ 13.900 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert „Bargheer“; Echtheit bestätigt von Dirk Justus (Eduard-Bargheer-Haus); Datum laut Stahl-Künstlerseite",
+   "year": "1920er Jahre",
+   "h": 61,
+   "w": 50
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-05-07",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "492",
+   "title": "Fischer in Sant’Angelo auf Ischia",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/103717-eduard-bargheer-fischer-in-sant-angelo-auf-ischia",
+   "note": "Stahl nennt „Proceeds“ 4.000 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 46“; kleine Schäden",
+   "year": "1946",
+   "h": 20.5,
+   "w": 27.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-05-07",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "493",
+   "title": "Boote",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/103869-eduard-bargheer-boats",
+   "note": "Stahl nennt „Proceeds“ 2.100 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); kleine Beschädigung; Datum laut Stahl-Künstlerseite",
+   "h": 22,
+   "w": 28
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-05-07",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "494",
+   "title": "Grüne Dünen",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 2700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/103718-eduard-bargheer-green-dunes",
+   "note": "Stahl nennt „Proceeds“ 3.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 67“; Datum laut Stahl-Künstlerseite",
+   "year": "1967",
+   "h": 31.5,
+   "w": 43
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "Kunst und Antiquitäten",
+   "lot": "291",
+   "title": "Sturm auf Ischia",
+   "tech": "Tempera (Träger nicht angegeben)",
+   "medium": "papier",
+   "hammer": 3300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/105032-eduard-bargheer-storm-on-ischia",
+   "note": "Stahl nennt „Proceeds“ 4.200 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); Echtheit bestätigt von Dirk Justus (Bargheer-Nachlass); Auktion 25./26.11.2022, Kunst am zweiten Tag",
+   "year": "1947",
+   "h": 22,
+   "w": 27.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-02-25",
+   "sale": "Sammlung einer norddeutschen Finanzgesellschaft",
+   "lot": "16",
+   "title": "Hafenpanorama Hamburg",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 33000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/105906-eduard-bargheer-hafenpanorama-hamburg",
+   "note": "Stahl nennt „Proceeds“ 41.600 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert „Bargheer“; Datum und Auktion laut Stahl-Künstlerseite („25 February 2023: Collection of an Northgerman Finance-Company“); deutscher Titel aus der Adresse",
+   "h": 48,
+   "w": 147.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-05-13",
+   "sale": "Kunstauktion",
+   "lot": "345",
+   "title": "Der Gast",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/106458-eduard-bargheer-der-gast",
+   "note": "Stahl nennt „Proceeds“ 4.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten Mitte signiert und datiert „Bargheer 64“; Datum laut Stahl-Künstlerseite",
+   "year": "1964",
+   "h": 55,
+   "w": 81
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "Kunstauktion",
+   "lot": "249",
+   "title": "Tunesien",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1900,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/107361-eduard-bargheer-tunisia",
+   "note": "Stahl nennt „Proceeds“ 2.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 62“; Auktion 22./23.09.2023",
+   "year": "1962",
+   "h": 21.5,
+   "w": 32
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "Kunstauktion",
+   "lot": "251",
+   "title": "Boote am Strand",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1100,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/107115-eduard-bargheer-boote-am-strand",
+   "note": "Stahl nennt „Proceeds“ 1.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); Echtheit bestätigt von Dirk Justus (Bargheer-Haus Hamburg); Sammlung Hubertus Wald; Risse",
+   "year": "um 1947",
+   "h": 21.5,
+   "w": 27.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "Kunstauktion",
+   "lot": "254",
+   "title": "Segelboote am Ufer",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/107116-eduard-bargheer-segelboote-am-ufer",
+   "note": "Stahl nennt „Proceeds“ 1.600 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); Echtheit bestätigt von Dirk Justus (Bargheer-Haus Hamburg); Sammlung Hubertus Wald; kleiner Papierverlust",
+   "h": 21.5,
+   "w": 27.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-11-25",
+   "sale": "Kunstauktion",
+   "lot": "356",
+   "title": "Forio am Abend",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/108066-eduard-bargheer-forio-evening",
+   "note": "Stahl nennt „Proceeds“ 4.200 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 56“; Datum laut Stahl-Künstlerseite",
+   "year": "1956",
+   "h": 32.5,
+   "w": 48
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-11-25",
+   "sale": "Kunstauktion",
+   "lot": "355",
+   "title": "Südliche Berge",
+   "year": "1961",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "h": 21.5,
+   "w": 31.5,
+   "status": "n",
+   "url": "https://www.auktionshaus-stahl.de/en/article/107332-eduard-bargheer-southern-mountains",
+   "note": "Losseite (Auktion 24./25.11.2023) ohne Ergebnis, nicht in der Ergebnisliste der Stahl-Künstlerseite; unten rechts signiert und datiert „Bargheer 61“"
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-05-25",
+   "sale": "Kunstauktion",
+   "lot": "339",
+   "title": "Finkenwerder",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "hammer": 4400,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/109151-eduard-bargheer-finkenwerder",
+   "note": "Stahl nennt „Proceeds“ 5.600 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert „E. Bargheer“; Auktion 364",
+   "year": "1920er Jahre",
+   "h": 26,
+   "w": 36
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-05-25",
+   "sale": "Kunstauktion",
+   "lot": "340",
+   "title": "Landschaft",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "hammer": 4500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/109336-eduard-bargheer-landscape",
+   "note": "Stahl nennt „Proceeds“ 5.700 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert „Bargheer“; Auktion 364",
+   "year": "1920er Jahre",
+   "h": 46,
+   "w": 64
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "345",
+   "title": "Tunis",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 2200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/109621-eduard-bargheer-tunis",
+   "note": "Stahl nennt „Proceeds“ 2.800 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 73“; Auktion 27./28.09.2024",
+   "year": "1973",
+   "h": 41,
+   "w": 55
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "346",
+   "title": "Ischia",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/109622-eduard-bargheer-ischia",
+   "note": "Stahl nennt „Proceeds“ 4.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 69“; Auktion 27./28.09.2024",
+   "year": "1969",
+   "h": 32,
+   "w": 43.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-11-30",
+   "sale": "366 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "348",
+   "title": "Finkenwerder Westerdeich",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/110401-eduard-bargheer-finkenwerder-westerdeich",
+   "note": "Stahl nennt „Proceeds“ 4.200 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 32“; kleiner Randeinriss; Auktion 29./30.11.2024",
+   "year": "1932",
+   "h": 43,
+   "w": 57
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-11-30",
+   "sale": "366 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "349",
+   "title": "Vor Marrakesch",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 600,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/110060-eduard-bargheer-near-marrakech",
+   "note": "Stahl nennt „Proceeds“ 800 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 61“; kleine Fehlstelle; Datum laut Stahl-Künstlerseite (11/2024) und Katalog",
+   "year": "1961",
+   "h": 22,
+   "w": 30
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "516",
+   "title": "Hafen von Ischia",
+   "tech": "Öl auf Karton, beidseitig bemalt",
+   "medium": "karton",
+   "hammer": 6000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111010-eduard-bargheer-port-of-ischia",
+   "note": "Stahl nennt „Proceeds“ 7.600 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 50“; Literatur laut Stahl: „Henze 1954/14“; Auktion 28.02./01.03.2025",
+   "year": "1950",
+   "h": 26,
+   "w": 36
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "517",
+   "title": "Afrikanische Stadt",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1600,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/111018-eduard-bargheer-afrikanische-stadt",
+   "note": "Stahl nennt „Proceeds“ 2.000 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 61“",
+   "year": "1961",
+   "h": 29.5,
+   "w": 40.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "518",
+   "title": "Südliche Stadt am Abend",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 3400,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/111016-eduard-bargheer-southern-city-in-the-evening",
+   "note": "Stahl nennt „Proceeds“ 4.300 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 53“, unten Mitte gewidmet",
+   "year": "1953",
+   "h": 31,
+   "w": 43
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "520",
+   "title": "Südliche Stadt bei Nacht",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/111014-eduard-bargheer-suedliche-stadt-bei-nacht",
+   "note": "Stahl nennt „Proceeds“ 1.300 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 48“; rückseitig Federzeichnung einer südlichen Stadt",
+   "year": "1948",
+   "h": 31.5,
+   "w": 43
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "328",
+   "title": "Prozession",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "hammer": 3500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111241-eduard-bargheer-procession",
+   "note": "Stahl nennt „Proceeds“ 4.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 57“; rückseitig Porträtstudie; Startpreis 3.500 € laut veryimportantlot.com; Auktion 23./24.05.2025",
+   "year": "1957",
+   "h": 55,
+   "w": 47
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "330",
+   "title": "Gärten unter dem Epomeo",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 1500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111015-eduard-bargheer-gardens-below-the-epomeo",
+   "note": "Stahl nennt „Proceeds“ 1.900 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 49“, rückseitig „orti sotto l’Epomeo“; kleiner Riss",
+   "year": "1949",
+   "h": 43,
+   "w": 60
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "331",
+   "title": "Häuser auf Ischia",
+   "tech": "Aquarell über Bleistift",
+   "medium": "papier",
+   "hammer": 1400,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111532-eduard-bargheer-houses-on-ischia",
+   "note": "Stahl nennt „Proceeds“ 1.800 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 38“",
+   "year": "1938",
+   "h": 44.5,
+   "w": 60
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "332",
+   "title": "Nessdeich mit Gorch-Fock-Haus in Finkenwerder",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 2200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111011-eduard-bargheer-finkenwerder",
+   "note": "Stahl nennt „Proceeds“ 2.800 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 32“; deutscher Titel laut Katalogliste",
+   "year": "1932",
+   "h": 43,
+   "w": 57
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "345",
+   "title": "Auf Ischia",
+   "tech": "Öl auf Papier",
+   "medium": "karton",
+   "hammer": 3500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/112149-eduard-bargheer-on-ischia",
+   "note": "Stahl nennt „Proceeds“ 4.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 51“; 1952 beim Künstler auf Ischia erworben, seither in Familienbesitz; kleine Kratzer; Startpreis 3.500 € laut veryimportantlot.com; Katalog 09/2025, Datum zweiter Auktionstag",
+   "year": "1951",
+   "h": 33,
+   "w": 47
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-11-29",
+   "sale": "370 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "463",
+   "title": "Blankenese",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "hammer": 3500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/112759-eduard-bargheer-blankenese",
+   "note": "Stahl nennt „Proceeds“ 4.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten links signiert und datiert „Bargheer 75“; Startpreis 3.500 € laut veryimportantlot.com; Katalog 11/2025, Datum zweiter Auktionstag",
+   "year": "1975",
+   "h": 34,
+   "w": 40.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "371 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "334",
+   "title": "Forio nach dem Regen",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "hammer": 2700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/113073-eduard-bargheer-forio-after-the-rain",
+   "note": "Stahl nennt „Proceeds“ 3.400 € (Losseite und Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); unten rechts signiert und datiert „Bargheer 53“; kleine Fehlstellen; Startpreis 1.800 € laut veryimportantlot.com; Katalog 03/2026, Datum zweiter Auktionstag",
+   "year": "1953",
+   "h": 43.5,
+   "w": 61.5
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-06-06",
+   "sale": "372 Kunst, Skulpturen, Kunstgewerbe",
+   "lot": "55",
+   "title": "Fischer",
+   "tech": "Bemalte Fliesen",
+   "medium": "skulptur",
+   "hammer": 9000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/114287-eduard-bargheer-fishermen",
+   "note": "Stahl nennt „Proceeds“ 11.400 € (Stahl-Künstlerseite; Preis mit Aufgeld. auf 100 € gerundet); zurückgerechnet mit 22 % zzgl. 19 % USt auf das Aufgeld (26.18 %); Fliesenbild, 120,5 × 144 × 3 cm; unten links signiert und datiert „Bargheer 66“; Startpreis 2.500 € laut Losseite; Ergebnis 11.400 € laut Stahl-Künstlerseite (06/2026), die Losseite zeigte nur den Startpreis; Datum zweiter Auktionstag",
+   "year": "1966",
+   "h": 120.5,
+   "w": 144
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-09-16",
+   "sale": "1104 Modern Art (online)",
+   "lot": "3",
+   "title": "Ohne Titel (Figuren am Strand)",
+   "tech": "Aquarell auf Papier",
+   "medium": "papier",
+   "h": 44,
+   "w": 57,
+   "lo": 1500,
+   "hi": 2000,
+   "hammer": 2800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/eduard-bargheer-untitled-figuren-am-strand--id-35595-item.html",
+   "note": "Losseite: Ergebnis 3.612 € inkl. 29 % Aufgeld, 3.612 ÷ 1,29 = 2.800; veryimportantlot.com: „Sold € 2 800“, Auktion A1104 am 16.09.2021; Maße ca.; rückseitig Bestätigung von Detlev Rosenbach (1990); Galerie Rosenbach, Hannover"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-09-05",
+   "sale": "1228 Modern Art (online)",
+   "lot": "46",
+   "title": "Abstrakte Komposition",
+   "year": "1965",
+   "tech": "Aquarell auf Bütten",
+   "medium": "papier",
+   "h": 21.5,
+   "w": 31.5,
+   "lo": 1000,
+   "hi": 1500,
+   "hammer": 800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/eduard-bargheer-abstrakte-komposition--id-68199-item.html",
+   "note": "Losseite: Ergebnis 1.056 € inkl. 32 % Aufgeld, 1.056 ÷ 1,32 = 800; Datum und Auktion laut veryimportantlot.com; unten rechts signiert und datiert „Bargheer 65“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-24",
+   "sale": "Online-Auktion",
+   "lot": "39",
+   "title": "Prozession (auf Ischia)",
+   "year": "1958",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 46.5,
+   "w": 54.5,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/eduard-bargheer-prozession-auf-ischia--id-69570-item.html",
+   "note": "Losseite: Ergebnis 2.376 € inkl. 32 % Aufgeld, 2.376 ÷ 1,32 = 1.800; Datum laut veryimportantlot.com (24.10.2024); unten links signiert und datiert „Bargheer 58“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-04",
+   "sale": "1268 Modern Art (online)",
+   "lot": "52",
+   "title": "Studie zu: Landgewinnung",
+   "year": "1939",
+   "tech": "Öl auf Papier",
+   "medium": "karton",
+   "h": 48,
+   "w": 66.5,
+   "lo": 1000,
+   "hi": 1200,
+   "hammer": 2200,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-eduard-bargheer-1901-finkenwerde-1469156",
+   "note": "Van-Ham-Losseite (https://auction.van-ham.com/en/eduard-bargheer-study-on-land-reclamation--id-78459-item.html) ohne Ergebnis; veryimportantlot.com: „Sold € 2 794“; ÷ 1,32 ergibt keinen runden Betrag, 2.794 = 2.200 × 1,27 (Aufgeld bei Regelbesteuerung), daher geschätzt; Gutachten Wolfgang Henze 1985; unten rechts signiert und datiert „Bargheer 39“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-04",
+   "sale": "1268 Modern Art (online)",
+   "lot": "53",
+   "title": "St. Georg und der Drache",
+   "year": "1959/60",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 48.5,
+   "w": 33,
+   "lo": 2300,
+   "hi": 2500,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-eduard-bargheer-1901-finkenwerde-1469157",
+   "note": "veryimportantlot.com: Startpreis 2.300 €, kein Ergebnis; Entwurf für ein Mosaik in einem Haus in Bremen; Bestätigung von Dr. Wolfgang Henze"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-18",
+   "sale": "1270 Sammlung Bayer – Teil III (online)",
+   "lot": "90",
+   "title": "Fischereihafen / Ankunft in der Nacht (2 Holzschnitte)",
+   "year": "1935",
+   "tech": "Holzschnitt auf Japan, 2 Blatt",
+   "medium": "druck",
+   "h": 24.5,
+   "w": 33,
+   "lo": 300,
+   "hi": 500,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-fischereihafen-ankunft-in-der-n-1470027",
+   "note": "veryimportantlot.com: „Sold € 528“ (32 % Aufgeld), 528 ÷ 1,32 = 400; Darstellung 24,5 × 33 bzw. 25 × 33 cm; je signiert; Verlag der Blätter für die Dichtung, Hamburg"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-11-06",
+   "sale": "1277 Modern Art (online)",
+   "lot": "16",
+   "title": "Blankenese (Häuserreihe)",
+   "year": "1938",
+   "tech": "Aquarell und Gouache auf Bütten",
+   "medium": "papier",
+   "h": 52,
+   "w": 72.5,
+   "lo": 800,
+   "hi": 1200,
+   "hammer": 2400,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-hauserreihe-1484733",
+   "note": "veryimportantlot.com: „Sold € 3 168“ (32 % Aufgeld), 3.168 ÷ 1,32 = 2.400; unten rechts signiert und datiert „Bargheer 38“; rückseitig ein zweites Aquarell"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2026-09-17",
+   "sale": "1308 Modern Art (online)",
+   "lot": "117",
+   "title": "Ohne Titel",
+   "year": "1958",
+   "tech": "Aquarell auf Zerkall-Bütten",
+   "medium": "papier",
+   "h": 48,
+   "w": 65,
+   "lo": 600,
+   "hi": 800,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/eduard-bargheer-ohne-titelbreduard-bargheer-un-1598899",
+   "note": "veryimportantlot.com: Startpreis 600 €, kein Ergebnis; unten rechts signiert und datiert „Bargheer 58“"
+  },
+  {
+   "house": "Quittenbaum",
+   "date": "2025-10-15",
+   "sale": "179C Moderne Kunst",
+   "lot": "753",
+   "title": "Forio",
+   "year": "1948",
+   "tech": "Bleistift und Aquarell auf Fabriano-Bütten",
+   "medium": "papier",
+   "h": 48,
+   "w": 67,
+   "hammer": 1000,
+   "status": "v",
+   "url": "https://www.quittenbaum.de/en/auctions/modern-art/179C/eduard-bargheerforio-1948-139298/",
+   "note": "Losseite: „Hammer Price: 1,000 €“; unten rechts signiert und datiert, rückseitig betitelt „Forio“"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-04-13",
+   "sale": "751 Online Only Modern & Contemporary",
+   "lot": "1103",
+   "title": "pesci scuri (Dunkle Fische)",
+   "year": "1949",
+   "tech": "Gouache auf dünnem Bütten",
+   "medium": "papier",
+   "h": 21.6,
+   "w": 27.7,
+   "lo": 1000,
+   "hi": 1500,
+   "status": "n",
+   "url": "https://grisebach.com/en/lot/4070152",
+   "note": "Losseite ohne Ergebnis; oben rechts signiert und datiert „Bargheer, 49“, rückseitig „Edoardo Bargheer pesci scuri“"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-05-03",
+   "sale": "761",
+   "lot": "1672",
+   "title": "2 Häuser am Meer",
+   "year": "1964",
+   "tech": "Aquarell auf dünnem Papier",
+   "medium": "papier",
+   "h": 31.6,
+   "w": 43.2,
+   "lo": 800,
+   "hi": 1000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4073835",
+   "note": "Losseite ohne Ergebnis; unten links signiert und datiert „Bargheer 64“; ausgestellt Galerie Alex Vömel, Düsseldorf, 1967"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-08-16",
+   "sale": "762",
+   "lot": "2027",
+   "title": "Sant’Angelo d’Ischia",
+   "year": "1957",
+   "tech": "Aquarell über Bleistift auf dünnem Pergamin",
+   "medium": "papier",
+   "h": 22,
+   "w": 28,
+   "lo": 800,
+   "hi": 1000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4073759",
+   "note": "Losseite ohne Ergebnis; unten links signiert und datiert „Bargheer 57“; zwei hinterlegte Risse"
+  }
+ ]
+}
