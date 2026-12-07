@@ -339,7 +339,8 @@
    "slug": "carl-vinnen",
    "name": "Carl Vinnen",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T12:12:20Z"
   },
   {
    "slug": "hans-peter-feddersen",
