@@ -319,7 +319,8 @@
    "slug": "fritz-winter",
    "name": "Fritz Winter",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T11:12:04Z"
   },
   {
    "slug": "fritz-overbeck",
