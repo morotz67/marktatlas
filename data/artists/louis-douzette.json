@@ -1,0 +1,997 @@
+{
+ "slug": "louis-douzette",
+ "name": "Louis Douzette",
+ "status": "published",
+ "region": "kueste",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1834-09-25",
+  "place": "Tribsees",
+  "text": "25. September 1834 Tribsees (Vorpommern)"
+ },
+ "death": {
+  "date": "1924-02-21",
+  "place": "Barth",
+  "text": "21. Februar 1924 Barth"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Louis_Douzette",
+  "https://en.wikipedia.org/wiki/Louis_Douzette",
+  "https://www.wikidata.org/wiki/Q873339",
+  "https://d-nb.info/gnd/116190914",
+  "https://www.deutsche-biographie.de/116190914.html"
+ ],
+ "sort_name": "Douzette",
+ "split_year": 2024,
+ "ort": "Ahrenshoop",
+ "list_line": "Mondnächte an Bodden und Ostsee · Gemälde meist {q1_all}–{q3_all} €",
+ "lead": "Landschaftsmaler aus Vorpommern, bekannt für Mondnächte an Bodden und Ostsee. Er lernte in Berlin bei dem Marinemaler Hermann Eschke und lebte ab 1895 in Barth, wo heute sein Nachlass liegt. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Mitarbeit im Dekorationsmalergeschäft des Vaters in Franzburg; in Berlin Schüler des Marinemalers Hermann Eschke (ab etwa 1855); 1878 in Paris, Begegnung mit der Schule von Barbizon"
+  ],
+  [
+   "Wirkungsorte",
+   "Berlin ab 1852; ab 1895 Villa in Barth, dort 1897 Malschule mit seinem Schwiegersohn Adolf Gustav Döring"
+  ],
+  [
+   "Hauptmotive",
+   "Mondnächte an Bodden, Ostseeküste, Moor und in Hafenstädten; daneben Tag-, Abend- und Winterbilder"
+  ],
+  [
+   "Ehrungen",
+   "Professorentitel 1896, Ehrenbürger von Barth 1910"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines veröffentlicht; laut Vineta-Museum Barth in Arbeit"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag, Median {med_all} €, bis {max_hammer} €",
+ "absatzmarkt": "Köln (Van Ham) und Hamburg (Stahl)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Leinwände deutlich teurer als Bilder auf Karton und Holz",
+ "kurz": "Von {period} ließen sich {n_lots} Lose belegen, {n_sold} davon mit Zuschlag, vor allem bei Van Ham in Köln ({n_house1}) und Stahl in Hamburg ({n_house2}). Alle sind Gemälde, die meisten Mondscheinbilder. Die Zuschläge reichten von {min_all} bis {max_hammer} €, im Median {med_all} €; die mittlere Hälfte lag bei {q1_all}–{q3_all} €. Bilder auf Leinwand brachten im Median 5.500 €, kleinere Bilder auf Karton oder Holz 2.600 €. Die Preise blieben stabil: {med_old} € ({years_old}) und {med_new} € ({years_new}).",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "5.500 €",
+   "Median der 11 Bilder auf Leinwand; auf Karton und Holz 2.600 €"
+  ],
+  [
+   "{med_old} → {med_new} €",
+   "Median {years_old} und {years_new}: kaum verändert"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Am meisten zählen Bildträger und Größe. Die elf Bilder auf Leinwand brachten 3.000 bis {max_hammer} €, im Median 5.500 €. Die 15 Bilder auf Karton, Malkarton oder Holz lagen meist darunter: 600 bis 5.500 €, im Median 2.600 €.",
+   "Die höchsten Zuschläge erzielten Küsten- und Boddenbilder auf Leinwand: „{max_title}“ ({max_size}) bei {max_house} {max_year} rund {max_hammer} €, „Vollmondnacht an der Ostsee“ (67 × 100 cm) bei Van Ham 2024 6.500 € und „Ufer im Mondschein“ (1913, 48 × 62,5 cm) bei Stahl 2022 rund 6.000 €. Unter den kleinen Formaten fällt „Mondnacht im Moor“ (1918, Öl auf Karton, 30 × 24,5 cm) auf, die bei Stahl 2024 rund 5.500 € brachte.",
+   "Am unteren Ende stehen kleine Holztafeln ohne Mondmotiv: „Nach dem Gewitter“ (25 × 31,7 cm) brachte bei Bassenge 600 €, eine „Waldlandschaft“ 1.500 €. Die „Mühle im Mondlicht“ (Öl auf Karton, 34,5 × 49,5 cm, laut Katalog retuschiert) erzielte bei Stahl 2024 rund 1.500 €.",
+   "Schätzungen wurden meist erreicht. Von 13 Losen mit veröffentlichter Schätzung oder Limit blieben drei unter dem unteren Wert, alle bei Van Ham, darunter zwei große Leinwände mit je 5.500 € bei 6.000–8.000 € Schätzung.",
+   "Der Median lag {years_old} bei {med_old} € ({n_old} Bilder) und {years_new} bei {med_new} € ({n_new} Bilder)."
+  ],
+  "kaeufer": "Die Häuser veröffentlichen Ergebnisse mit Aufgeld. Zurückgerechnet wurde mit 32 % bei Van Ham, 22 % zuzüglich Umsatzsteuer auf das Aufgeld (zusammen 26,18 %) bei Stahl, 25 % bei Bassenge, Ketterer (2021) und Lempertz (2022), 26 % bei Lempertz (2023) und 30 % bei Wettmann. Stahl zeigt nur den Erlös mit Aufgeld; diese Zuschläge sind geschätzt.",
+  "spitzen": "Der Erlös von 11.400 € mit Aufgeld für „Abendstimmung bei Ahrenshoop“ ist der höchste der 31 Douzette-Verkäufe, die Stahl auf seiner Künstlerseite führt. Zuvor lag die Spitze dort bei 10.900 € („Mondnacht im Hafen“, 2017)."
+ },
+ "euro_ok": [
+  "11.400",
+  "10.900",
+  "9.500"
+ ],
+ "absatz": {
+  "text": [
+   "Der Markt liegt vor allem in Köln und Hamburg. {house1} bot von 2022 bis 2024 {n_house1} Bilder in seinen Fine-Art-Auktionen im Mai und November an, 9 davon mit Zuschlag; Median {med_house1} €. {house2} verkaufte laut seiner Künstlerseite seit November 2021 12 Werke; {n_house2} davon sind hier mit Losnummer, Technik und Maßen belegt, Median {med_house2} €.",
+   "Kleinere Bilder auf Holz und Karton kamen bei {house3} in Berlin unter den Hammer, für 600 bis 2.600 €. Lempertz, Ketterer und Wettmann hatten einzelne Lose. Weitere Angebote gab es unter anderem bei Schloss Ahlden, beim Auktionshaus Schwerin und bei Schmidt in Dresden; deren Ergebnisse sind nicht veröffentlicht oder nicht abrufbar.",
+   "Nach Mai 2025 fand sich kein belegter Verkauf. Stahl hatte Douzette laut seinen Katalogen seitdem nicht im Angebot."
+  ],
+  "liquiditaet": "Gut, soweit sichtbar. Van Ham und Stahl verkauften zusammen von 2022 bis 2024 jedes Jahr mindestens vier belegte Bilder. Die Quote von {sold_rate} Losen mit Zuschlag ist zu hoch angesetzt: Stahl und Ketterer zeigen unverkaufte Lose nicht. Ein Venedig-Bild blieb 2022 bei Van Ham ohne Zuschlag und wurde 2023 für 3.000 € verkauft."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Ausgeschrieben „Louis Douzette“ oder kurz „L. Douzette“, unten links oder rechts, oft mit Jahr („L. Douzette 1870“, „Louis Douzette 1913“, „Louis Douzette 1918“). Bei Bassenge auch nur „Douzette.“, mehrfach in Rot. Lempertz vermerkte 2023 eine teils nachgezogene Signatur."
+   ],
+   [
+    "Bildträger",
+    "Leinwand, Karton, Malkarton und Holz. Auch kleine signierte Tafeln ab etwa 13 × 21 cm kommen in den Handel; ein Holz- oder Kartonträger spricht nicht gegen ein fertiges Bild."
+   ],
+   [
+    "Rückseiten",
+    "Kein festes Schema: Titeletiketten, alte Auktionsetiketten, ein tschechischer Stempel (Stahl 2024), die Nummern „12/78“ und „N.382“ auf Keilrahmen und Leinwand (Van Ham 2023), ein Etikett der Galerie Tableau in Berlin (Van Ham 2024). Einen Atelier- oder Nachlassstempel nennen die Quellen nicht."
+   ],
+   [
+    "Drucke nach Douzette",
+    "Nach seinen Bildern entstanden schon zu Lebzeiten Radierungen, etwa von seinem Schwiegersohn Adolf Gustav Döring (im Plattenrand „A. Doering rad.“), dazu Öldrucke, Photogravüren und Postkarten. Heute gibt es Kunstdrucke auf Leinwand, die auf den ersten Blick wie ein Ölbild wirken können."
+   ],
+   [
+    "Fritz Douzette",
+    "Fritz Douzette (1878–1955) war ein anderer Maler; die Bayerischen Staatsgemäldesammlungen besitzen sein Bild „Sommerlust am Havelsee“ (um 1904). Ein Bild nur mit „Douzette“ sollte man am Vornamen, an der Initiale und am Motiv prüfen."
+   ],
+   [
+    "Zuschreibungen und Malschule",
+    "Unsignierte Studien werden als „zugeschrieben“ angeboten, so bei Van Ham 2012 „Mond überm Bodden bei Burg“. Ab 1897 führte Douzette mit Döring eine Malschule in Barth; Arbeiten aus diesem Umfeld können ähnliche Motive zeigen. Einen dokumentierten Fälschungsfall fanden wir nicht."
+   ]
+  ],
+  "preis_drueckt": "Retuschen, Doublierung, Farbverluste, kleine Formate ohne Mondmotiv und unsignierte oder nur zugeschriebene Studien.",
+  "werkverzeichnis": "Kein veröffentlichtes Werkverzeichnis. Laut Vineta-Museum Barth wird im Rahmen der Douzette-Ehrung 2024/25 eines erstellt; den Bearbeiter nennt die Quelle nicht. Das Museum besitzt seit 2021 den Nachlass. Literatur: Jörg Scheffelke, „Louis Douzette – Ein Malerleben in Berlin und Vorpommern“ (2004); Gerd Albrecht (Hrsg.), „Louis Douzette: Landschaftsmaler 1834–1924“ (2009); Gerd Albrecht und Gerd-Helge Vogel, „Mondlicht und Wellenspiel“ (2024). Keiner der geprüften Auktionskataloge nennt eine Expertise.",
+  "provenienz": "Meist „Privatbesitz Deutschland“ (Van Ham). Einzelne Herkünfte: Privatsammlung Berlin („Mondnacht“, Ketterer 2021), Privatsammlung Baden-Württemberg („Heimkehr im Mondlicht“, Stahl 2022), Privatsammlung London und Sotheby's, laut Stahl seit mindestens 1963 in Familienbesitz („Venedig im Mondlicht“, Stahl 2025)."
+ },
+ "leben": {
+  "text": [
+   "Carl Ludwig Christoph Douzette, genannt Louis, kam am 25. September 1834 in Tribsees zur Welt. Seine Familie stammte von Hugenotten ab. Als er sieben war, zog die Familie nach Franzburg. Mit 14 verließ er die Schule und arbeitete im Dekorationsmalergeschäft seines Vaters, der ihm auch Zeichenunterricht gab.",
+   "1852 ging Douzette nach Berlin. Mit 21 Jahren wurde er Schüler des Marinemalers Hermann Eschke; das Vineta-Museum Barth nennt ihn Eschkes Meisterschüler. Eschke und Eduard Hildebrandt führten ihn zur Landschaftsmalerei. Ab 1860 malte er an der Ostseeküste, auf Rügen und auf dem Darß. 1863 trat er dem Verein Berliner Künstler bei, 1865 heiratete er Louise Donner.",
+   "1878 reiste er nach Paris, lernte die Maler der Schule von Barbizon kennen und begann, im Freien zu malen. Für seine Mondbilder übernahm er laut Barther Ausstellungstext von den Niederländern Aert van der Neer und Jacob van Ruisdael den tiefen Horizont und die reich gemalten Wolken. 1896 erhielt er den Professorentitel.",
+   "Ab 1895 lebte Douzette in einer Villa in Barth. 1896 heiratete seine Tochter Dorothea den Maler und Radierer Adolf Gustav Döring; 1897 gründeten beide in Barth eine Malschule. 1910 wurde er Ehrenbürger der Stadt. Mit der Künstlerkolonie Ahrenshoop stand er in Kontakt, gehörte ihr laut Kunstmuseum Ahrenshoop aber nicht im engeren Sinn an.",
+   "Douzette starb am 21. Februar 1924, nach den meisten Quellen in Barth; die Deutsche Biographie nennt Berlin. Sein Grab liegt in Barth. Seit 2021 gehört sein Nachlass der Stadt Barth und liegt im Vineta-Museum, das zum 100. Todestag 2024/25 die Ausstellung „Mondlicht und Wellenspiel“ zeigte."
+  ],
+  "museen": "Den Nachlass besitzt das Vineta-Museum in Barth, dazu „Mein Paradies“ (1897), das die Stadt 2024 erwarb. Das Kunstmuseum Ahrenshoop besitzt „Kalter Wintermond“ (1890, Öl auf Holz). Die Wredowsche Zeichenschule in Brandenburg an der Havel bewahrt Dörings Radierung „Mondnacht“ (1891) nach einem Gemälde Douzettes.",
+  "timeline": [
+   [
+    "1834",
+    "geboren in Tribsees"
+   ],
+   [
+    "1852",
+    "Umzug nach Berlin"
+   ],
+   [
+    "um 1855",
+    "Schüler des Marinemalers Hermann Eschke"
+   ],
+   [
+    "1863",
+    "Mitglied im Verein Berliner Künstler"
+   ],
+   [
+    "1878",
+    "Paris, Begegnung mit der Schule von Barbizon"
+   ],
+   [
+    "1895",
+    "Villa in Barth"
+   ],
+   [
+    "1896",
+    "Professorentitel"
+   ],
+   [
+    "1897",
+    "Malschule in Barth mit Adolf Gustav Döring"
+   ],
+   [
+    "1910",
+    "Ehrenbürger von Barth"
+   ],
+   [
+    "1924",
+    "gestorben am 21. Februar, Grab in Barth"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Mondnächte an Küste und Bodden",
+   "d": "Kern des Werks: Bodden, Ostseeküste und Darß im Vollmond, oft mit Booten, Fischerhäusern und Mühlen.",
+   "bsp": "„Vollmondnacht an der Ostsee“: 6.500 €; „Mondschein über der See“ (Karton): 2.600 €"
+  },
+  {
+   "t": "Moor im Mondlicht",
+   "d": "Frühe und späte Bilder, datiert 1870 und 1918.",
+   "bsp": "„Moorlandschaft im Licht des Vollmonds“ (1870): 5.500 €; „Mondnacht im Moor“ (1918): rund 5.500 €"
+  },
+  {
+   "t": "Städte und Häfen bei Nacht",
+   "d": "Venedig, Lübeck, Köln und Häfen im Mondlicht.",
+   "bsp": "„Nächtliches Panorama von Köln“: 5.500 €; „Venedig im Mondlicht“: rund 4.500 €"
+  },
+  {
+   "t": "Tag- und Abendbilder",
+   "d": "Abendstimmungen, Dünen von Prerow, Wald- und Gewitterlandschaften.",
+   "bsp": "„{max_title}“: rund {max_hammer} €; „In den Dünen von Prerow“: rund 4.000 €"
+  },
+  {
+   "t": "Kleine Holztafeln",
+   "d": "Kleinformate auf Holz zwischen etwa 13 × 21,5 und 36 × 26 cm; im Nachlass zudem viele Studien und Skizzenbücher.",
+   "bsp": "fünf Holztafeln: 600–4.000 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Louis Douzette wert?",
+   "a": "Seit 2021 brachten {n_paint} Gemälde {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €; die mittlere Hälfte lag bei {q1_all}–{q3_all} €. Bilder auf Leinwand erzielten im Median 5.500 €, kleinere auf Karton oder Holz 2.600 €. Dazu kommt das Aufgeld des Hauses."
+  },
+  {
+   "q": "Wo wird Douzette versteigert?",
+   "a": "Vor allem bei {house1} in Köln und bei {house2} in Hamburg, kleinere Bilder auch bei {house3} in Berlin. Einzelne Lose kamen zu Lempertz, Ketterer und Wettmann."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis, und wer kann ein Bild prüfen?",
+   "a": "Ein veröffentlichtes Werkverzeichnis gibt es nicht. Laut Vineta-Museum Barth wird eines erstellt. Das Museum besitzt seit 2021 den Nachlass und ist die naheliegende erste Anlaufstelle. Eine Stelle, die Expertisen ausstellt, nennen die geprüften Quellen nicht."
+  },
+  {
+   "q": "Ist mein Mondscheinbild ein Gemälde oder ein Druck?",
+   "a": "Nach Douzettes Bildern gab es schon zu Lebzeiten Radierungen, Öldrucke, Photogravüren und Postkarten, heute auch Kunstdrucke auf Leinwand. Eine Radierung trägt im Plattenrand meist den Namen des Radierers, etwa „A. Doering rad.“. Bei Zweifeln hilft ein Blick auf den Farbauftrag oder die Frage an ein Auktionshaus oder einen Restaurator."
+  },
+  {
+   "q": "Auf meinem Bild steht nur „Douzette“. Ist es von Louis Douzette?",
+   "a": "Nicht unbedingt. Fritz Douzette (1878–1955) war ebenfalls Maler. Louis signierte meist „Louis Douzette“ oder „L. Douzette“; Bassenge bot aber auch Bilder mit „Douzette.“ an. Motiv, Malweise und Herkunft helfen bei der Zuordnung."
+  }
+ ],
+ "methodik_extra": "Van Ham zeigt Ergebnisse mit 32 % Aufgeld; geteilt durch 1,32 ergeben alle Lose glatte Zuschläge. Bei drei Van-Ham-Losen (Auktion 508, Lose 1356 und 1357; Auktion 516, Los 1203) war die Losseite nicht abrufbar: Zuschlag aus den Ergebnislisten von veryimportantlot und art.salon, Datum, Technik und Maße von Invaluable (als geschätzt markiert). Daten der Van-Ham-Auktionen 482 und 499 über veryimportantlot. Stahl zeigt nur den Erlös mit Aufgeld (22 % zuzüglich Umsatzsteuer = 26,18 %, auf hundert Euro gerundet); die Zuschläge sind zurückgerechnet und geschätzt, die Gegenprobe ergibt jeweils wieder den Erlös. Bassenge weist Ergebnisse mit 25 % Regelaufgeld ohne Umsatzsteuer aus. Lempertz: im Mai 2022 laut Versteigerungsbedingungen 25 %, im Mai 2023 26 %. Ketterer (Juni 2021, ÷ 1,25) und Wettmann (Dezember 2024, ÷ 1,30) ergeben glatte Zuschläge, die Sätze sind aber nicht aus den Bedingungen belegt (geschätzt). Leinwand auf Karton, Malkarton, Platte und Holz zählen als Karton/Holz. Nicht aufgenommen: drei Stahl-Verkäufe ohne abrufbare Technik und Maße („Kleiner Hafen im Mondlicht“ 11/2021, „Abendstimmung“ 02/2022, „Mondschein über der Ostsee“ 11/2023 mit 9.500 € Erlös), Van Ham Los 858 (11/2022, Datum nicht belegt), Los 1376 (11/2024) und Los 774 (01/2025; Ergebnis jeweils nur bei veryimportantlot), Ketterer Los 349 (12/2021) und Dorotheum Los 39 (12/2021; Technik, Maße bzw. Titel fehlen), Lose ohne veröffentlichtes Ergebnis (Schloss Ahlden, Jeschke Jádi, Wettmann, Auktionshaus Schwerin), zugeschriebene Werke, Lose in fremder Währung und vor Juni 2021. Nicht abrufbar: Teile von Invaluable, LotSearch, appraisily, Mehlis, Neumeister; Wendl per robots.txt gesperrt.",
+ "quellen": [
+  {
+   "t": "Van Ham, Los 745 (2022): Nächtliche Entenjagd am Bodden",
+   "u": "https://auction.van-ham.com/en/louis-douzette-nightly-duck-hunt-on-the-ground--id-45084-item.html"
+  },
+  {
+   "t": "Van Ham, Los 858 (Nov. 2022): Nachthimmel über der Hafeneinfahrt",
+   "u": "https://auction.van-ham.com/en/louis-douzette-night-sky-over-the-harbour-entrance--id-49393-item.html"
+  },
+  {
+   "t": "Van Ham, Los 265 (2023): Mondnacht über dem Hafen von Venedig",
+   "u": "https://auction.van-ham.com/en/louis-douzette-moonlit-night-over-the-port-of-venice--id-54977-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1202 (2024): Segler unter dem Vollmond",
+   "u": "https://auction.van-ham.com/en/louis-douzette-sailors-under-the-full-moon--id-66103-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1204 (2024): Moorlandschaft im Licht des Vollmonds",
+   "u": "https://auction.van-ham.com/en/louis-douzette-moorland-landscape-in-the-light-of-the-full-moon--id-66105-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1375 (2024): Vollmondnacht an der Ostsee",
+   "u": "https://auction.van-ham.com/en/louis-douzette-night-of-the-full-moon-at-the-baltic-sea--id-69304-item.html"
+  },
+  {
+   "t": "Van Ham, Los 1377 (2024): Mondnacht am See",
+   "u": "https://auction.van-ham.com/en/louis-douzette-moonlit-night-by-the-lake--id-69306-item.html"
+  },
+  {
+   "t": "veryimportantlot: Ergebnisliste Louis Douzette (Van-Ham-Lose A508, A516, A524, A528)",
+   "u": "https://veryimportantlot.com/de/auction-wiki/author/author-louis-douzette-1834-1924"
+  },
+  {
+   "t": "veryimportantlot: Van Ham A482 Fine Art, Los 745 (Datum 19.05.2022)",
+   "u": "https://veryimportantlot.com/en/lot/view/louis-douzette-760510"
+  },
+  {
+   "t": "veryimportantlot: Van Ham A499 Fine Art, Los 265 (Datum 15.05.2023)",
+   "u": "https://veryimportantlot.com/fr/lot/view/louis-douzette-951112"
+  },
+  {
+   "t": "veryimportantlot: Van Ham 516. LIVE Auctions | Fine Art, 17.05.2024",
+   "u": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4243/overview"
+  },
+  {
+   "t": "Invaluable: Louis Douzette, Auktionsergebnisse (Daten, Technik, Maße der Van-Ham-Lose 2023–2024)",
+   "u": "https://www.invaluable.com/artist/douzette-louis-4oacp0qmoo/sold-at-auction-prices/"
+  },
+  {
+   "t": "art.salon: Louis Douzette, Auktionsergebnisse (Schätzungen und Preise inkl. Aufgeld der Van-Ham-Lose 2019–2024)",
+   "u": "https://www.art.salon/artist/louis-douzette"
+  },
+  {
+   "t": "Auktionshaus Stahl – Künstlerseite Louis Douzette (engl.), „From past auctions“, 31 Einträge",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/448-louis-douzette"
+  },
+  {
+   "t": "Auktionshaus Stahl – Künstlerseite Louis Douzette (dt., deutsche Titel)",
+   "u": "https://www.auktionshaus-stahl.de/de/kuenstler/448-louis-douzette"
+  },
+  {
+   "t": "Stahl, Los 112, 26.2.2022",
+   "u": "https://www.auktionshaus-stahl.de/en/article/102967-louis-douzette-moonlit-coast"
+  },
+  {
+   "t": "Stahl, Los 502, 17.9.2022",
+   "u": "https://auktionshaus-stahl.de/en/article/104740-louis-douzette-moonlit-coast"
+  },
+  {
+   "t": "Stahl, Los 388, 26.11.2022",
+   "u": "https://auktionshaus-stahl.de/en/article/105150-louis-douzette-heimkehr-im-mondlicht"
+  },
+  {
+   "t": "Stahl, Katalog 183 Kunst und Antiquitäten, Seite 5 (Datum 26.11.2022)",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/183-kunst-und-antiquitaeten/40"
+  },
+  {
+   "t": "Stahl, Katalog 193 (23.9.2023), Ergebnisseite mit Los 362",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/193-23-september-2023-kunst-auktion/40"
+  },
+  {
+   "t": "Stahl, Katalog 196 (25.11.2023), Ergebnisseite mit Los 528",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/196-25-november-2023-art-auction/40"
+  },
+  {
+   "t": "Stahl, Los 107, 24.2.2024",
+   "u": "https://auktionshaus-stahl.de/en/article/108213-louis-douzette-mondnacht-im-moor"
+  },
+  {
+   "t": "Stahl, Katalog 200 (24.2.2024), Seite 4",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/200-24-februar-2024-kunst-des-20-und-21-jahrhunderts/30"
+  },
+  {
+   "t": "Stahl, Los 517, 28.9.2024",
+   "u": "https://auktionshaus-stahl.de/en/article/109633-louis-douzette-mill-in-moonlight"
+  },
+  {
+   "t": "Stahl, Los 518, 28.9.2024",
+   "u": "https://auktionshaus-stahl.de/en/article/109632-louis-douzette-moon-over-the-coast"
+  },
+  {
+   "t": "Stahl, Katalog 210 (Sept. 2024), Seite 6",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/210-kunst-des-20-und-21-jahrhunderts/50"
+  },
+  {
+   "t": "Stahl, Los 462, 30.11.2024",
+   "u": "https://www.auktionshaus-stahl.de/en/article/110050-louis-douzette-abendstimmung-bei-ahrenshoop"
+  },
+  {
+   "t": "Stahl, Katalog 227 Alte Meister und Kunst des 19. Jh. (11/2024)",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/227-alte-meister-und-kunst-des-19-jahrhunderts"
+  },
+  {
+   "t": "Stahl, Auktion 366 – Sitzungstage",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/366-29-und-30-november-2024-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "Stahl, Auktion 368 – Sitzungstage",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/368-23-und-24-mai-2025-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "Stahl, Katalog 238 Alte Meister und Kunst des 19. Jh. (05/2025), Los 565",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/238-alte-meister-und-kunst-des-19-jahrhunderts"
+  },
+  {
+   "t": "Stahl, Auktionsübersicht",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl: Louis Douzette, Venedig im Mondlicht (Los 565, Mai 2025)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/110232-louis-douzette-venice-in-moonlight"
+  },
+  {
+   "t": "Auktionshaus Stahl: Louis Douzette, Venedig im Mondlicht (deutsche Losseite)",
+   "u": "https://www.auktionshaus-stahl.de/de/artikel/110232-louis-douzette-venice-in-moonlight"
+  },
+  {
+   "t": "Auktionshaus Stahl: Louis Douzette, In den Dünen von Prerow (Los 362, September 2023)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/106037-louis-douzette-dunes-of-prerow"
+  },
+  {
+   "t": "Auktionshaus Stahl: Katalog 196, 25. November 2023, Seite 5",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/196-25-november-2023-kunst-auktion/40"
+  },
+  {
+   "t": "Van Ham: Louis Douzette, Boddenlandschaft im Licht des Vollmonds (A528, Los 774)",
+   "u": "https://auction.van-ham.com/en/louis-douzette-boddenlandschaft-im-licht-des-vollmonds--id-72856-item.html"
+  },
+  {
+   "t": "Van Ham: Künstlerseite Louis Douzette",
+   "u": "https://www.van-ham.com/en/artist/louis-douzette.html"
+  },
+  {
+   "t": "Van Ham: Vollmondnacht an der Ostsee (A524 Fine Art, 14.11.2024)",
+   "u": "https://www.van-ham.com/en/artist/louis-douzette/vollmondnacht-an-der-ostsee.html"
+  },
+  {
+   "t": "Lempertz: Künstlerverzeichnis Louis Douzette",
+   "u": "https://www.lempertz.com/de/kataloge/kuenstlerverzeichnis/detail/douzette-louis.html"
+  },
+  {
+   "t": "Bassenge: Douzette, Mondschein über der See (Auktion 124, Los 6128)",
+   "u": "https://www.bassenge.com/lots/124/61280"
+  },
+  {
+   "t": "Ketterer Kunst: Ergebnisse Louis Douzette",
+   "u": "https://www.kettererkunst.de/result.php?kuenstlernr=6293&auswahl=vk&shw=1"
+  },
+  {
+   "t": "Lempertz, Los 2596, Auktion 1197 (21.05.2022)",
+   "u": "https://www.lempertz.com/de/kataloge/lot/1197-3/2596-louis-douzette.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1197 19. Jahrhundert, Mai 2022 (Versteigerungsbedingungen, Aufgeld 25 %)",
+   "u": "https://Lempertz.com/lempertz_api/images/Kat_1197_19JH_Mai_2022_DS.pdf"
+  },
+  {
+   "t": "Lempertz, Katalog 1221 Alte Kunst und 19. Jh. Teil II, Mai 2023 (Lose 2550/2551, Aufgeld 26 %)",
+   "u": "https://Lempertz.com/lempertz_api/images/Kat_1221_AK-19JH_Teil2_Mai_2023_DS.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Los 33, Auktion 518 (17.06.2021)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000114&anummer=518"
+  },
+  {
+   "t": "Ketterer Kunst, verkaufte Lose Louis Douzette",
+   "u": "https://www.kettererkunst.de/result.php?obnr=118001190&anummer=465&detail=1&detailnavi=1&limit_von_details=0&objsei=1&shw=1&kuenstlernr=6293&auswahl=vk&anr=465&raumbild=1"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 523 (11.12.2021)",
+   "u": "https://www.kettererkunst.de/katalog.php?a=523"
+  },
+  {
+   "t": "Bassenge, Auktion 124 Gemälde, Katalogliste",
+   "u": "https://bassenge.com/kataloge/124/GM?page=5&limit=30&view=list"
+  },
+  {
+   "t": "Bassenge, Auktion 123 Gemälde, Katalogliste (Lose 6163, 6167)",
+   "u": "https://bassenge.com/kataloge/123/GM?page=4&limit=50&view=list"
+  },
+  {
+   "t": "Bassenge, Auktion 122 Gemälde, Katalogliste (Los 6124)",
+   "u": "https://bassenge.com/kataloge/122/GM?page=3&limit=50&view=list"
+  },
+  {
+   "t": "Wettmann, Los 326 Louis Douzette",
+   "u": "https://wettmann.com/los/louis-douzette-1834-tribsees-1924-barth-ostsee-81210/"
+  },
+  {
+   "t": "Veryimportantlot, Wettmann Los 326 (Datum, Aufgeld 30 %)",
+   "u": "https://veryimportantlot.com/en/lot/view/louis-douzette-1834-tribsees-1924-barthostsee-1338223"
+  },
+  {
+   "t": "Dorotheum, Künstlerseite Louis Douzette",
+   "u": "https://www.dorotheum.com/en/k/louis-douzette/"
+  },
+  {
+   "t": "Dorotheum, Auktion 17.12.2021 Ölgemälde und Aquarelle des 19. Jh.",
+   "u": "https://www.dorotheum.com/de/a/81235/"
+  },
+  {
+   "t": "Wikipedia (englisch): Louis Douzette",
+   "u": "https://en.wikipedia.org/wiki/Louis_Douzette"
+  },
+  {
+   "t": "Deutsche Biographie: Douzette, Louis (GND 116190914)",
+   "u": "https://www.deutsche-biographie.de/116190914.html"
+  },
+  {
+   "t": "Vineta-Museum Barth: Einladung „Mondlicht und Wellenspiel“ Teil II, 25.09.2024",
+   "u": "https://vineta-museum.de/images/einladung-douzette-teil2.pdf"
+  },
+  {
+   "t": "Vineta-Museum Barth: Presse (OZ 19.02.2021 „Douzette-Nachlass der Stadt Barth vermacht“)",
+   "u": "https://www.vineta-museum.de/presse"
+  },
+  {
+   "t": "off-to-mv: Louis Douzette (1834–1924). Der Zauberer der Nacht zwischen Romantik und Impressionismus",
+   "u": "https://www.off-to-mv.com/event-search/e-louis-douzette-1834-1924-the-magician-of-the-night-between-romantic-and-impressionism"
+  },
+  {
+   "t": "Kulturkalender Greifswald: Hommage an Louis Douzette, Pommerscher Künstlerbund 2026",
+   "u": "https://kulturkalender.greifswald.de/events/59375?locale=en"
+  },
+  {
+   "t": "Kunstmuseum Ahrenshoop / Google Arts & Culture: Kalter Wintermond, 1890",
+   "u": "https://artsandculture.google.com/asset/cold-winter-moon/NAFA7x8q6WUUqg"
+  },
+  {
+   "t": "Wredowsche Zeichenschule / museum-digital: A. G. Döring nach L. Douzette, Mondnacht, 1891",
+   "u": "https://brandenburg.museum-digital.de/pdf/object/44409.pdf?lang=de"
+  },
+  {
+   "t": "Pinakothek: Fritz Douzette, Sommerlust am Havelsee, um 1904",
+   "u": "https://www.sammlung.pinakothek.de/en/artwork/y7GE6dY4PV"
+  },
+  {
+   "t": "DNB/DDB: Albrecht/Vogel, Mondlicht und Wellenspiel, 2024",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/T54PMQ2IWMUU4FILH6BOTTHRRD7HH5GD"
+  },
+  {
+   "t": "Lehmanns: Inhaltsverzeichnis Douzette-Publikation (Hrsg. Gerd Albrecht)",
+   "u": "https://www.lehmanns.ch/media/1770692/1"
+  },
+  {
+   "t": "Database of Modern Exhibitions (Universität Wien): Louis Douzette",
+   "u": "https://exhibitions.univie.ac.at/person/10933"
+  },
+  {
+   "t": "Wikipedia (englisch): Hermann Eschke",
+   "u": "https://en.wikipedia.org/wiki/Hermann_Eschke"
+  },
+  {
+   "t": "Stahl: Heimkehr im Mondlicht, 1878",
+   "u": "https://www.auktionshaus-stahl.de/en/article/105150-louis-douzette-coming-home-in-moonlight"
+  },
+  {
+   "t": "Stahl: Mondnacht an der Ostsee",
+   "u": "https://www.auktionshaus-stahl.de/en/article/87344-louis-douzette-mondnacht-an-der-ostsee"
+  },
+  {
+   "t": "Stahl: Antwerpen im Mondschein, 1908",
+   "u": "https://www.auktionshaus-stahl.de/en/article/73037-louis-douzette-antwerp-in-moonlight"
+  },
+  {
+   "t": "Van Ham: Mond überm Bodden bei Burg (zugeschrieben), Auktion 315",
+   "u": "https://www.van-ham.com/en/artist/louis-douzette/louis-douzette-auktion-315-los-924.html"
+  },
+  {
+   "t": "Drouot: Stadtansicht im Mondschein, 1918",
+   "u": "https://drouot.com/de/l/24990461-douzette-louis-stadtansicht-im"
+  },
+  {
+   "t": "Meisterdrucke: Kunstdruck „Mondnacht“ nach Douzette",
+   "u": "https://www.meisterdrucke.com/kunstdrucke/Louis-Douzette/349422/Mondnacht.html"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Ketterer",
+   "date": "2021-06-17",
+   "sale": "518 Kunst des 19. Jahrhunderts, München",
+   "lot": "33",
+   "title": "Mondnacht",
+   "year": "1872",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 25,
+   "w": 47.5,
+   "lo": 2000,
+   "hammer": 4000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000114&anummer=518",
+   "note": "Losseite: Ergebnis 5.000 € inkl. Käuferaufgeld; Schätzung einzeln 2.000 €. Zuschlag 5.000/1,25 = 4.000. Aufgeldsatz nicht aus AGB belegt: Faktor 1,25 ergibt bei allen geprüften Ketterer-Ergebnissen 2021 glatte Zahlen (Auktion 523: 16.250, 13.750, 8.125, 4.750 → 13.000, 11.000, 6.500, 3.800), daher est_hammer. Signatur: 'Rechts unten signiert und datiert.' Provenienz: Privatsammlung Berlin."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-02-26",
+   "sale": "Auktion 354: Norddeutsche Kunst – Sammlung Horst Janssen – Sammlung F.C. Gundlach (Katalog 171)",
+   "lot": "112",
+   "title": "Mondscheinlandschaft",
+   "tech": "Öl auf Malkarton",
+   "medium": "karton",
+   "h": 35,
+   "w": 50,
+   "hammer": 2200,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/102967-louis-douzette-moonlit-coast",
+   "est_hammer": true,
+   "note": "Proceeds 2.800 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 2.219,1 → Zuschlag 2.200 €; Gegenprobe 2.200 × 1,2618 = 2.776,0 → gerundet 2.800 € = Proceeds. Datum: Auktion „26 February 2022: Art Auction“ (eintägig). Engl. Losseite: „Oil/artist's board“, „35 x 50 cm“, ungerahmt; Signatur „lo. ri. sign. Louis Douzette“. Deutscher Titel laut Künstlerseite (de) „Mondscheinlandschaft“, engl. „Moonlit Coast“. Provenienz und Zustand nicht angegeben."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-05-19",
+   "sale": "482 Fine Art",
+   "lot": "745",
+   "title": "Nächtliche Entenjagd am Bodden",
+   "year": "1918",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 53.5,
+   "w": 79.5,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 5500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-nightly-duck-hunt-on-the-ground--id-45084-item.html",
+   "note": "Van Ham: 'Lot was sold', Result 7.260 € (incl. premium), '32% buyer's premium on the hammer price'; 7.260 ÷ 1,32 = 5.500. Signiert und datiert u. l.: 'Louis Douzette, 1918.' Provenienz: Privatbesitz Deutschland. Auktion/Datum: veryimportantlot (A482: Fine Art, 19.05.2022, Los 745, 5.500 EUR, verkauft) https://veryimportantlot.com/en/lot/view/louis-douzette-760510; art.salon: Fine Art Mai 2022. Englischer Van-Ham-Titel 'Nightly Duck Hunt on the Ground' ist Fehlübersetzung von 'am Bodden'."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-05-21",
+   "sale": "1197 Alte Kunst und 19. Jahrhundert Teil II, Köln",
+   "lot": "2596",
+   "title": "Hafenansicht bei Mondschein",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 32,
+   "w": 49.5,
+   "lo": 4000,
+   "hi": 5000,
+   "hammer": 4000,
+   "status": "v",
+   "url": "https://www.lempertz.com/de/kataloge/lot/1197-3/2596-louis-douzette.html",
+   "note": "Losseite: Ergebnis 5.000 € (inkl. Aufgeld), Datum 21.05.2022. Aufgeld Mai 2022 = 25 % (Versteigerungsbedingungen Ziffer 9 im Katalog 1197: 'Aufgeld von 25 zuzüglich 19 Umsatzsteuer nur auf das Aufgeld', Differenzbesteuerung; https://Lempertz.com/lempertz_api/images/Kat_1197_19JH_Mai_2022_DS.pdf). 5.000/1,25 = 4.000 (glatt; mit 1,26 wären es 3.968,25). Signatur: 'Signiert unten rechts: Louis Douzette.'"
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-09-17",
+   "sale": "Kunst und Antiquitäten (Katalog 181)",
+   "lot": "502",
+   "title": "Ufer im Mondschein",
+   "year": "1913",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 48,
+   "w": 62.5,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/104740-louis-douzette-moonlit-coast",
+   "est_hammer": true,
+   "note": "Proceeds 7.600 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 6.023,1 → Zuschlag 6.000 €; Gegenprobe 6.000 × 1,2618 = 7.570,8 → gerundet 7.600 € = Proceeds. Datum: Auktion „16 and 17 September 2022: Jewellery and Watches - Art and Antiques“; Katalog laut Künstlerseite „17 September 2022: Art and Antiques“, daher 17.9.2022. Engl. Losseite: „Oil/canvas“, „48 x 62,5 cm“; Signatur „Lo. le. sign. and dat. Louis Douzette 1913.“; Zustand „Min. rest.“ Provenienz nicht angegeben. Deutscher Titel laut Künstlerseite (de)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "Kunst und Antiquitäten (Katalog 183)",
+   "lot": "388",
+   "title": "Heimkehr im Mondlicht",
+   "year": "1878",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 53,
+   "w": 39,
+   "hammer": 4500,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/105150-louis-douzette-heimkehr-im-mondlicht",
+   "est_hammer": true,
+   "note": "Proceeds 5.700 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 4.517,4 → Zuschlag 4.500 €; Gegenprobe 4.500 × 1,2618 = 5.678,1 → gerundet 5.700 € = Proceeds. Datum: Auktion „25 and 26 November 2022: Jewellery and Watches - Art and Antiques“; Katalogseite /de/katalog/183-kunst-und-antiquitaeten/40 nennt für Kunst und Antiquitäten den 26.11.2022. Engl. Losseite: „Oil/canvas.“, „53 x 39 cm.“ (Hochformat); Signatur „Lo. ri. sign. and dat. Louis Douzette 1878.“; Provenienz „Private collection Baden-Württemberg“; Zustand „Relined to the margins. Min. rest.“ (randdoubliert)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-05-15",
+   "sale": "499 Fine Art",
+   "lot": "265",
+   "title": "Mondnacht über dem Hafen von Venedig",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 39.5,
+   "w": 59,
+   "lo": 3000,
+   "hi": 6000,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-moonlit-night-over-the-port-of-venice--id-54977-item.html",
+   "note": "Van Ham: 'Lot was sold', Result 3.960 € (incl. premium), 32 % Aufgeld; 3.960 ÷ 1,32 = 3.000. Signiert u. r.: 'Louis Douzette'. Auf Keilrahmen und Leinwand nummeriert '12/78' sowie 'N.382'. Provenienz: Privatbesitz Deutschland. Auktion/Datum nur über veryimportantlot (A499: Fine Art, 15.05.2023, Los 265) https://veryimportantlot.com/fr/lot/view/louis-douzette-951112; art.salon: Fine Art Mai 2023. Achtung: veryimportantlot nennt 3.750 € – weicht ab; maßgeblich ist die Van-Ham-Losseite (3.960 inkl. 32 %). Dasselbe Bild war im Mai 2022 bei Van Ham mit Schätzung 6.000–8.000 € ohne Ergebnis (art.salon, siehe nicht_aufgenommen)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-05-20",
+   "sale": "1221 Alte Kunst und 19. Jahrhundert Teil II, Köln",
+   "lot": "2550",
+   "title": "Mondbeschienene Flusslandschaft mit Booten und einem Dorf",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 54.5,
+   "w": 80.5,
+   "lo": 5000,
+   "hi": 7000,
+   "status": "n",
+   "url": "https://Lempertz.com/lempertz_api/images/Kat_1221_AK-19JH_Teil2_Mai_2023_DS.pdf",
+   "note": "Angaben aus dem Katalog-PDF 1221 Teil II (Datum 20.05.2023, 16 Uhr). Nicht in der Ergebnisliste der Lempertz-Künstlerseite (dort nur verkaufte Lose); art.salon zeigt 'n/a'. Losseite vermutlich https://www.lempertz.com/de/kataloge/lot/1221-3/2550-louis-douzette.html (nach Muster, nicht abgerufen). Signatur: 'Signiert unten rechts: L. Douzette (teils nachgezogen)'."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-05-20",
+   "sale": "1221 Alte Kunst und 19. Jahrhundert Teil II, Köln",
+   "lot": "2551",
+   "title": "Seelandschaft bei Mondschein",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 20,
+   "w": 30,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 2000,
+   "status": "v",
+   "url": "https://www.lempertz.com/de/kataloge/lot/1221-3/2551-louis-douzette.html",
+   "note": "Ergebnis 2.520 € inkl. Aufgeld laut Lempertz-Künstlerseite (https://www.lempertz.com/de/kataloge/kuenstlerverzeichnis/detail/douzette-louis.html; Losseite selbst nicht abrufbar). Aufgeld Mai 2023 = 26 % bis 600.000 € (Versteigerungsbedingungen im Katalog-PDF 1221). 2.520/1,26 = 2.000. Technik, Maße, Schätzung, Datum aus dem Katalog-PDF. Signatur: 'Signiert unten rechts: L. Douzette'."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "Katalog 193 Kunst-Auktion",
+   "lot": "362",
+   "title": "In den Dünen von Prerow",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 17.5,
+   "w": 28,
+   "hammer": 4000,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/106037-louis-douzette-dunes-of-prerow",
+   "est_hammer": true,
+   "note": "Losseite 'Proceeds : 5.000 €'. 5.000 ÷ 1,2618 = 3.963 → Zuschlag 4.000 (Gegenprobe 4.000 × 1,2618 = 5.047 → 5.000; 3.900 → 4.921, 4.100 → 5.173). Technik 'Oil on wood', Maße '17,5 x 28 cm' (H x B nach Stahl-Konvention). Signatur 'Lo. le. sign. L. Douzette.' (links unten), verso auf Etiketten betitelt. Zustand und Provenienz nicht angegeben. Datum: Losseite '22 and 23 September 2023: Jewellery and Art Auction', Katalog 193 'Art Auction' vom 23.09.2023. Stahl-Künstlerseite führt das Los als 'Dunes of Prerow', 09/2023, 5.000 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-11-17",
+   "sale": "508 Fine Art",
+   "lot": "1356",
+   "title": "Angler am Bodden",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 46.5,
+   "w": 61,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 3300,
+   "status": "v",
+   "url": "https://veryimportantlot.com/de/auction-wiki/author/author-louis-douzette-1834-1924",
+   "note": "Van-Ham-Losseite nicht abrufbar (nur deutsche Seite auffindbar, per robots.txt gesperrt). Ergebnisliste veryimportantlot: 'A508 Fine Art', Los 1356, 3.300 EUR, 'Verkauft'. Gegenprobe art.salon (https://www.art.salon/artist/louis-douzette): Fine Art Nov 2023, Schätzung 2.000–3.000, 4.356 € inkl. Aufgeld; 4.356 ÷ 1,32 = 3.300 – beide Quellen stimmen überein. Datum, Technik ('Oil on canvas', ins Deutsche übertragen) und Maße: Invaluable (https://www.invaluable.com/artist/douzette-louis-4oacp0qmoo/sold-at-auction-prices/, Nov 17, 2023). Signatur nicht belegt. Zuschlag nur aus Ergebnislisten (veryimportantlot, art.salon), daher als geschätzt markiert.",
+   "est_hammer": true
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-11-17",
+   "sale": "508 Fine Art",
+   "lot": "1357",
+   "title": "Nächtliches Panorama von Köln",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 51,
+   "w": 77.5,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 5500,
+   "status": "v",
+   "url": "https://veryimportantlot.com/de/auction-wiki/author/author-louis-douzette-1834-1924",
+   "note": "Van-Ham-Losseite nicht abrufbar. Ergebnisliste veryimportantlot: 'A508 Fine Art', Los 1357, 5.500 EUR, 'Verkauft'. Gegenprobe art.salon: Fine Art Nov 2023, Schätzung 4.000–6.000, 7.260 € inkl. Aufgeld; 7.260 ÷ 1,32 = 5.500 – übereinstimmend. Datum, Technik ('Oil on canvas', übertragen), Maße: Invaluable (Nov 17, 2023). Signatur nicht belegt. Zuschlag nur aus Ergebnislisten (veryimportantlot, art.salon), daher als geschätzt markiert.",
+   "est_hammer": true
+  },
+  {
+   "house": "Bassenge",
+   "date": "2023-11-30",
+   "sale": "122 Gemälde Alter und Neuerer Meister, Berlin",
+   "lot": "6124",
+   "title": "Mondscheinlandschaft mit Windmühle",
+   "tech": "Öl auf Platte",
+   "medium": "karton",
+   "h": 49.5,
+   "w": 74,
+   "hammer": 2400,
+   "status": "v",
+   "url": "https://bassenge.com/lots/122/61240",
+   "note": "Ergebnis 3.000 € laut Katalogliste (https://bassenge.com/kataloge/122/GM?page=3&limit=50&view=list); Bassenge-Hinweis: 'Alle Angaben inkl. 25% Regelaufgeld ohne MwSt.' 3.000/1,25 = 2.400. Schätzung auf der Hausseite nicht angezeigt (Invaluable: 2.000–2.400 €). Signatur: unten links in Rot signiert 'Louis Douzette'."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-02-24",
+   "sale": "Auktion 363: Kunst des 20. und 21. Jahrhunderts (Katalog 200)",
+   "lot": "107",
+   "title": "Mondnacht im Moor",
+   "year": "1918",
+   "tech": "Öl auf Karton, auf Karton",
+   "medium": "karton",
+   "h": 30,
+   "w": 24.5,
+   "hammer": 5500,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/108213-louis-douzette-mondnacht-im-moor",
+   "est_hammer": true,
+   "note": "Proceeds 6.900 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 5.468,4 → Zuschlag 5.500 €; Gegenprobe 5.500 × 1,2618 = 6.939,9 → gerundet 6.900 € = Proceeds. Datum: Katalog „24 February 2024: Art of the 20th and 21st Century - Jewellery and Watches“ (Beginn 11 Uhr laut Katalogseite 200/30). Engl. Losseite: „Oil/cardboard/cardboard“, „30 x 24,5 cm.“; Signatur „Lo. le. sign. and dat. Louis Douzette 1918, on the reverse old auction label and czech stamp.“; Zustand „Rubbing caused by framing.“ Kleinstes Format der Reihe, aber hoher Erlös."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-17",
+   "sale": "516 Fine Art",
+   "lot": "1202",
+   "title": "Segler unter dem Vollmond",
+   "year": "um 1900",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 13,
+   "w": 21.5,
+   "lo": 1000,
+   "hi": 2000,
+   "hammer": 1700,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-sailors-under-the-full-moon--id-66103-item.html",
+   "note": "Van Ham: 'Lot was sold', Result 2.244 € (incl. premium), 32 % Aufgeld; 2.244 ÷ 1,32 = 1.700. Datierung 'Ca. 1900'. Signiert u. r.: 'L. Douzette'. Provenienz: Privatbesitz Deutschland. Auktion: veryimportantlot ('516. LIVE Auctions | Fine Art', Los 1202, 2.244 EUR verkauft); Datum 17.05.2024 laut veryimportantlot-Katalogübersicht (https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4243/overview) und Invaluable (May 17, 2024)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-17",
+   "sale": "516 Fine Art",
+   "lot": "1203",
+   "title": "Nächtlicher Blick über die Trave auf Lübeck",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 66.5,
+   "w": 100,
+   "lo": 3000,
+   "hi": 4000,
+   "hammer": 2800,
+   "status": "v",
+   "url": "https://veryimportantlot.com/de/auction-wiki/author/author-louis-douzette-1834-1924",
+   "note": "Van-Ham-Losseite nicht abrufbar. Ergebnisliste veryimportantlot: '516. LIVE Auctions | Fine Art', Los 1203, 3.696 EUR, 'Verkauft' (in diesem Katalog zeigt die Liste Preise inkl. Aufgeld: Lose 1202/1204 = 2.244/7.260 wie auf den Van-Ham-Seiten). art.salon: Fine Art Mai 2024, Schätzung 3.000–4.000, 3.696 €. 3.696 ÷ 1,32 = 2.800. Datum, Technik ('Oil on card', übertragen), Maße: Invaluable (May 17, 2024). Signatur nicht belegt. Zuschlag nur aus Ergebnislisten (veryimportantlot, art.salon), daher als geschätzt markiert.",
+   "est_hammer": true
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-17",
+   "sale": "516 Fine Art",
+   "lot": "1204",
+   "title": "Moorlandschaft im Licht des Vollmonds",
+   "year": "1870",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 83,
+   "w": 117,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 5500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-moorland-landscape-in-the-light-of-the-full-moon--id-66105-item.html",
+   "note": "Van Ham: 'Lot was sold', Result 7.260 € (incl. premium), 32 % Aufgeld; 7.260 ÷ 1,32 = 5.500. Signiert und datiert u. r.: 'L. Douzette 1870'. Provenienz: Privatbesitz Deutschland. Auktion/Los: veryimportantlot (516 Fine Art, Los 1204, 7.260 EUR verkauft); Datum 17.05.2024 (veryimportantlot-Katalogübersicht cat-4243, Invaluable)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-17",
+   "sale": "516 Fine Art",
+   "lot": "1205",
+   "title": "Abend über Alt-Prerow",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 19.5,
+   "w": 34,
+   "lo": 1000,
+   "hi": 1200,
+   "status": "n",
+   "url": "https://veryimportantlot.com/de/auction-wiki/author/author-louis-douzette-1834-1924",
+   "note": "Ohne Ergebnis: veryimportantlot-Liste zeigt Los 1205 nur mit 1.000 EUR (= untere Schätzung) ohne 'Verkauft'; art.salon: Schätzung 1.000–1.200, Preis 'Not available'. Van-Ham-Losseite nicht abrufbar. Technik ('Oil on canvas', übertragen), Maße, Datum: Invaluable (May 17, 2024)."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-05-30",
+   "sale": "123 Gemälde Alter und Neuerer Meister, Berlin",
+   "lot": "6163",
+   "title": "Nach dem Gewitter: Flusslandschaft mit Blick auf eine Dorfsilhouette",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 25,
+   "w": 31.7,
+   "hammer": 600,
+   "status": "v",
+   "url": "https://bassenge.com/lots/123/61630",
+   "note": "Ergebnis 750 € inkl. 25 % Regelaufgeld (Katalogliste https://bassenge.com/kataloge/123/GM?page=4&limit=50&view=list). 750/1,25 = 600. Schätzung auf der Hausseite nicht angezeigt (Invaluable: 600–800 €). Signatur: unten links in Rot signiert 'Douzette.'"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-05-30",
+   "sale": "123 Gemälde Alter und Neuerer Meister, Berlin",
+   "lot": "6167",
+   "title": "Waldlandschaft",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 36.3,
+   "w": 25.6,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://bassenge.com/lots/123/61670",
+   "note": "Ergebnis 1.875 € inkl. 25 % Regelaufgeld (Katalogliste https://bassenge.com/kataloge/123/GM?page=4&limit=50&view=list). 1.875/1,25 = 1.500. Schätzung auf der Hausseite nicht angezeigt (Invaluable: 1.500–1.800 €). Signatur: 'Signiert unten links \"L. Douzette\"'."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "Auktion 365: Kunst des 20. und 21. Jahrhunderts (Katalog 210)",
+   "lot": "517",
+   "title": "Mühle im Mondlicht",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 34.5,
+   "w": 49.5,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/109633-louis-douzette-mill-in-moonlight",
+   "est_hammer": true,
+   "note": "Proceeds 1.900 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 1.505,8 → Zuschlag 1.500 €; Gegenprobe 1.500 × 1,2618 = 1.892,7 → gerundet 1.900 € = Proceeds. Datum: Auktion 365 „27 and 28 September 2024“, Kunstsitzung (Kunst des 20./21. Jh.) am 28.9.2024. Engl. Losseite: „Oil/cardboard.“, „34,5 x 49,5 cm.“; Signatur „Lo. le. sign. Louis Douzette.“; Zustand „Retouchings.“ Niedrigster Erlös seit 2021."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "Auktion 365: Kunst des 20. und 21. Jahrhunderts (Katalog 210)",
+   "lot": "518",
+   "title": "Mondschein über der Küste",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50,
+   "w": 75.5,
+   "hammer": 4500,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/109632-louis-douzette-moon-over-the-coast",
+   "est_hammer": true,
+   "note": "Proceeds 5.700 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 4.517,4 → Zuschlag 4.500 €; Gegenprobe 4.500 × 1,2618 = 5.678,1 → gerundet 5.700 € = Proceeds. Datum: Auktion 365 „27 and 28 September 2024“, Kunstsitzung am 28.9.2024. Engl. Losseite: „Oil/canvas.“, „50 x 75,5 cm.“; Signatur „Lo. le. sign. Louis Douzette.“; Zustand „Tiny pigment losses.“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-14",
+   "sale": "524 Fine Art",
+   "lot": "1375",
+   "title": "Vollmondnacht an der Ostsee",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 67,
+   "w": 100,
+   "lo": 6000,
+   "hi": 10000,
+   "hammer": 6500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-night-of-the-full-moon-at-the-baltic-sea--id-69304-item.html",
+   "note": "Van Ham: 'Lot was sold', Result 8.580 € (incl. premium), 32 % Aufgeld; 8.580 ÷ 1,32 = 6.500 (veryimportantlot nennt ebenfalls 6.500, A524: Fine Art, Los 1375). Signiert u. l.: 'Louis Douzette'. Rückseitig Etikett der Galerie Tableau, Berlin. Provenienz: Privatbesitz Deutschland. Datum: Van-Ham-Seite von Los 1377 derselben Auktion ('Fine Art | Auction | 14.11.2024') und Invaluable (Nov 14, 2024)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-14",
+   "sale": "524 Fine Art",
+   "lot": "1377",
+   "title": "Mondnacht am See",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 39.6,
+   "w": 59.7,
+   "lo": 3000,
+   "hi": 6000,
+   "hammer": 3800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/louis-douzette-moonlit-night-by-the-lake--id-69306-item.html",
+   "note": "Van Ham: 'Fine Art | Auction | 14.11.2024 | Preview: 07.11.2024 - 10.11.2024', 'Lot was sold', Result 5.016 € (incl. premium), 32 % Aufgeld; 5.016 ÷ 1,32 = 3.800. Technik 'Oil on card'. Signiert u. r.: 'Louis Douzette'. Provenienz: Privatbesitz Deutschland. Auktionsnummer A524 laut veryimportantlot (dort fälschlich nur 3.000 EUR ohne 'Verkauft')."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-11-28",
+   "sale": "124 Gemälde Alter und Neuerer Meister, Berlin",
+   "lot": "6128",
+   "title": "Mondschein über der See",
+   "tech": "Öl auf Malkarton, auf einen Keilrahmen kaschiert",
+   "medium": "karton",
+   "h": 34,
+   "w": 49.5,
+   "hammer": 2600,
+   "status": "v",
+   "url": "https://www.bassenge.com/lots/124/61280",
+   "note": "Losseite: 3.250 €, Fußnote 'Alle Angaben inkl. 25% Regelaufgeld ohne MwSt.' 3.250/1,25 = 2.600. Katalogtext schreibt 'Makarton'. Schätzung auf der Hausseite nicht angezeigt (Invaluable: 1.200–1.800 €). Signatur: unten rechts signiert 'Louis Douzette'."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-11-30",
+   "sale": "Auktion 366: Alte Meister und Kunst des 19. Jahrhunderts (Katalog 227)",
+   "lot": "462",
+   "title": "Abendstimmung bei Ahrenshoop",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 51,
+   "w": 78,
+   "hammer": 9000,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/110050-louis-douzette-abendstimmung-bei-ahrenshoop",
+   "est_hammer": true,
+   "note": "Proceeds 11.400 € (Erlös inkl. 22 % Aufgeld + USt auf das Aufgeld) ÷ 1,2618 = 9.034,7 → Zuschlag 9.000 €; Gegenprobe 9.000 × 1,2618 = 11.356,2 → gerundet 11.400 € = Proceeds. Datum: Auktionsseite /de/auktionen/366-29-und-30-november-2024-schmuck-und-kunst-auktionen: „Alte Meister und Kunst des 19. Jahrhunderts: 30.11.2024“. Engl. Losseite: „Oil on canvas“, „51 x 78 cm“; Signatur „Lo. le. sign. L. Douzette and inscribed Barth.“ Provenienz/Zustand nicht angegeben. Höchster Erlös aller 31 Douzette-Einträge auf der Stahl-Künstlerseite."
+  },
+  {
+   "house": "Wettmann",
+   "date": "2024-12-07",
+   "sale": "Alte Kunst, Moderne & Zeitgenössische Kunst, Mülheim an der Ruhr",
+   "lot": "326",
+   "title": "Mondscheinlandschaft",
+   "tech": "Öl auf Platte",
+   "medium": "karton",
+   "h": 45.5,
+   "w": 35,
+   "lo": 1500,
+   "hammer": 4000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://wettmann.com/los/louis-douzette-1834-tribsees-1924-barth-ostsee-81210/",
+   "note": "Hausseite: Limitpreis 1.500 €, 'Erzieltes Ergebnis' 5.200 € inkl. Aufgeld, Aufgeldsatz dort nicht genannt. Veryimportantlot (https://veryimportantlot.com/en/lot/view/louis-douzette-1834-tribsees-1924-barthostsee-1338223) nennt für dieses Los 4.000 € 'verkauft', Aufgeld 30 % und das Datum 07.12.2024. 5.200/1,30 = 4.000 passt. Satz nicht aus Wettmann-AGB belegt, daher est_hammer. Werkmaß 45,5 x 35 cm; 'signiert'; Zustand: partiell retuschiert, leicht craqueliert, Firnisflecken."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "Auktion 368 – Alte Meister und Kunst des 19. Jahrhunderts",
+   "lot": "565",
+   "title": "Venedig im Mondlicht",
+   "tech": "Öl auf Malkarton",
+   "medium": "karton",
+   "h": 50,
+   "w": 74.5,
+   "hammer": 4500,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/110232-louis-douzette-venice-in-moonlight",
+   "est_hammer": true,
+   "note": "Losseite en 'Proceeds : 5.700 €', de 'Ergebnis : 5.700 €'. 5.700 ÷ 1,2618 = 4.517 → Zuschlag 4.500 (Gegenprobe 4.500 × 1,2618 = 5.678 → 5.700; 4.400 → 5.552, 4.600 → 5.804). Technik de 'Öl/Malkarton' (en 'Oil/artist's board'), Maße '50 x 74,5 cm' (H x B nach Stahl-Konvention). Signatur 'R. u. sign. Louis Douzette.' Zustand 'Kl. Kratzer.' Provenienz: Privatsammlung London; Sotheby's New Bond Street; laut de-Seite 'ausweislich einer Schätzung seit mindestens 1963 im Besitz des Vaters des Einlieferers, seitdem durch Erbgang' (en: 'at last private collection Rhineland'). Datum: Losseite nennt '23. und 24. Mai 2025: Schmuck- und Kunst-Auktionen', Katalog 'Alte Meister und Kunst des 19. Jahrhunderts'; Tag 24.05. aus der Vorgabe, auf der Losseite nicht einzeln genannt. Laut veryimportantlot-Übersicht schon 11/2024 bei Stahl als Los 463 angeboten (Angabe 7.000, kein Status; nicht geprüft)."
+  }
+ ]
+}

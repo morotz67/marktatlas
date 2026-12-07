@@ -359,8 +359,11 @@
    "slug": "louis-douzette",
    "name": "Louis Douzette",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T16:34:19Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T16:34:19Z",
+   "done_at": "2026-12-07T17:14:12Z",
+   "lots": 28,
+   "note": "volle Seite; 28 Lose 06/2021–05/2025 (Van Ham 10, Stahl 9, Bassenge 4, Lempertz 3, Ketterer 1, Wettmann 1). Offen: Stahl 11/2021, 02/2022, 11/2023 (9.500 € Erlös) ohne abrufbare Technik/Maße; Van Ham Los 858 (11/2022, Datum), 1376 (11/2024) und 774 (01/2025, nur veryimportantlot); Ketterer 523/349 und Dorotheum 12/2021 Los 39"
   },
   {
    "slug": "carl-malchin",
