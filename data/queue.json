@@ -366,7 +366,8 @@
    "slug": "carl-malchin",
    "name": "Carl Malchin",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T16:11:58Z"
   },
   {
    "slug": "conrad-felixmueller",
