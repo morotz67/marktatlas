@@ -1,0 +1,417 @@
+{
+ "slug": "wilhelm-velten",
+ "name": "Wilhelm Velten",
+ "status": "published",
+ "region": "alpen",
+ "ort": "München",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1847-06-11",
+  "place": "Sankt Petersburg",
+  "text": "11. Juni 1847 Sankt Petersburg"
+ },
+ "death": {
+  "date": "1929",
+  "place": "München",
+  "text": "1929 München"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Wilhelm_Velten",
+  "https://www.wikidata.org/wiki/Q20891029",
+  "http://d-nb.info/gnd/117681687",
+  "http://vocab.getty.edu/page/ulan/500032161"
+ ],
+ "sort_name": "Velten",
+ "split_year": 2024,
+ "list_line": "Münchner Genremaler · Gemälde seit 2021 {min_all} bis rund {max_hammer} € Zuschlag",
+ "lead": "Münchner Maler aus Sankt Petersburg, bekannt für kleine Bilder mit Postkutschen, Pferdemärkten, höfischen Jagdgesellschaften und Dorfszenen. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Kunstakademie Sankt Petersburg 1867–1869; ab 1870 Akademie München bei Wilhelm von Diez"
+  ],
+  [
+   "Kreis",
+   "Münchener Secession; ab etwa 1890 Künstlerkolonie Dachau"
+  ],
+  [
+   "Hauptmotive",
+   "Postkutschen, Pferdemärkte, Jagdgesellschaften im Rokoko-Kostüm, Dorf- und Soldatenszenen"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines publiziert"
+  ],
+  [
+   "Museen",
+   "Neue Pinakothek und Lenbachhaus München, Museum Georg Schäfer Schweinfurt"
+  ]
+ ],
+ "marktwert": "Gemälde seit 2021 {min_all} € bis rund {max_hammer} € Zuschlag, im Median {med_all} €; kleine Holztafeln 1.000 und 1.800 €",
+ "absatzmarkt": "Wien (Dorotheum); in Deutschland verstreut",
+ "headline": "Kleiner, günstiger Markt: Zuschläge seit 2021 von {min_all} € bis rund {max_hammer} €",
+ "kurz": "Wilhelm Velten kommt oft zur Auktion, meist mit kleinen, günstigen Bildern. Belegt sind hier {n_lots} Lose von {period} bei {n_houses} Häusern, {n_sold} davon mit Zuschlag. Den höchsten Zuschlag erzielte beim Dorotheum in Wien 2021 die „Alltagsszene auf einem Bauernhof“ ({max_size}) mit rund {max_hammer} €. Seine typischen kleinen Holztafeln brachten 1.000 € (Van Ham 2023) und 1.800 € (Dorotheum 2022). Zwei Bilder fanden bei Mehlis in Plauen erst im zweiten Anlauf Käufer, für 700 und 650 €.",
+ "figs": [
+  [
+   "rund {max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median der {n_paint} Gemälde-Zuschläge, {period}"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "15 weitere",
+   "Lose beim Dorotheum seit November 2021, ohne prüfbare Beschreibung (nicht in der Tabelle)"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den Preis bestimmen Format, Motiv und Haus. Das höchste belegte Ergebnis ist ein größeres Leinwandbild: Die „Alltagsszene auf einem Bauernhof“ ({max_size}) aus der Sammlung Georg Schäfer brachte beim Dorotheum im November 2021 7.770 € einschließlich Käufergebühr und Umsatzsteuer, zurückgerechnet rund {max_hammer} € Zuschlag. Die Schätzung lag bei 7.000 bis 9.000 €.",
+   "Häufiger sind kleine Holztafeln von etwa 16 × 24 cm mit Postkutschen, Pferdemärkten und höfischen Jagdgesellschaften. „Postkutsche im Winter“ (15 × 24 cm) brachte beim Dorotheum im Februar 2022 1.800 €, genau den Startpreis. „Pferdemarkt vor der Stadtmauer“ (16 × 24 cm) erzielte bei Van Ham in Köln im Januar 2023 1.000 €, die untere Schätzung. Beim Wiener Auktionshaus im Kinsky stand im Juni 2024 eine „Höfische Gesellschaft vor dem Schloss Solitude in Stuttgart“ im gleichen Format mit 1.200 bis 2.400 € im Katalog; ein Ergebnis ist nicht veröffentlicht, das Bild kam in den Nachverkauf.",
+   "Bei Mehlis in Plauen blieben im November 2024 zwei Bilder ohne Zuschlag: „Jäger am Sturzbach“ (um 1880, Öl auf Leinwand, 91 × 76 cm) bei einem Startpreis von 630 € und „Das verarztete Hündchen“ (Öl auf Holz, 36,5 × 30,5 cm) bei 800 €. Im Februar 2025 kamen beide mit niedrigeren Startpreisen erneut und brachten 700 und 650 €.",
+   "Beim Dorotheum kam Velten seit November 2021 in 15 weiteren Losen zur Auktion, die meisten in kleineren Online-Auktionen. Die Künstlerseite des Hauses nennt dafür Preise zwischen 120 € und 3.640 €, teils mit, teils ohne Käufergebühr. Titel, Technik und Maße dieser Lose ließen sich nicht abrufen; sie fehlen deshalb in der Tabelle und in den Kennzahlen."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses. Beim Dorotheum beträgt die Käufergebühr laut Tarif seit März 2025 30 % einschließlich Umsatzsteuer; bei regelbesteuerten Losen 25 % zuzüglich Umsatzsteuer. Van Ham berechnete 2023 laut Losseite 32 %. Bei Mehlis kommen Aufgeld und Umsatzsteuer zum Zuschlag hinzu.",
+  "spitzen": "Vor 2021 lagen die höchsten Ergebnisse beim Dorotheum bei 12.500 € (Oktober 2017) und 11.250 € (Dezember 2014), jeweils mit Käufergebühr."
+ },
+ "euro_ok": [
+  "7.770",
+  "2.509",
+  "1.320",
+  "120",
+  "3.640",
+  "12.500",
+  "11.250"
+ ],
+ "absatz": {
+  "text": [
+   "Der wichtigste Ort für Velten ist das Dorotheum in Wien. Laut seiner Künstlerseite bot es ihn seit November 2021 in 17 Losen an, in den Auktionen für Gemälde des 19. Jahrhunderts ebenso wie in kleineren Online-Auktionen; ein weiteres Los ist für Januar 2027 angekündigt. Hier aufgenommen sind davon nur die zwei Lose, deren Beschreibung sich prüfen ließ.",
+   "In Deutschland ist der Markt verstreut. Mehlis in Plauen verkaufte 2025 zwei Bilder im zweiten Anlauf, Van Ham in Köln 2023 eine kleine Holztafel. Hampel in München bot Velten seit 2024 mehrfach an, veröffentlicht aber keine Ergebnisse. Weitere Angebote kamen von Schloss Ahlden, Kastern in Hannover und kleineren Häusern; ihre Ergebnisse ließen sich nicht prüfen. Lempertz in Köln hatte Velten zuletzt vor 2021 im Angebot."
+  ],
+  "liquiditaet": "Gering bis mittel. Velten wird oft angeboten, aber meist günstig. Von den belegten Losen fanden {sold_rate} einen Käufer; bei Mehlis gelang der Verkauf erst mit niedrigeren Startpreisen."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Meist „W. Velten“ unten rechts, oft mit Ortsangabe: „W. Velten München“ tragen die beiden Mehlis-Bilder und das Dorotheum-Bild von 2021. Jahreszahlen sind selten."
+   ],
+   [
+    "Format und Bildträger",
+    "Viele Bilder sind kleine Holztafeln von etwa 16 × 24 cm mit Postkutschen, Pferdemärkten und Jagdgesellschaften vor Schlössern, oft in Varianten desselben Themas. Der Vergleich mit anderen Fassungen hilft bei der Einordnung, ersetzt aber keine Prüfung."
+   ],
+   [
+    "Schule und Umkreis",
+    "Bei Stahl in Hamburg wurde ein Bild als „Wilhelm Velten, Schule/Umkreis“ angeboten. Solche Lose sind nicht eigenhändig und nicht mit seinen Preisen vergleichbar."
+   ],
+   [
+    "Namensgleiche Maler",
+    "Das Dorotheum führt einen „H. Velten“ als eigenen Künstler. Bilder mit dieser Signatur stammen nicht von Wilhelm Velten."
+   ],
+   [
+    "Literatur",
+    "Velten ist in Friedrich von Boettichers „Malerwerke des neunzehnten Jahrhunderts“ (1891–1898) verzeichnet; Schloss Ahlden zitierte 2024 Bd. II/2, S. 921. Ausführlicher behandelt ihn Horst Ludwig in „Münchner Maler im 19. Jahrhundert“ (Bd. 4, Bruckmann 1983)."
+   ]
+  ],
+  "preis_drueckt": "Risse in der Holztafel, verschmutzter Firnis und Retuschen. Weil es viele kleine Tafeln mit ähnlichen Motiven gibt, haben Käufer stets Vergleichsangebote; das hält die Preise niedrig.",
+  "werkverzeichnis": "Ein Werkverzeichnis ist nicht publiziert. Wikipedia verweist auf die Werkdatenbank MAGEDA und nennt über 500 online verzeichnete Werke.",
+  "provenienz": "Bei Bildern, die zwischen 1933 und 1945 den Besitzer wechselten, lohnt ein Blick in die Lost-Art-Datenbank. Ein Velten-Bild („Dorfschenke“) kam laut Wikipedia 1958 aus der Sowjetunion nach Deutschland zurück. Das Dorotheum-Bild von 2021 stammte aus der Sammlung Georg Schäfer in Schweinfurt."
+ },
+ "leben": {
+  "text": [
+   "Wilhelm Velten wurde am 11. Juni 1847 in Sankt Petersburg geboren. Von 1867 bis 1869 studierte er an der Kunstakademie seiner Heimatstadt. 1870 ging er nach München und setzte sein Studium an der Akademie bei Wilhelm von Diez fort.",
+   "Velten blieb sein Leben lang in München. Er malte Jagdgesellschaften im Kostüm des Rokoko, Postkutschen vor Gasthöfen, Pferdemärkte, Dorfszenen und Soldaten, meist in kleinem Format auf Holz. Er gehörte der Münchener Secession an und ab etwa 1890 zur Künstlerkolonie Dachau; dort ist heute eine Straße nach ihm benannt.",
+   "1926 zeigte die Münchner Künstlergenossenschaft eine Sammelausstellung seiner Werke im Alten Nationalmuseum. Velten starb 1929 in München. Die Neue Pinakothek besitzt „Ausritt zur Jagd“ (um 1890/1900, Öl auf Eichenholz, 32,7 × 45,6 cm), 1902 als Schenkung erworben, und „An der Tränke“."
+  ],
+  "museen": "Neue Pinakothek München („Ausritt zur Jagd“, „An der Tränke“), Lenbachhaus München, Museum Georg Schäfer Schweinfurt, Nationalgalerie Prag, Fine Arts Academy Buffalo (USA), jeweils laut Wikipedia.",
+  "timeline": [
+   [
+    "1847",
+    "geboren in Sankt Petersburg"
+   ],
+   [
+    "1867",
+    "Kunstakademie Sankt Petersburg (bis 1869)"
+   ],
+   [
+    "1870",
+    "nach München, Akademie bei Wilhelm von Diez"
+   ],
+   [
+    "um 1890",
+    "Künstlerkolonie Dachau"
+   ],
+   [
+    "1902",
+    "„Ausritt zur Jagd“ als Schenkung an die Neue Pinakothek"
+   ],
+   [
+    "1926",
+    "Sammelausstellung im Alten Nationalmuseum München"
+   ],
+   [
+    "1929",
+    "gestorben in München"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Postkutschen und Pferdemärkte",
+   "d": "Kleine Holztafeln, meist etwa 16 × 24 cm, mit Kutschen vor Stadttoren und Gasthöfen.",
+   "bsp": "1.000 € und 1.800 €"
+  },
+  {
+   "t": "Jagdgesellschaften im Rokoko-Kostüm",
+   "d": "Aufbruch zur Jagd vor Schlössern wie der Amalienburg in Nymphenburg oder Schloss Solitude, im selben kleinen Format.",
+   "bsp": "Kinsky 2024: Schätzung 1.200–2.400 €, ohne veröffentlichtes Ergebnis"
+  },
+  {
+   "t": "Bauernhof, Jäger und Alltag",
+   "d": "Größere Genrebilder auf Leinwand oder Holz.",
+   "bsp": "650 € bis rund {max_hammer} €"
+  },
+  {
+   "t": "Soldaten und Landsknechte",
+   "d": "Reiter, Einquartierungen und Landsknechtsszenen; seit 2021 hier ohne belegtes Ergebnis."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Wilhelm Velten wert?",
+   "a": "Seit 2021 brachten seine Gemälde {min_all} € bis rund {max_hammer} € Zuschlag, im Median {med_all} €. Die typischen kleinen Holztafeln lagen bei 1.000 und 1.800 €. Beim Kauf kommt das Aufgeld des Hauses hinzu."
+  },
+  {
+   "q": "Wo wird Velten versteigert?",
+   "a": "Am häufigsten beim Dorotheum in Wien, in Gemäldeauktionen und in Online-Auktionen. In Deutschland kamen Bilder bei Van Ham in Köln, Mehlis in Plauen und Hampel in München. Vor einer Einlieferung lohnt der Vergleich von Schätzung, Startpreis und Kosten."
+  },
+  {
+   "q": "Warum haben so viele Bilder das Format 16 × 24 cm?",
+   "a": "Velten malte viele kleine Holztafeln mit wiederkehrenden Themen wie Postkutschen, Pferdemärkten und Jagdgesellschaften. Drei der {n_lots} Lose auf dieser Seite haben etwa dieses Format."
+  },
+  {
+   "q": "Ist jedes mit „Velten“ signierte Bild von Wilhelm Velten?",
+   "a": "Nein. Das Dorotheum führt einen „H. Velten“ als eigenen Künstler, und Stahl bot ein Bild als „Schule/Umkreis“ an. Wilhelm Velten signierte meist „W. Velten“, oft mit „München“."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Nein. Verzeichnet ist Velten bei Friedrich von Boetticher („Malerwerke des neunzehnten Jahrhunderts“) und bei Horst Ludwig („Münchner Maler im 19. Jahrhundert“, Bd. 4)."
+  }
+ ],
+ "methodik_extra": "Das Dorotheum nennt Preise mit Käufergebühr. „Alltagsszene auf einem Bauernhof“: 7.770 € laut Losseite einschließlich Käufergebühr und Umsatzsteuer (Lieferland Österreich); bei Regelbesteuerung (23,34 % Käufergebühr zuzüglich 20 % Umsatzsteuer) ergibt sich ein glatter Zuschlag von 5.250 €, die Besteuerungsart steht aber nicht auf der Losseite, daher geschätzt. „Postkutsche im Winter“: 2.509 € laut Katalog; das Los ist mit „-“ markiert, laut Bedingungen für Online-Auktionen (2021) Regelbesteuerung mit 13 % Umsatzsteuer: 1.800 × 1,2334 × 1,13 = 2.509, also Zuschlag zum Startpreis. Van Ham nennt 1.320 € mit 32 % Aufgeld; das Datum stammt von veryimportantlot.com, weil die Losseite keines nennt. Mehlis zeigt den Zuschlag ohne Datum; das Datum (Samstag, Gemäldetag) stammt aus Invaluable-Einträgen. Bei Mehlis ist als Schätzung der Startpreis („Limit“) eingetragen. Nicht aufgenommen: 15 Dorotheum-Lose seit 2021 (Losseiten nicht abrufbar, Titel und Technik unbekannt), Hampel (keine veröffentlichten Ergebnisse), Schloss Ahlden (Losseiten ohne Ergebnis, u. a. „Rokoko-Jagdgesellschaft vor der Amalienburg“, Mai 2024), Kastern (Website nicht abrufbar), Mehlis Februar 2026 („Landsknechtsszene“, Ergebnisseite nicht gefunden), Lose kleinerer Häuser, die nur über Invaluable gelistet sind, und Lose in Fremdwährung.",
+ "quellen": [
+  {
+   "t": "Dorotheum, Künstlerseite Wilhelm Velten (alle Lose mit Datum und Preis)",
+   "u": "https://www.dorotheum.com/en/k/wilhelm-velten/"
+  },
+  {
+   "t": "Dorotheum, „Alltagsszene auf einem Bauernhof“, Gemälde des 19. Jahrhunderts, 9. November 2021, Los 603",
+   "u": "https://www.dorotheum.com/en/l/7393633/"
+  },
+  {
+   "t": "Dorotheum, Katalog „Ölgemälde und Aquarelle des 19. Jahrhunderts“, 22. Februar 2022 (PDF, Los 44)",
+   "u": "https://www.dorotheum.com/fileadmin/auction-pdf/83467-de.pdf"
+  },
+  {
+   "t": "Dorotheum, Bedingungen für Online-Auktionen (2021)",
+   "u": "https://www.dorotheum.com/fileadmin/user_upload/Download/Agb/Vstg-Bed-Online-EN-final-2021.pdf"
+  },
+  {
+   "t": "Dorotheum, Gebührentarif ab 1. März 2025",
+   "u": "https://www.dorotheum.com/fileadmin/user_upload/Download/Agb/VSTGB_2025/Gebuehrentarif_Vstg_E_2025.pdf"
+  },
+  {
+   "t": "Dorotheum, „Wilhelm Velten“, 9. Dezember 2014 (11.250 € mit Käufergebühr)",
+   "u": "https://www.dorotheum.com/en/l/3250958/"
+  },
+  {
+   "t": "Van Ham, „Pferdemarkt vor der Stadtmauer“, Los 323",
+   "u": "https://auction.van-ham.com/en/wilhelm-velten-pferdemarkt-vor-der-stadtmauer--id-51439-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham Auktion 496, 25. Januar 2023, Los 323 (Datum)",
+   "u": "https://veryimportantlot.com/en/lot/view/pferdemarkt-vor-der-stadtmauer-894722"
+  },
+  {
+   "t": "Mehlis, Auktion 116 (November 2024), Gemälde, Lose 4222 und 4223",
+   "u": "https://www.mehlis.eu/de/catalogs/11624/15/?page=20&sort=caption"
+  },
+  {
+   "t": "Mehlis, Auktion 117 (Februar 2025), Gemälde, Lose 4187 und 4188",
+   "u": "https://www.mehlis.eu/en/catalogs/11725/15/?page=4"
+  },
+  {
+   "t": "im Kinsky, Nachverkauf Gemälde des 19. Jahrhunderts (Juni 2024)",
+   "u": "https://imkinsky.com/en/post-auction-sale/147/778/1/108084"
+  },
+  {
+   "t": "Hampel, Künstlerseite Wilhelm Velten",
+   "u": "https://www.hampel-auctions.com/artist/Velten+Wilhelm.html?kid=274"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Wilhelm Velten",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/velten-wilhelm.html"
+  },
+  {
+   "t": "Schloss Ahlden, Auktion 190 Teil IV, Los 2702 (Boetticher-Zitat)",
+   "u": "https://www.schloss-ahlden.de/de/bidding/190-internationale-kunstauktion-teil-iv-167/2702-wilhelm-velten-62519"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Wilhelm Velten, Schule/Umkreis“",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/9479-wilhelm-velten-schule-umkreis"
+  },
+  {
+   "t": "Dorotheum, Künstlerseite H. Velten",
+   "u": "https://www.dorotheum.com/en/k/h-velten/"
+  },
+  {
+   "t": "Pinakothek, „Ausritt zur Jagd“ (Inv. 9175)",
+   "u": "https://www.sammlung.pinakothek.de/en/artwork/dapG9yvGZn"
+  },
+  {
+   "t": "Wikipedia: Wilhelm Velten",
+   "u": "https://de.wikipedia.org/wiki/Wilhelm_Velten"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Dorotheum",
+   "date": "2021-11-09",
+   "sale": "Gemälde des 19. Jahrhunderts",
+   "lot": "603",
+   "title": "Alltagsszene auf einem Bauernhof",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 56,
+   "w": 68,
+   "lo": 7000,
+   "hi": 9000,
+   "hammer": 5250,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.dorotheum.com/en/l/7393633/",
+   "note": "Losseite: „Realized price: EUR 7.770,-“, laut Fußnote Kaufpreis inkl. Käufergebühr und USt (Lieferland Österreich); bei Regelbesteuerung 23,34 % + 20 % USt: 5.250 × 1,2334 × 1,2 = 7.770; Besteuerungsart nicht angegeben, daher geschätzt. Titel aus dem Englischen („A Scene of Daily Life in a Farmyard“); signiert „W. Velten München“, rückseitig Inventarnummer; Provenienz Sammlung Georg Schäfer, Schweinfurt; Neumeister München 25.02.2005, Los 785"
+  },
+  {
+   "house": "Dorotheum",
+   "date": "2022-02-22",
+   "sale": "Ölgemälde und Aquarelle des 19. Jahrhunderts (Online-Auktion)",
+   "lot": "44",
+   "title": "Postkutsche im Winter",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 15,
+   "w": 24,
+   "lo": 2000,
+   "hi": 2400,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://www.dorotheum.com/fileadmin/auction-pdf/83467-de.pdf",
+   "note": "Katalog: „Erzielter Preis: EUR 2.509,-“, Startpreis 1.800 €; Los mit „-“ markiert = Regelbesteuerung mit 13 % USt (Bedingungen Online-Auktion 2021): 1.800 × 1,2334 × 1,13 = 2.509; signiert „W. Velten“; Losseite https://www.dorotheum.com/de/l/7515826/ nicht abrufbar"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-01-25",
+   "sale": "496 Art & Interior: Fine Art",
+   "lot": "323",
+   "title": "Pferdemarkt vor der Stadtmauer",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 16,
+   "w": 24,
+   "lo": 1000,
+   "hi": 1400,
+   "hammer": 1000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/wilhelm-velten-pferdemarkt-vor-der-stadtmauer--id-51439-item.html",
+   "note": "Losseite: „Result: (incl. premium) 1.320 €“, „Lot was sold“, 32 % Aufgeld: 1.320 ÷ 1,32 = 1.000; Losseite ohne Datum, Auktion 496 am 25.01.2023 laut veryimportantlot.com; signiert unten rechts „W. Velten.“"
+  },
+  {
+   "house": "Kinsky",
+   "date": "2024-06-19",
+   "sale": "Gemälde des 19. Jahrhunderts, Nachverkauf",
+   "lot": "o. Nr.",
+   "title": "Höfische Gesellschaft vor dem Schloss Solitude in Stuttgart",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 16,
+   "w": 24,
+   "lo": 1200,
+   "hi": 2400,
+   "status": "n",
+   "url": "https://imkinsky.com/en/post-auction-sale/147/778/1/108084",
+   "note": "im Kinsky, Wien; Auktion 19.06.2024, danach im Nachverkauf mit Rufpreis 1.200 € (zzgl. Gebühren), kein Ergebnis veröffentlicht, Losnummer auf der Seite nicht genannt; signiert unten rechts „W. Velten“; Privatbesitz Österreich"
+  },
+  {
+   "house": "Mehlis",
+   "date": "2024-11-23",
+   "sale": "116 Auktion November 2024",
+   "lot": "4222",
+   "title": "Jäger am Sturzbach",
+   "year": "um 1880",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 91,
+   "w": 76,
+   "lo": 630,
+   "status": "u",
+   "url": "https://www.mehlis.eu/de/catalogs/11624/15/?page=20&sort=caption",
+   "note": "Katalogliste: „Limit: 630,00 €“ (Startpreis), „Zuschlag: 0,00 €“; Falzmaße ca.; „links unten signiert und ortsbezeichnet \"W. Velten München\"“; Liste ohne Datum, Datum laut Invaluable (Samstag der Novemberauktion)"
+  },
+  {
+   "house": "Mehlis",
+   "date": "2024-11-23",
+   "sale": "116 Auktion November 2024",
+   "lot": "4223",
+   "title": "Das verarztete Hündchen",
+   "year": "Ende 19. Jh.",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 36.5,
+   "w": 30.5,
+   "lo": 800,
+   "status": "u",
+   "url": "https://www.mehlis.eu/de/catalogs/11624/15/?page=20&sort=caption",
+   "note": "Katalogliste: „Limit: 800,00 €“ (Startpreis), „Zuschlag: 0,00 €“; Falzmaße ca.; „rechts unten signiert \"W. Velten München\"“, Schild am Rahmen „The Ambulance Lesson“; Datum laut Invaluable"
+  },
+  {
+   "house": "Mehlis",
+   "date": "2025-02-22",
+   "sale": "117 Auktion Februar 2025",
+   "lot": "4187",
+   "title": "Jäger am Sturzbach",
+   "year": "um 1880",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 91,
+   "w": 76,
+   "lo": 280,
+   "hammer": 700,
+   "status": "v",
+   "url": "https://www.mehlis.eu/de/catalogs/11725/15/?page=12&sort=limit",
+   "note": "Katalogliste: „Limit: 280,00 €“, „Zuschlag: 700,00 €“; Falzmaße ca.; dasselbe Bild wie Los 4222 im November 2024; Liste ohne Datum: Auktion 117 begann laut veryimportantlot.com am 19.02.2025, Invaluable nennt 22.02.2025 (Samstag, Gemäldetag)"
+  },
+  {
+   "house": "Mehlis",
+   "date": "2025-02-22",
+   "sale": "117 Auktion Februar 2025",
+   "lot": "4188",
+   "title": "Das verarztete Hündchen",
+   "year": "Ende 19. Jh.",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 36.5,
+   "w": 30.5,
+   "lo": 550,
+   "hammer": 650,
+   "status": "v",
+   "url": "https://www.mehlis.eu/en/catalogs/11725/15/?page=4",
+   "note": "Katalogliste: „Limit: 550.00 €“, „Acceptance: 650.00 €“ (Zuschlag); dasselbe Bild wie Los 4223 im November 2024; veryimportantlot.com bestätigt „Sold“, 650 €; Datum laut Invaluable"
+  }
+ ]
+}

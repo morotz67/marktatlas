@@ -280,8 +280,11 @@
    "slug": "wilhelm-velten",
    "name": "Wilhelm Velten",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T09:11:59Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T09:11:59Z",
+   "done_at": "2026-12-07T09:33:58Z",
+   "lots": 8,
+   "note": "Dorotheum 2, Mehlis 4, Van Ham 1, Kinsky 1; offen: 15 Dorotheum-Lose seit 2021 (Losseiten nicht abrufbar, nur Datum/Preis auf Künstlerseite), Hampel ohne Ergebnisse, Ahlden-Losseiten ohne Ergebnis, Kastern nicht abrufbar, Mehlis 121 „Landsknechtsszene“ ohne Ergebnisseite"
   },
   {
    "slug": "carl-reiser",
