@@ -339,8 +339,11 @@
    "slug": "carl-vinnen",
    "name": "Carl Vinnen",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T12:12:20Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T12:12:20Z",
+   "done_at": "2026-12-07T12:39:02Z",
+   "lots": 12,
+   "note": "volle Seite; nur 12 belegte Lose (6 Zuschläge). Offen: Bolland & Marotz Bremen (katalog.bolland-marotz.de nicht abrufbar, vermutlich Hauptmarkt), Van-Ham-Künstlerseite, Stahl-Nachverkauf Nov. 2026 (Lose 519/520)"
   },
   {
    "slug": "hans-peter-feddersen",
