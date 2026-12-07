@@ -309,8 +309,11 @@
    "slug": "rupprecht-geiger",
    "name": "Rupprecht Geiger",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T10:41:01Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T10:41:01Z",
+   "done_at": "2026-12-07T11:01:11Z",
+   "lots": 34,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); Ketterer 15, Bassenge 9, Van Ham 6, Lempertz 2, Dorotheum 1, Wettmann 1. Offen: Ketterer 548/160 „506/68“ (08.12.2023, 97.790 € inkl.), 529/226 „685/74“, 541/109 „545/69“, 601/224 „735/81“ (Losseiten nicht abrufbar); Ketterer-Sätze 25/27/29 % ungeprüft; Lempertz 1201-2/397 und 1248-2/307 „Ohne Titel“ (Technik?); Van-Ham-Grafik ohne Datum (A1264, A1272, Spardosen); Karl & Faber (SERVER_ERROR, u. a. Entwurfsskizze Bienal São Paulo 06/2023); Grisebach nicht lesbar"
   },
   {
    "slug": "fritz-winter",

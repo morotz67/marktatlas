@@ -1,0 +1,838 @@
+{
+ "slug": "rupprecht-geiger",
+ "name": "Rupprecht Geiger",
+ "status": "published",
+ "region": "alpen",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1908-01-26",
+  "place": "München",
+  "text": "26. Januar 1908 München"
+ },
+ "death": {
+  "date": "2009-12-06",
+  "place": "München",
+  "text": "6. Dezember 2009 München"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Rupprecht_Geiger",
+  "https://archiv-geiger.de/"
+ ],
+ "sort_name": "Geiger",
+ "split_year": 2024,
+ "ort": "München",
+ "list_line": "Farbmaler aus München · Gemälde meist {q1_all}–{q3_all} €",
+ "lead": "Maler aus München, bekannt für leuchtende Farbflächen und runde Formen, vor allem in Rot. Er war 1949 Mitgründer der Gruppe ZEN 49, lehrte an der Düsseldorfer Kunstakademie und stellte viermal auf der documenta aus. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Architektur an der Kunstgewerbeschule München (1926–1929) und der Staatsbauschule München (1933–1935); als Maler Autodidakt"
+  ],
+  [
+   "Kreis",
+   "1949 Mitgründer von ZEN 49; documenta 1959, 1964, 1968 und 1977"
+  ],
+  [
+   "Lehrtätigkeit",
+   "Professor für Malerei an der Kunstakademie Düsseldorf 1965–1976"
+  ],
+  [
+   "Hauptmotive",
+   "Farbflächen, Rechteck, Kreis und Oval; ab den 1950er Jahren vor allem Rot, teils mit Leuchtpigment"
+  ],
+  [
+   "Werkverzeichnis",
+   "Gemälde: Pia Dornacher und Julia Geiger, 2003; Druckgrafik: Julia Geiger, 2007"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag, bis {max_hammer} €; Druckgrafik meist 800–3.000 €",
+ "absatzmarkt": "München (Ketterer)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Spitze {max_hammer} €; Grafik meist unter 3.000 €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Zwei Märkte sind zu unterscheiden. {n_paint} Gemälde brachten {min_all} bis {max_hammer} €, im Median {med_all} €; den höchsten Zuschlag erzielte „{max_title}“ (1962) bei {max_house} {max_year}. Druckgrafik in Auflage, vor allem Siebdrucke, brachte meist 800 bis 3.000 €. Der wichtigste Markt für Gemälde ist {main} in München mit 12 der {n_paint} Bilder.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1962), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "800–3.000 €",
+   "typischer Zuschlag für Siebdrucke und Lithografien in Auflage"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Bei den Gemälden zählen Entstehungszeit und Format. Die höchsten Zuschläge erzielten Bilder der 1950er und frühen 1960er Jahre in Öl auf Leinwand, meist um einen Meter im Format: „377/62“ (1962) brachte bei Ketterer 2022 rund 160.000 €, „OE 306/59 (Rot-Blau)“ 2021 rund 150.000 € und „OE 250a (2 x Blau vor Rot)“ rund 130.000 €. Spätere Acrylbilder lagen niedriger: „568/69“ (150 × 150 cm) 2025 rund 66.000 €, das kleine Bild „Mehr Licht“ von 1999 (45,5 × 50,4 cm) rund {min_all} €.",
+   "Ketterer schätzt solche Bilder meist mit 40.000 oder 50.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} sank der Median der Gemälde von {med_old_main} € ({years_old}) auf {med_new_main} € ({years_new}). Das liegt auch an der Auswahl: 2021 und 2022 kamen dort mehrere große Bilder der 1950er und frühen 1960er Jahre zur Auktion.",
+   "Druckgrafik ist ein eigener Markt. Siebdrucke und Lithografien in Auflage brachten bei Bassenge, Van Ham, Ketterer und Wettmann meist 800 bis 3.000 €. Mehr erzielten Mappen und Bücher mit mehreren Blättern: die Mappe „Modulation“ (1969, 10 Farbserigrafien) bei Ketterer 2021 rund 11.000 €, das Buch „All die roten Farben“ (1981) im November 2026 rund 4.500 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz 25 % (2021) und 26 % (2022), bei Bassenge 25 % zuzüglich Umsatzsteuer. Ketterer nennt nur Preise mit Aufgeld; zurückgerechnet mit 25 % (2021–2022), 27 % (2023 bis Juni 2025) und 29 % (ab Dezember 2025) ergeben sich runde Zuschläge. Die Sätze sind nicht geprüft, die Ketterer-Zuschläge daher geschätzt.",
+  "spitzen": "Vor 2021 brachte bei Ketterer das große Bild „727/78 (Farbraum, Geist und Materie)“ (1978, 191 × 193,5 cm) im Dezember 2020 125.000 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "125.000",
+  "100.000",
+  "97.790",
+  "72.500",
+  "50.400"
+ ],
+ "absatz": {
+  "text": [
+   "Geigers Gemäldemarkt liegt in München. {n_house1} der {n_lots} belegten Lose kamen von {house1}, darunter 12 der {n_paint} Gemälde und alle Zuschläge über 100.000 €. Lempertz und Van Ham in Köln verkauften seit 2021 je zwei Gemälde, für 28.000 bis 58.000 €.",
+   "Druckgrafik verteilt sich breiter: {house2} in Berlin verkaufte {n_house2} Blätter, Mappen und Objekte, Van Ham mehrere Siebdrucke, dazu kamen einzelne Lose bei Wettmann und im Dorotheum. Auch Karl & Faber in München bot Werke von Geiger an; die Ergebnisse ließen sich nicht prüfen."
+  ],
+  "liquiditaet": "Hoch, für Gemälde wie für Grafik. Von den belegten Losen fanden {sold_rate} einen Käufer. Unverkaufte Lose zeigt Ketterer in seinen Ergebnislisten allerdings nicht; die Quote ist daher eher zu hoch."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Nummer und Jahr im Titel",
+    "Viele Bilder tragen als Titel eine Nummer und das Jahr, etwa „568/69“ von 1969 oder „377/62“ von 1962. Bilder der 1950er Jahre heißen oft „OE“ mit Nummer, etwa „OE 264“. Das Werkverzeichnis von 2003 zählt eigenständig: Ketterer führte „568/69“ 2025 als WVZ-Nr. 544, Van Ham „575/69“ als Nr. 551."
+   ],
+   [
+    "Archiv Geiger",
+    "Das Archiv Geiger in Geigers früherem Atelier in München-Solln betreut sein Werk und bietet Begutachtungen und Expertisen an. Ketterer nennt bei „568/69“ eine Expertise des Archivs vom 24. April 2025."
+   ],
+   [
+    "Werkverzeichnis prüfen",
+    "Gemälde sollten im Werkverzeichnis 1942–2002 stehen. Abweichungen kommen vor: Bei „OE 269a“ (1955) wies Ketterer 2024 darauf hin, dass das Verzeichnis das Bild auf 1958 datiert."
+   ],
+   [
+    "Gemälde oder Druckgrafik",
+    "Geiger schuf viele Siebdrucke in Auflage, oft mit ähnlichen Farbkreisen und Titeln wie die Gemälde. Ein Siebdruck bringt meist 800 bis 3.000 €, ein Gemälde auf Leinwand ein Vielfaches. Für Grafik gibt es ein eigenes Verzeichnis, das die Häuser als „Geiger WVG“ mit Nummer zitieren, etwa „Geiger WVG 159“ (Bassenge 2023)."
+   ],
+   [
+    "Objekte und Editionen",
+    "Neben Bildern und Grafik gibt es Editionen wie Spardosen oder Siebdrucke auf Plexiglas. Bassenge verkaufte 2024 ein solches Plexiglas-Objekt von etwa 1968 für 1.800 €."
+   ]
+  ],
+  "preis_drueckt": "Abweichungen vom Werkverzeichnis, fehlende Expertise bei Gemälden, Schäden an den großen, empfindlichen Farbflächen; bei Grafik Lichtrand und verfärbtes Papier.",
+  "werkverzeichnis": "Rupprecht-Geiger-Gesellschaft und Städtische Galerie im Lenbachhaus (Hg.), bearbeitet von Pia Dornacher und Julia Geiger: Rupprecht Geiger. Werkverzeichnis 1942–2002. Gemälde und Objekte, architekturbezogene Kunst, München 2003 (zitiert als „Dornacher/Geiger“ oder „WVZ-Nr.“). Druckgrafik: Julia Geiger, Werkverzeichnis der Druckgrafik 1948–2007, München 2007 (zitiert als „Geiger WVG“).",
+  "provenienz": "Viele Gemälde kommen aus deutschem Privatbesitz und früheren Galeriebeständen, etwa der Galerie Dr. Luise Krohn in Badenweiler (Van Ham 2025) oder der Galleria Peccolo in Livorno (Van Ham 2023). Dasselbe Bild kann mehrfach auftauchen: „575/69“ wurde 2016 im Dorotheum und 2025 bei Van Ham angeboten."
+ },
+ "leben": {
+  "text": [
+   "Rupprecht Geiger wurde am 26. Januar 1908 in München als Sohn des Malers Willi Geiger geboren. Er studierte Architektur an der Kunstgewerbeschule München, machte eine Maurerlehre und besuchte bis 1935 die Staatsbauschule. Von 1949 bis 1962 arbeitete er auch als Architekt.",
+   "Zum Malen kam er als Soldat: Ab 1940 an der Ostfront brachte er sich die Malerei selbst bei, 1943 und 1944 war er Kriegsmaler in der Ukraine und in Griechenland.",
+   "1949 gründete er in München mit anderen die Gruppe ZEN 49. Seine Bilder bestehen aus einfachen Formen wie Rechteck, Kreis und Oval und aus leuchtenden Farbflächen, teils mit Leuchtpigment; ab den 1950er Jahren wurde Rot zu seiner Hauptfarbe. Er arbeitete auch mit geformten Leinwänden.",
+   "Von 1965 bis 1976 war er Professor für Malerei an der Kunstakademie Düsseldorf. Er stellte 1959, 1964, 1968 und 1977 auf der documenta in Kassel aus. Für den Reichstag in Berlin schuf er 1999 die Arbeit „Rot 2000, 875/99“. Große Retrospektiven zeigten 2007/08 das Lenbachhaus in München und 2008 die Neue Nationalgalerie in Berlin und das Haus der Kunst.",
+   "Rupprecht Geiger starb am 6. Dezember 2009 in München. Sein Werk betreut das Archiv Geiger in seinem früheren Atelier in München-Solln, das im Dezember 2010 eröffnet wurde."
+  ],
+  "museen": "Werke unter anderem im Reichstagsgebäude in Berlin („Rot 2000, 875/99“), in der Kunstsammlung der Deutschen Bundesbank („429/65“) und im Städel Museum in Frankfurt (Druckgrafik). Retrospektiven im Lenbachhaus München (2007/08) und in der Neuen Nationalgalerie Berlin (2008).",
+  "timeline": [
+   [
+    "1908",
+    "geboren in München"
+   ],
+   [
+    "1926",
+    "Architekturstudium an der Kunstgewerbeschule München"
+   ],
+   [
+    "1940",
+    "Soldat an der Ostfront, erste Bilder"
+   ],
+   [
+    "1949",
+    "Mitgründer von ZEN 49"
+   ],
+   [
+    "1959",
+    "documenta II"
+   ],
+   [
+    "1965",
+    "Professor an der Kunstakademie Düsseldorf"
+   ],
+   [
+    "1977",
+    "documenta 6"
+   ],
+   [
+    "1999",
+    "„Rot 2000“ für den Reichstag"
+   ],
+   [
+    "2009",
+    "gestorben in München"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Bilder der 1950er Jahre",
+   "d": "Öl auf Leinwand, oft mit „OE“ im Titel, Farbflächen in Rot und Blau. Darunter mehrere der teuersten Lose seit 2021.",
+   "bsp": "rund 33.000–150.000 €"
+  },
+  {
+   "t": "Bilder der 1960er Jahre",
+   "d": "Rechteck- und Rundformen, Titel aus Nummer und Jahr wie „377/62“; später auch Acryl auf Leinwand.",
+   "bsp": "rund 28.000 € bis {max_hammer} €"
+  },
+  {
+   "t": "Spätere Bilder",
+   "d": "Bilder aus den folgenden Jahrzehnten, etwa in Acryl auf Leinwand, auch kleinere Formate.",
+   "bsp": "„808/89“: 40.000 €; „Mehr Licht“ (1999): rund {min_all} €"
+  },
+  {
+   "t": "Druckgrafik und Editionen",
+   "d": "Siebdrucke und Lithografien in Auflage, Mappen, Künstlerbücher und Objekte.",
+   "bsp": "meist 800–3.000 €; Mappe „Modulation“ rund 11.000 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Rupprecht Geiger wert?",
+   "a": "Seit 2021 brachten {n_paint} Gemälde {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Am höchsten lagen Bilder der 1950er und frühen 1960er Jahre in Öl auf Leinwand. Dazu kommt das Aufgeld des Hauses, je nach Haus 25 bis 32 %."
+  },
+  {
+   "q": "Was ist ein Siebdruck von Geiger wert?",
+   "a": "Einzelne Siebdrucke und Lithografien brachten seit 2021 meist 800 bis 3.000 €. Mappen mit mehreren Blättern liegen höher, etwa „Modulation“ (1969) bei Ketterer 2021 mit rund 11.000 €. Ob ein Blatt ein Druck in Auflage ist, zeigen Nummerierung und das Grafik-Werkverzeichnis von Julia Geiger."
+  },
+  {
+   "q": "Wo werden Werke von Geiger versteigert?",
+   "a": "Gemälde vor allem bei Ketterer in München: {n_house1} der {n_lots} belegten Lose, darunter alle Zuschläge über 100.000 €. Lempertz und Van Ham in Köln verkauften seit 2021 je zwei Gemälde. Druckgrafik kommt auch bei Bassenge in Berlin, bei Van Ham und bei kleineren Häusern zur Auktion."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Gemälde sollten im Werkverzeichnis von 2003 stehen; viele tragen Nummer und Jahr im Titel, etwa „377/62“. Das Archiv Geiger in München bietet Begutachtungen und Expertisen an. Bei Grafik helfen Signatur, Nummerierung und das Grafik-Werkverzeichnis von 2007."
+  },
+  {
+   "q": "Was bedeutet ein Titel wie „568/69“?",
+   "a": "Bei vielen Bildern besteht der Titel aus einer Nummer und dem Entstehungsjahr: „568/69“ stammt von 1969. Die Nummer im Titel ist nicht die Nummer im Werkverzeichnis von 2003; dort steht „568/69“ als Nr. 544."
+  }
+ ],
+ "methodik_extra": "Ketterer zeigt nur Preise mit Aufgeld; zurückgerechnet mit 25 % (2021–2022), 27 % (2023 bis Juni 2025 sowie Buchauktion November 2026) und 29 % (Dezember 2025 und Juni 2026). Diese Sätze ergeben jeweils runde Zuschläge, sind aber nicht geprüft; die Ketterer-Zuschläge gelten als geschätzt. Lempertz: 72.500 € ÷ 1,25 (2021) und 50.400 € ÷ 1,26 (2022); beim Los 1211/85 „808/89“ war die Losseite nicht abrufbar, Technik und Maße fehlen, es ist als Gemälde gezählt. Van Ham: 32 % laut Losseiten; „446/66“ und das Datum nach veryimportantlot.com, das Ergebnis von „575/69“ aus der Trefferliste von veryimportantlot.com (die abgerufene Losseite zeigte noch kein Ergebnis), Siebdrucke nach den Katalogseiten dort (Technik nicht einzeln geprüft). Bassenge: 25 % Regelaufgeld ohne Umsatzsteuer laut Katalogseiten. Wettmann: 800 € laut veryimportantlot.com ohne Angabe, ob mit Aufgeld. Nicht aufgenommen: Ketterer-Lose ohne abrufbare Losseite, darunter „506/68“ (Dezember 2023, 97.790 € mit Aufgeld laut Verkaufsliste), „685/74“, „545/69“ und „735/81“; unverkaufte Ketterer-Lose (in den Ergebnislisten nicht sichtbar); zwei Lempertz-Lose „Ohne Titel“ (2022 und 2024, Technik unbekannt); Van-Ham-Lose ohne prüfbares Datum (Spardosen, Mappenblätter, Siebdrucke); Karl & Faber (Website nicht abrufbar) und Grisebach (Losseiten nicht lesbar).",
+ "quellen": [
+  {
+   "t": "Ketterer Kunst, verkaufte Werke von Rupprecht Geiger",
+   "u": "https://www.kettererkunst.de/result.php?detailnavi=1&limit_von_details=77&objsei=1&shw=1&kuenstlernr=312&auswahl=vk"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 514, Los 253 „727/78 (Farbraum, Geist und Materie)“ (11.12.2020)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=120002367&anummer=514&detail=1"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Rupprecht Geiger (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/geiger-rupprecht.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1211 Evening Sale (2.12.2022)",
+   "u": "https://www.lempertz.com/en/catalogues/detail/1211-1-evening-sale-modern-and-contemporary-art.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A500_3 Los 350 „446/66“ (6.6.2023)",
+   "u": "https://veryimportantlot.com/en/lot/view/rupprecht-geiger-964529"
+  },
+  {
+   "t": "veryimportantlot.com, Trefferliste Rupprecht Geiger (u. a. Van Ham A533 Los 511)",
+   "u": "https://veryimportantlot.com/ru/search/key/rupprecht+geiger"
+  },
+  {
+   "t": "Dorotheum, Zeitgenössische Kunst I, 22.11.2016, Los 712 „575/69“",
+   "u": "https://dorotheum.com/en/l/1296349"
+  },
+  {
+   "t": "art.salon, Auktionsergebnisse Rupprecht Geiger",
+   "u": "https://www.art.salon/artist/rupprecht-geiger"
+  },
+  {
+   "t": "Wikipedia: Rupprecht Geiger",
+   "u": "https://de.wikipedia.org/wiki/Rupprecht_Geiger"
+  },
+  {
+   "t": "Archiv Geiger, München",
+   "u": "https://archiv-geiger.de/"
+  },
+  {
+   "t": "Deutsche Bundesbank, Kunstsammlung: Rupprecht Geiger, 429/65",
+   "u": "https://www.bundesbank.de/en/bundesbank/art/paintings-and-works-on-paper/rupprecht-geiger-429-65-1965-615974"
+  },
+  {
+   "t": "Städel Museum: Variation Runde Farbe V / orange auf gelb",
+   "u": "https://sammlung.staedelmuseum.de/en/work/variation-runde-farbe-v-orange-auf-gelb"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Ketterer",
+   "date": "2021-05-31",
+   "sale": "516 Wertvolle Bücher",
+   "lot": "85",
+   "title": "Modulation",
+   "year": "1969",
+   "tech": "Mappe mit 10 Farbserigrafien",
+   "medium": "druck",
+   "h": 49.5,
+   "w": 34,
+   "lo": 4500,
+   "hammer": 11000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=421000008&anummer=516",
+   "note": "Losseite: Ergebnis 13.750 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 11.000 €; Schätzung 4.500 €; Geiger 143"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2021-06-12",
+   "sale": "117 Moderne Kunst I",
+   "lot": "8281",
+   "title": "blau - schwarz",
+   "year": "1964",
+   "tech": "Farbsiebdruck auf festem Velin",
+   "medium": "druck",
+   "h": 22.5,
+   "w": 23,
+   "hammer": 900,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/117/MKI?page=3&limit=30&view=list",
+   "note": "Katalogseite: Ergebnis 1.125 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 900 €; ohne WVG-Angabe; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-06-18",
+   "sale": "520 Evening Sale",
+   "lot": "327",
+   "title": "OE 306/59 (Rot-Blau)",
+   "year": "1959",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120,
+   "w": 100,
+   "lo": 50000,
+   "hammer": 150000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000832&anummer=520",
+   "note": "Losseite: Ergebnis 187.500 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 150.000 €; Schätzung 50.000 €; Dornacher/Geiger WV 264"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-06-18",
+   "sale": "520 Evening Sale",
+   "lot": "350",
+   "title": "OE 250a (2 x Blau vor Rot)",
+   "year": "1957",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 110,
+   "lo": 50000,
+   "hammer": 130000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=120002366&anummer=520",
+   "note": "Losseite: Ergebnis 162.500 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 130.000 €; Schätzung 50.000 €; Dornacher/Geiger 196"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-12-03",
+   "sale": "1187 Evening Sale",
+   "lot": "3",
+   "title": "359/62",
+   "year": "1962",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 100,
+   "lo": 40000,
+   "hi": 50000,
+   "hammer": 58000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1187-1/3-rupprecht-geiger.html",
+   "note": "Losseite und Künstlerverzeichnis: 72.500 € inkl. Aufgeld ÷ 1,25 = 58.000 €; Werkverzeichnis 1942–2002, WVZ 330"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-12-13",
+   "sale": "Online Sale",
+   "lot": "121002063",
+   "title": "Mehr Licht",
+   "year": "1999",
+   "tech": "Acryl auf Leinwand",
+   "medium": "lw",
+   "h": 45.5,
+   "w": 50.4,
+   "lo": 7000,
+   "hammer": 16500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121002063&anummer=22",
+   "note": "Losseite: Ergebnis 20.625 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 16.500 €; Schätzung 7.000 €; Dornacher/Geiger 889"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-06-10",
+   "sale": "530 Evening Sale",
+   "lot": "84",
+   "title": "377/62",
+   "year": "1962",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120,
+   "w": 100,
+   "lo": 50000,
+   "hammer": 160000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=122001087&anummer=530",
+   "note": "Losseite: Ergebnis 200.000 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 160.000 €; Schätzung 50.000 €; WVZ laut Seite „Geiger 347“"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-06-12",
+   "sale": "Online Sale",
+   "lot": "122001093",
+   "title": "Rot zu Gelb",
+   "year": "2007",
+   "tech": "Farbserigrafie",
+   "medium": "druck",
+   "h": 90,
+   "w": 70,
+   "lo": 500,
+   "hammer": 1100,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=122001093&anummer=22",
+   "note": "Losseite: Ergebnis 1.375 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 1.100 €; Schätzung 500 €; Geiger 236"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-02",
+   "sale": "1211 Evening Sale",
+   "lot": "85",
+   "title": "808/89",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 50000,
+   "hammer": 40000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1211-1/85-rupprecht-geiger.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 50.400 € inkl. Aufgeld ÷ 1,26 = 40.000 €; Schätzung 50.000 € laut Verzeichnis; Datum laut Katalogseite 1211 (Evening Sale, 02.12.2022). Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer/Jahr im Titel wie bei Geigers Bildern)."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-12-09",
+   "sale": "534 Contemporary Art Day Sale",
+   "lot": "112",
+   "title": "OE 260",
+   "year": "1956",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120,
+   "w": 90,
+   "lo": 50000,
+   "hammer": 75000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=122001711&anummer=534",
+   "note": "Losseite: Ergebnis 93.750 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 75.000 €; Schätzung 50.000 €; Dornacher/Geiger 203"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-06",
+   "sale": "500 Modern, Post War & Contemporary",
+   "lot": "350",
+   "title": "446/66",
+   "year": "1966",
+   "tech": "Öl und Acryl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 90,
+   "lo": 30000,
+   "hi": 50000,
+   "hammer": 28000,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/rupprecht-geiger-964529",
+   "note": "veryimportantlot.com (Van Ham A500_3, 06.06.2023): Sold 36.960 € bei 32 % Aufgeld = 28.000 €; Werkverzeichnis Nr. 429; Ausstellungen Kestner-Gesellschaft Hannover und Kunsthalle Düsseldorf 1967"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2023-06-09",
+   "sale": "541 Contemporary Art Day Sale",
+   "lot": "160",
+   "title": "343/61",
+   "year": "1961",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 62,
+   "w": 70,
+   "lo": 50000,
+   "hammer": 50000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=123000445&anummer=541",
+   "note": "Losseite: Ergebnis 63.500 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 50.000 €; Schätzung 50.000 €; Dornacher/Geiger WV 307"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2023-06-09",
+   "sale": "541 Contemporary Art Day Sale",
+   "lot": "173",
+   "title": "Schwarze Form vor Blau",
+   "year": "1957",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100.5,
+   "w": 95.5,
+   "lo": 50000,
+   "hammer": 80000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=122002533&anummer=541",
+   "note": "Losseite: Ergebnis 101.600 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 80.000 €; Schätzung 50.000 €; Dornacher/Geiger 184"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2023-06-10",
+   "sale": "121 Moderne und Zeitgenössische Kunst I",
+   "lot": "8171",
+   "title": "Element Rot",
+   "year": "1975",
+   "tech": "Farbsiebdruck auf festem Velin",
+   "medium": "druck",
+   "h": 67,
+   "w": 57,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://www.bassenge.com/catalogues/121/MKI?page=12&limit=15&view=list",
+   "note": "Katalogseite: Ergebnis 3.750 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 3.000 €; Geiger WVG 159; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Dorotheum",
+   "date": "2023-11-08",
+   "sale": "Druckgrafik und Editionen (online)",
+   "lot": "116",
+   "title": "Blatt 6 aus „Colour in the round“",
+   "year": "1969",
+   "tech": "Siebdruck in Farbe auf dünnem Karton",
+   "medium": "druck",
+   "h": 67,
+   "w": 62,
+   "status": "n",
+   "url": "https://www.dorotheum.com/de/l/8774723/",
+   "note": "Losseite: „Auktion beendet“, kein Preis angezeigt (Startpreis 1.200 €); Geiger WVG 126/6"
+  },
+  {
+   "house": "Wettmann",
+   "date": "2023-12-02",
+   "sale": "Alte Kunst | Moderne & Zeitgenössische Kunst",
+   "lot": "65",
+   "title": "Schwarz auf gelb",
+   "year": "1968",
+   "tech": "Farbserigrafie auf leichtem Karton",
+   "medium": "druck",
+   "h": 67,
+   "w": 60,
+   "lo": 800,
+   "hi": 1200,
+   "hammer": 800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://veryimportantlot.com/en/lot/view/rupprecht-geiger-1908-munchen-2009-ebenda-f-1066862",
+   "note": "veryimportantlot.com: Sold 800 € (nicht angegeben, ob mit Aufgeld; Aufgeld 30 %); als Zuschlag geführt, geschätzt; Wvz. Geiger 111-1; Auflage 150"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-05-31",
+   "sale": "123 Zeitgenössische Kunst II",
+   "lot": "7214",
+   "title": "schwarz auf blau",
+   "year": "1968",
+   "tech": "Farbserigrafie auf festem Velin",
+   "medium": "druck",
+   "h": 58.1,
+   "w": 52.1,
+   "hammer": 900,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/123/ZK_II?page=6&limit=15&view=list",
+   "note": "Katalogseite: Ergebnis 1.125 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 900 €; Geiger WVG 119-2; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-06-01",
+   "sale": "123 Moderne und Zeitgenössische Kunst I",
+   "lot": "8171",
+   "title": "schwarz – rot",
+   "year": "1951",
+   "tech": "Farblithografie auf dünnem Velin",
+   "medium": "druck",
+   "h": 34.7,
+   "w": 55,
+   "hammer": 1200,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/123/MKI?page=4&limit=50&view=list",
+   "note": "Katalogseite: Ergebnis 1.500 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 1.200 €; vgl. Geiger WVG 11; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-06-01",
+   "sale": "123 Moderne und Zeitgenössische Kunst I",
+   "lot": "8172",
+   "title": "blau - schwarz",
+   "year": "1956",
+   "tech": "Farblithografie auf festem Bütten",
+   "medium": "druck",
+   "h": 38.8,
+   "w": 48,
+   "hammer": 1700,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/123/MKI?page=4&limit=50&view=list",
+   "note": "Katalogseite: Ergebnis 2.125 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 1.700 €; Geiger WVG 22; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-06-07",
+   "sale": "553 Contemporary Day Sale",
+   "lot": "113",
+   "title": "OE 264",
+   "year": "1957",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 175,
+   "w": 145,
+   "lo": 70000,
+   "hammer": 98000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=124000375&anummer=553",
+   "note": "Losseite: Ergebnis 124.460 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 98.000 €; Schätzung 70.000 €; Werkverzeichnis 1942–2002, WVZ-Nr. 211"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-06-07",
+   "sale": "553 Contemporary Day Sale",
+   "lot": "121",
+   "title": "OE 269a",
+   "year": "1955",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 100,
+   "lo": 50000,
+   "hammer": 50000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=123002018&anummer=553",
+   "note": "Losseite: Ergebnis 63.500 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 50.000 €; Schätzung 50.000 €; Werkverzeichnis 1942–2002, WVZ-Nr. 229 (laut Losseite dort abweichend 1958 datiert)"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-07",
+   "sale": "A1233 Prints! Prints! Prints! (online)",
+   "lot": "13",
+   "title": "Leuchtgelber Kreis auf Silber",
+   "tech": "Druckgrafik, Technik nicht geprüft",
+   "medium": "druck",
+   "tech_offen": true,
+   "hammer": 1300,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4544/artworks",
+   "note": "veryimportantlot.com, Katalog A1233 (Grafik-Auktion, 07.10.2024): Sold 1.716 € ÷ 1,32 = 1.300 €; Technik, Maße und Schätzung dort nicht angegeben"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-07",
+   "sale": "A1233 Prints! Prints! Prints! (online)",
+   "lot": "14",
+   "title": "Orange-roter Kreis auf silber",
+   "tech": "Druckgrafik, Technik nicht geprüft",
+   "medium": "druck",
+   "tech_offen": true,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4544/artworks",
+   "note": "veryimportantlot.com, Katalog A1233 (Grafik-Auktion, 07.10.2024): Sold 1.980 € ÷ 1,32 = 1.500 €; Technik, Maße und Schätzung dort nicht angegeben"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-07",
+   "sale": "A1233 Prints! Prints! Prints! (online)",
+   "lot": "15",
+   "title": "Blau-Schwarz-Rot",
+   "tech": "Druckgrafik, Technik nicht geprüft",
+   "medium": "druck",
+   "tech_offen": true,
+   "hammer": 800,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4544/artworks",
+   "note": "veryimportantlot.com, Katalog A1233 (Grafik-Auktion, 07.10.2024): Sold 1.056 € ÷ 1,32 = 800 €; Technik, Maße und Schätzung dort nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-11-30",
+   "sale": "124 Moderne und Zeitgenössische Kunst I",
+   "lot": "8225",
+   "title": "Modulation",
+   "year": "1969",
+   "tech": "4 Farbsiebdrucke auf festem Velin, Mappe",
+   "medium": "druck",
+   "h": 48,
+   "w": 32,
+   "hammer": 2800,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/124/MKI?page=8&limit=30&view=list",
+   "note": "Katalogseite: Ergebnis 3.500 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 2.800 €; Geiger WVG 125/3, 5, 7 und 8; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2024-11-30",
+   "sale": "124 Moderne und Zeitgenössische Kunst I",
+   "lot": "8226",
+   "title": "Ohne Titel",
+   "year": "um 1968",
+   "tech": "Siebdruck auf Plexiglas (Objekt)",
+   "medium": "druck",
+   "h": 45.9,
+   "w": 40.8,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/124/MKI?page=8&limit=30&view=list",
+   "note": "Katalogseite: Ergebnis 2.250 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 1.800 €; Geiger S. 220; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-05",
+   "sale": "533 Modern, Post War & Contemporary",
+   "lot": "511",
+   "title": "575/69",
+   "year": "1969",
+   "tech": "Acryl auf Leinwand",
+   "medium": "lw",
+   "h": 95,
+   "w": 80,
+   "lo": 30000,
+   "hi": 50000,
+   "hammer": 30000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/rupprecht-geiger-575-69--id-76924-item.html",
+   "note": "Losseite (Aufruf 05.06.2025, 32 % Aufgeld; abgerufene Fassung ohne Ergebnis); Ergebnis 39.600 € inkl. Aufgeld laut veryimportantlot.com-Liste (A533, Los 511) = 30.000 €; Werkverzeichnis Nr. 551; 2016 im Dorotheum Wien bei 40.000–50.000 € angeboten"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-06-07",
+   "sale": "591 Day Sale",
+   "lot": "235",
+   "title": "568/69",
+   "year": "1969",
+   "tech": "Acryl auf Leinwand",
+   "medium": "lw",
+   "h": 150,
+   "w": 150,
+   "lo": 40000,
+   "hammer": 66000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125000138&anummer=591",
+   "note": "Losseite: Ergebnis 83.820 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 66.000 €; Schätzung 40.000 €; Werkverzeichnis 1942–2002, WVZ-Nr. 544; Expertise Archiv Geiger, 24.4.2025"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-12",
+   "sale": "A1262 The Bayer Collection – Part II",
+   "lot": "21",
+   "title": "blau-schwarz",
+   "tech": "Siebdruck (laut Technik-Filter von veryimportantlot.com)",
+   "medium": "druck",
+   "tech_offen": true,
+   "hammer": 850,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4894/technique/technique-screen-printing",
+   "note": "veryimportantlot.com, Katalog A1262 (12.06.2025): Sold 1.122 € ÷ 1,32 = 850 €; Maße und Schätzung dort nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-11-28",
+   "sale": "126 Moderne und Zeitgenössische Kunst I",
+   "lot": "7197",
+   "title": "Ohne Titel",
+   "year": "1965/87",
+   "tech": "4 Blatt Kaltnadel und Roulette auf Velin",
+   "medium": "druck",
+   "h": 47,
+   "w": 38,
+   "hammer": 1200,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/126/MK_PR?page=4&limit=50&view=list",
+   "note": "Katalogseite: Ergebnis 1.500 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 1.200 €; Geiger WVG 84/1-4; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-11-28",
+   "sale": "126 Moderne und Zeitgenössische Kunst I",
+   "lot": "7198",
+   "title": "orange-roter Kreis auf silber",
+   "year": "1969",
+   "tech": "Farbserigrafie auf festem Velin",
+   "medium": "druck",
+   "h": 61,
+   "w": 51,
+   "hammer": 1900,
+   "status": "v",
+   "url": "https://bassenge.com/kataloge/126/MK_PR?page=4&limit=50&view=list",
+   "note": "Katalogseite: Ergebnis 2.375 € inkl. 25 % Regelaufgeld (ohne MwSt.) = 1.900 €; Geiger WVG 123-2; Schätzung auf der Seite nicht angegeben"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-12-06",
+   "sale": "601 Day Sale",
+   "lot": "186",
+   "title": "Bild 1 (3 Fasenräume)",
+   "year": "1960",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 106.5,
+   "w": 116,
+   "lo": 50000,
+   "hammer": 50000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125001105&anummer=601",
+   "note": "Losseite: Ergebnis 64.500 € inkl. Aufgeld; mit 29 % zurückgerechnet (Satz nicht geprüft) = 50.000 €; Schätzung 50.000 €; Werkverzeichnis 1942–2002, WVZ-Nr. 267"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-06-13",
+   "sale": "605 Day Sale",
+   "lot": "105",
+   "title": "OE 241/57",
+   "year": "1957",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 90,
+   "lo": 40000,
+   "hammer": 33000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=125000309&anummer=605",
+   "note": "Losseite: Ergebnis 42.570 € inkl. Aufgeld; mit 29 % zurückgerechnet (Satz nicht geprüft) = 33.000 €; Schätzung 40.000 €; Werkverzeichnis 1942–2002, Nr. 241 (englische Losseite)"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-11-23",
+   "sale": "610 Rare Books",
+   "lot": "320",
+   "title": "All die roten Farben",
+   "year": "1981",
+   "tech": "Künstlerbuch mit 12 Original-Farbserigrafien",
+   "medium": "druck",
+   "h": 40,
+   "w": 41.5,
+   "lo": 2500,
+   "hammer": 4500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=426000391&anummer=610",
+   "note": "Losseite: Ergebnis 5.715 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 4.500 €; Schätzung 2.500 €; Spindler 157,20; Dornacher/Geiger S. 384 (englische Losseite)"
+  }
+ ]
+}

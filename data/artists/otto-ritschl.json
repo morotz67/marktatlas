@@ -21,7 +21,7 @@
  "sort_name": "Ritschl",
  "split_year": 2024,
  "ort": "Wiesbaden",
- "list_line": "Abstrakter Maler aus Wiesbaden · Zuschlag meist {q1_all}–{q3_all} €",
+ "list_line": "Abstrakter Maler aus Wiesbaden · Zuschlag meist {q1_all}–{q3_all} €",
  "lead": "Maler der Abstraktion aus Wiesbaden. Er kam als Autodidakt zur Malerei, war 1955 und 1959 auf der documenta vertreten und nannte seine Bilder ab den späten 1940er Jahren meist schlicht „Komposition“ mit Jahr und Nummer. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
  "facts": [
   [
@@ -45,18 +45,18 @@
    "Wolff Mirus (Hg.), Das Werkverzeichnis 1919–1976, München 2017"
   ]
  ],
- "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; einzelne Kompositionen bis {max_hammer} €",
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; einzelne Kompositionen bis {max_hammer} €",
  "absatzmarkt": "Köln (Lempertz, Van Ham)",
- "headline": "Gemälde meist {q1_all}–{q3_all} €, drei Kompositionen brachten über 20.000 €",
- "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Die mittlere Hälfte der Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Deutlich darüber lagen drei Bilder: zwei abstrakte Kompositionen bei {main}, eine davon mit der Werknummer 54/26 (2022: {max_hammer} €, 2023: 22.000 €), und die große „Komposition 66/57“ von 1966 bei Van Ham (2025: 22.000 € bei 6.000–8.000 € Schätzung). Gehandelt wird Ritschl vor allem in Köln.",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, drei Kompositionen brachten über 20.000 €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Die mittlere Hälfte der Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Deutlich darüber lagen drei Bilder: zwei abstrakte Kompositionen bei {main}, eine davon mit der Werknummer 54/26 (2022: {max_hammer} €, 2023: 22.000 €), und die große „Komposition 66/57“ von 1966 bei Van Ham (2025: 22.000 € bei 6.000–8.000 € Schätzung). Gehandelt wird Ritschl vor allem in Köln.",
  "figs": [
   [
-   "{max_hammer} €",
+   "{max_hammer} €",
    "höchster Zuschlag: „{max_title}“, {max_house} {max_year}"
   ],
   [
-   "{med_all} €",
-   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
   ],
   [
    "{sold_rate}",
@@ -69,12 +69,12 @@
  ],
  "markt": {
   "preis": [
-   "Den Preis bestimmen vor allem Entstehungszeit und Format. Die meisten belegten Bilder sind Kompositionen der 1960er und 1970er Jahre, viele im Format 130 × 97 cm. Sie brachten meist rund 5.000 bis 7.000 €. Darüber lagen die „Komposition 66/57“ (1966) bei Van Ham mit 22.000 € und zwei abstrakte Kompositionen bei Lempertz mit 24.000 € (Werknummer 54/26, 2022) und 22.000 € (2023).",
-   "Die meisten Zuschläge erreichten die untere Schätzung. Darunter blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} lag der Median {years_old} bei {med_old_main} € und {years_new} bei {med_new_main} € (nur {n_new_main} Lose).",
-   "Kleinere Bilder auf Hartfaser oder Spanplatte kommen seltener vor. Karl & Faber bot 2025 eine „Komp. 75/8“ (ca. 47 × 37 cm) mit 5.000–7.000 € an, Van Ham eine „Abstrakte Komposition“ von 1953 (30 × 37,5 cm) mit 2.000–3.000 €; Ergebnisse dazu ließen sich nicht prüfen."
+   "Den Preis bestimmen vor allem Entstehungszeit und Format. Die meisten belegten Bilder sind Kompositionen der 1960er und 1970er Jahre, viele im Format 130 × 97 cm. Sie brachten meist rund 5.000 bis 7.000 €. Darüber lagen die „Komposition 66/57“ (1966) bei Van Ham mit 22.000 € und zwei abstrakte Kompositionen bei Lempertz mit 24.000 € (Werknummer 54/26, 2022) und 22.000 € (2023).",
+   "Die meisten Zuschläge erreichten die untere Schätzung. Darunter blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} lag der Median {years_old} bei {med_old_main} € und {years_new} bei {med_new_main} € (nur {n_new_main} Lose).",
+   "Kleinere Bilder auf Hartfaser oder Spanplatte kommen seltener vor. Karl & Faber bot 2025 eine „Komp. 75/8“ (ca. 47 × 37 cm) mit 5.000–7.000 € an, Van Ham eine „Abstrakte Komposition“ von 1953 (30 × 37,5 cm) mit 2.000–3.000 €; Ergebnisse dazu ließen sich nicht prüfen."
   ],
   "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz je nach Jahr 25 bis 27 % (2026 laut Bedingungen 27 % zuzüglich Umsatzsteuer auf das Aufgeld). Ketterer nennt nur Preise mit Aufgeld; die Zuschläge sind mit 25 % (2021) und 27 % (2024) zurückgerechnet und daher geschätzt.",
-  "spitzen": "Der höchste Preis im Künstlerverzeichnis von Lempertz stammt aus der Zeit vor 2021: Im Dezember 2020 brachte das Bild „Der Betrunkene“ (Öl auf Leinwand, 76 × 98 cm) bei 30.000 € Schätzung 118.750 € mit Aufgeld. Das Haus sprach von einem internationalen Rekord für Ritschl."
+  "spitzen": "Der höchste Preis im Künstlerverzeichnis von Lempertz stammt aus der Zeit vor 2021: Im Dezember 2020 brachte das Bild „Der Betrunkene“ (Öl auf Leinwand, 76 × 98 cm) bei 30.000 € Schätzung 118.750 € mit Aufgeld. Das Haus sprach von einem internationalen Rekord für Ritschl."
  },
  "euro_ok": [
   "20.000",
@@ -177,23 +177,23 @@
   {
    "t": "Abstrakte Kompositionen der 1950er Jahre",
    "d": "Ab 1954 eine geometrisch-konstruktive Phase; die Bilder heißen oft „Abstrakte Komposition“. Darunter das teuerste belegte Los seit 2021.",
-   "bsp": "Ketterer 2024: ca. 7.000 € (1952); Lempertz 2022: 24.000 € („54/26“)"
+   "bsp": "Ketterer 2024: ca. 7.000 € (1952); Lempertz 2022: 24.000 € („54/26“)"
   },
   {
    "t": "Kompositionen der 1960er Jahre",
    "d": "Große Leinwände, oft 130 × 97 cm, mit ruhigen Farbflächen. Die größte Gruppe im Handel.",
-   "bsp": "meist 5.000–7.000 €; „Komposition 66/57“ 22.000 €"
+   "bsp": "meist 5.000–7.000 €; „Komposition 66/57“ 22.000 €"
   },
   {
    "t": "Spätwerk der 1970er Jahre",
    "d": "Kompositionen bis 1976, dazu Triptychen, etwa für Kirchen in Wiesbaden und Bochum.",
-   "bsp": "4.800–6.500 €"
+   "bsp": "4.800–6.500 €"
   }
  ],
  "faq": [
   {
    "q": "Was ist ein Gemälde von Otto Ritschl wert?",
-   "a": "Seit 2021 brachten seine Kompositionen meist {q1_all} bis {q3_all} € Zuschlag, im Median {med_all} €. Drei Bilder erzielten 22.000 bis {max_hammer} €. Dazu kommt das Aufgeld des Hauses, bei den hier erfassten Häusern 25 bis 32 %."
+   "a": "Seit 2021 brachten seine Kompositionen meist {q1_all} bis {q3_all} € Zuschlag, im Median {med_all} €. Drei Bilder erzielten 22.000 bis {max_hammer} €. Dazu kommt das Aufgeld des Hauses, bei den hier erfassten Häusern 25 bis 32 %."
   },
   {
    "q": "Wo werden Ritschls Bilder versteigert?",
@@ -208,11 +208,11 @@
    "a": "Auf die Signatur „Ritschl“ mit Jahreszahl vorne und die Werknummer auf der Rückseite achten und prüfen lassen, ob das Bild mit dieser Nummer, Datierung und Größe im Werkverzeichnis von 2017 steht. Bei Abweichungen hilft eine Expertise; der Museumsverein Otto Ritschl in Wiesbaden betreut den Nachlass."
   },
   {
-   "q": "Warum brachten einige Bilder über 20.000 €?",
-   "a": "Die drei teuersten Lose seit 2021 waren zwei abstrakte Kompositionen bei Lempertz (eine mit der Werknummer 54/26) und die große „Komposition 66/57“ von 1966 bei Van Ham. Ihre Schätzungen lagen bei 6.000 bis 10.000 €; die Zuschläge lagen beim Zwei- bis knapp Vierfachen der unteren Schätzung."
+   "q": "Warum brachten einige Bilder über 20.000 €?",
+   "a": "Die drei teuersten Lose seit 2021 waren zwei abstrakte Kompositionen bei Lempertz (eine mit der Werknummer 54/26) und die große „Komposition 66/57“ von 1966 bei Van Ham. Ihre Schätzungen lagen bei 6.000 bis 10.000 €; die Zuschläge lagen beim Zwei- bis knapp Vierfachen der unteren Schätzung."
   }
  ],
- "methodik_extra": "Lempertz nennt Ergebnisse mit Aufgeld; zurückgerechnet mit 25 % (2021), 26 % (2022–2023) und 27 % (2026, laut aktuellen Versteigerungsbedingungen), was jeweils runde Zuschläge ergibt. Bei sieben Lempertz-Losen ließ sich die Losseite nicht abrufen: Ergebnis und Schätzung stammen aus dem Künstlerverzeichnis des Hauses, das Datum aus der Ergebnisübersicht; Technik und Maße fehlen. Sie sind als Gemälde gezählt, weil sie im Day Sale Moderne Kunst liefen und die Titel Ritschls Werknummern tragen, die bei allen geprüften Losen zu Gemälden gehörten. Van Ham nennt den Aufgeldsatz (32 %) auf der Losseite; Daten der Online-Auktionen laut veryimportantlot.com (Ende der Auktion). Ketterer zeigt nur Preise mit Aufgeld; 25 % (2021) und 27 % (2024) ergeben runde Zuschläge, die Sätze sind aber nicht geprüft. Nicht aufgenommen, weil Datum, Technik oder Ergebnis nicht prüfbar waren: Karl & Faber „Komp. 72/21“ (Juni 2023, 8.890 € mit Aufgeld laut art.salon) und „Komposition: Grün Violett“ (Juni 2024, 10.795 € mit Aufgeld; Website nicht abrufbar), Karl & Faber „Komp. 75/8“ (Dezember 2025, ohne prüfbares Ergebnis), Grisebach „Komposition 34/2“ (1934, Juni 2021) und Los 461 der Auktion 372 (2025), Wettmann „Komposition 54/18“ (November 2022, Ausruf 12.500 €, Ergebnis nicht prüfbar), Van Ham „Abstrakte Komposition“ (1953, Online-Auktion November 2025) sowie kleinere Häuser, deren Ergebnisse nur über Preisdatenbanken zu finden waren.",
+ "methodik_extra": "Lempertz nennt Ergebnisse mit Aufgeld; zurückgerechnet mit 25 % (2021), 26 % (2022–2023) und 27 % (2026, laut aktuellen Versteigerungsbedingungen), was jeweils runde Zuschläge ergibt. Bei sieben Lempertz-Losen ließ sich die Losseite nicht abrufen: Ergebnis und Schätzung stammen aus dem Künstlerverzeichnis des Hauses, das Datum aus der Ergebnisübersicht; Technik und Maße fehlen. Sie sind als Gemälde gezählt, weil sie im Day Sale Moderne Kunst liefen und die Titel Ritschls Werknummern tragen, die bei allen geprüften Losen zu Gemälden gehörten. Van Ham nennt den Aufgeldsatz (32 %) auf der Losseite; Daten der Online-Auktionen laut veryimportantlot.com (Ende der Auktion). Ketterer zeigt nur Preise mit Aufgeld; 25 % (2021) und 27 % (2024) ergeben runde Zuschläge, die Sätze sind aber nicht geprüft. Nicht aufgenommen, weil Datum, Technik oder Ergebnis nicht prüfbar waren: Karl & Faber „Komp. 72/21“ (Juni 2023, 8.890 € mit Aufgeld laut art.salon) und „Komposition: Grün Violett“ (Juni 2024, 10.795 € mit Aufgeld; Website nicht abrufbar), Karl & Faber „Komp. 75/8“ (Dezember 2025, ohne prüfbares Ergebnis), Grisebach „Komposition 34/2“ (1934, Juni 2021) und Los 461 der Auktion 372 (2025), Wettmann „Komposition 54/18“ (November 2022, Ausruf 12.500 €, Ergebnis nicht prüfbar), Van Ham „Abstrakte Komposition“ (1953, Online-Auktion November 2025) sowie kleinere Häuser, deren Ergebnisse nur über Preisdatenbanken zu finden waren.",
  "quellen": [
   {
    "t": "Lempertz, Künstlerverzeichnis Otto Ritschl (Ergebnisse mit Aufgeld)",
@@ -429,7 +429,7 @@
    "hi": 9000,
    "status": "u",
    "url": "https://auction.van-ham.com/en/otto-ritschl-komposition-1967-23--id-56882-item.html",
-   "note": "Losseite: „Lot closed“, Ergebnis „Unsold“; Auktion A500 laut veryimportantlot.com, Datum laut Appraisily (art.salon: Juni 2023); Mirus/Wolff 1967/23"
+   "note": "Losseite: „Lot closed“, Ergebnis „Unsold“; Auktion A500 laut veryimportantlot.com, Datum der Auktion A500_3 (06.06.2023) laut veryimportantlot.com (Geiger-Los 350); Mirus/Wolff 1967/23"
   },
   {
    "house": "Lempertz",
