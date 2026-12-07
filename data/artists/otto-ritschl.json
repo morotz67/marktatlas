@@ -1,0 +1,600 @@
+{
+ "slug": "otto-ritschl",
+ "name": "Otto Ritschl",
+ "status": "published",
+ "region": "mitte",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1885-08-09",
+  "place": "Erfurt",
+  "text": "9. August 1885 Erfurt"
+ },
+ "death": {
+  "date": "1976-07-01",
+  "place": "Wiesbaden",
+  "text": "1. Juli 1976 Wiesbaden"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Otto_Ritschl_(Maler)",
+  "https://www.wiesbaden.de/stadtlexikon/stadtlexikon-a-z/ritschl-otto-august-eduard"
+ ],
+ "sort_name": "Ritschl",
+ "split_year": 2024,
+ "ort": "Wiesbaden",
+ "list_line": "Abstrakter Maler aus Wiesbaden · Zuschlag meist {q1_all}–{q3_all} €",
+ "lead": "Maler der Abstraktion aus Wiesbaden. Er kam als Autodidakt zur Malerei, war 1955 und 1959 auf der documenta vertreten und nannte seine Bilder ab den späten 1940er Jahren meist schlicht „Komposition“ mit Jahr und Nummer. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "keine; Autodidakt, malte ab etwa 1918"
+  ],
+  [
+   "Wirkungsort",
+   "Wiesbaden, von 1908 bis zu seinem Tod"
+  ],
+  [
+   "Kreis",
+   "1925 Gründer der Freien Künstlerschaft Wiesbaden; nach 1945 ZEN 49 und Deutscher Künstlerbund; documenta 1955 und 1959"
+  ],
+  [
+   "Hauptmotive",
+   "in den 1920er Jahren Figurenbilder, danach zunehmend abstrakte Kompositionen; ab etwa 1960 ruhige Farbflächenbilder"
+  ],
+  [
+   "Werkverzeichnis",
+   "Wolff Mirus (Hg.), Das Werkverzeichnis 1919–1976, München 2017"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; einzelne Kompositionen bis {max_hammer} €",
+ "absatzmarkt": "Köln (Lempertz, Van Ham)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, drei Kompositionen brachten über 20.000 €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Die mittlere Hälfte der Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Deutlich darüber lagen drei Bilder: zwei abstrakte Kompositionen bei {main}, eine davon mit der Werknummer 54/26 (2022: {max_hammer} €, 2023: 22.000 €), und die große „Komposition 66/57“ von 1966 bei Van Ham (2025: 22.000 € bei 6.000–8.000 € Schätzung). Gehandelt wird Ritschl vor allem in Köln.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_house1} + {n_house2}",
+   "Lose bei {house1} und {house2} in Köln, von {n_lots} belegten"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den Preis bestimmen vor allem Entstehungszeit und Format. Die meisten belegten Bilder sind Kompositionen der 1960er und 1970er Jahre, viele im Format 130 × 97 cm. Sie brachten meist rund 5.000 bis 7.000 €. Darüber lagen die „Komposition 66/57“ (1966) bei Van Ham mit 22.000 € und zwei abstrakte Kompositionen bei Lempertz mit 24.000 € (Werknummer 54/26, 2022) und 22.000 € (2023).",
+   "Die meisten Zuschläge erreichten die untere Schätzung. Darunter blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} lag der Median {years_old} bei {med_old_main} € und {years_new} bei {med_new_main} € (nur {n_new_main} Lose).",
+   "Kleinere Bilder auf Hartfaser oder Spanplatte kommen seltener vor. Karl & Faber bot 2025 eine „Komp. 75/8“ (ca. 47 × 37 cm) mit 5.000–7.000 € an, Van Ham eine „Abstrakte Komposition“ von 1953 (30 × 37,5 cm) mit 2.000–3.000 €; Ergebnisse dazu ließen sich nicht prüfen."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz je nach Jahr 25 bis 27 % (2026 laut Bedingungen 27 % zuzüglich Umsatzsteuer auf das Aufgeld). Ketterer nennt nur Preise mit Aufgeld; die Zuschläge sind mit 25 % (2021) und 27 % (2024) zurückgerechnet und daher geschätzt.",
+  "spitzen": "Der höchste Preis im Künstlerverzeichnis von Lempertz stammt aus der Zeit vor 2021: Im Dezember 2020 brachte das Bild „Der Betrunkene“ (Öl auf Leinwand, 76 × 98 cm) bei 30.000 € Schätzung 118.750 € mit Aufgeld. Das Haus sprach von einem internationalen Rekord für Ritschl."
+ },
+ "euro_ok": [
+  "20.000",
+  "30.000",
+  "118.750",
+  "2.000",
+  "3.000",
+  "8.890",
+  "10.795",
+  "12.500"
+ ],
+ "absatz": {
+  "text": [
+   "Ritschls Markt liegt in Köln. Von den {n_lots} belegten Losen seit 2021 kamen {n_house1} von {house1} und {n_house2} von {house2}. {house3} verkaufte {n_house3} Bilder in Online-Auktionen, drei davon am selben Tag im April 2024. Die Bilder kamen laut Losseiten aus Privatbesitz in Hessen, Bayern, Baden-Württemberg, Nordrhein-Westfalen und Norddeutschland.",
+   "Daneben boten Karl & Faber in München, Grisebach in Berlin und Wettmann in Mülheim an der Ruhr seit 2021 Bilder von Ritschl an. Deren Ergebnisse ließen sich nicht vollständig prüfen; sie fehlen in der Tabelle und in den Kennzahlen."
+  ],
+  "liquiditaet": "Mittel bis gut für Gemälde. Von den belegten Losen fanden {sold_rate} einen Käufer. Es kommen aber nur wenige Bilder zur Auktion: seit 2021 rund drei belegte Gemälde im Jahr."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur und Datierung",
+    "Meist unten links „Ritschl“ mit zweistelliger Jahreszahl, etwa „Ritschl 64“ (Van Ham 2022) oder „Ritschl 74“ (Lempertz 2021). Auf der Rückseite steht oft noch einmal die Signatur mit der Werknummer, etwa „Ritschl Komp. 64/41“."
+   ],
+   [
+    "Werknummer",
+    "Ritschl nummerierte seine Bilder nach Jahr und laufender Nummer. Dieselbe Nummer führt das Werkverzeichnis: „Komp. 64/41“ ist dort Nr. 1964/41 (Van Ham 2022), „Komp. 74/25“ Nr. 1974/25 (Lempertz 2021). Weichen Datum oder Maße vom Verzeichnis ab, beim Haus nachfragen; Van Ham wies 2023 bei einer „Komposition“ von 1962 darauf hin, dass das Verzeichnis andere Maße nennt."
+   ],
+   [
+    "Expertise",
+    "Wolff Mirus war ab 1964 Ritschls Assistent und gab das Werkverzeichnis heraus. Karl & Faber nennt bei einem Bild eine Fotoexpertise von Mirus aus dem Jahr 2005. Den Nachlass betreut der Museumsverein Otto Ritschl in Wiesbaden."
+   ],
+   [
+    "Bildträger und Rahmen",
+    "Die geprüften großen Kompositionen sind Öl auf Leinwand. Kleinere Bilder malte Ritschl auch auf Hartfaser oder Spanplatte. Manche Bilder stecken noch in Atelierleisten, so beschrieben bei Ketterer 2024 und Karl & Faber 2025."
+   ],
+   [
+    "Ältere Verzeichnisse",
+    "Neben dem Werkverzeichnis von 2017 zitieren die Häuser das Gesamtwerk-Verzeichnis von 1973 und das Buch von Maria Velte (1970). Die Nummern stimmen meist überein, etwa „Velte 1963/33, Mirus 1963/33“ bei Ketterer 2021."
+   ]
+  ],
+  "preis_drueckt": "Abweichungen vom Werkverzeichnis bei Datum oder Maßen, Retuschen (bei „Komp. 59/31“ beschreibt Van Ham unter UV-Licht sichtbare Retuschen), Flecken und Bereibungen an den Kanten.",
+  "werkverzeichnis": "Wolff Mirus (Hg.): Otto Ritschl. Das Werkverzeichnis 1919–1976, Hirmer, München 2017. Die Häuser zitieren es als „Mirus 1974/25“ oder „Mirus/Wolff 1964/41“. Ältere Verzeichnisse: Otto Ritschl. Das Gesamtwerk 1919–1972, Kohlhammer, Stuttgart 1973 (Einführung Kurt Leonhard), und Maria Velte: Otto Ritschl. Leben und Werk, Koblenz 1970.",
+  "provenienz": "1937 wurden acht Werke Ritschls als „entartet“ beschlagnahmt, unter anderem aus dem Nassauischen Landesmuseum Wiesbaden; zwei davon zeigte die Ausstellung „Entartete Kunst“. Bei Bildern aus der Zeit vor 1937 gehört die Provenienz geprüft."
+ },
+ "leben": {
+  "text": [
+   "Otto Ritschl wurde am 9. August 1885 in Erfurt als Sohn eines Kaufmanns geboren und wuchs ab 1891 in Hannover auf. Zuerst wollte er Schriftsteller werden und schrieb Theaterstücke. 1908 zog er nach Wiesbaden, wo er bis zu seinem Tod lebte, und arbeitete dort zunächst bei einer Bank.",
+   "Um 1918 begann er als Autodidakt zu malen, 1919 gab er den Bankberuf auf. Nach expressionistischen Anfängen malte er Bilder im Stil der Neuen Sachlichkeit. 1925 gründete er die Freie Künstlerschaft Wiesbaden, die er bis 1933 leitete. In den späten 1920er Jahren reiste er mehrmals nach Paris und lernte dort unter anderem Picasso und Max Ernst kennen. Seine Bilder wurden zunehmend abstrakt.",
+   "1937 wurden acht seiner Werke als „entartet“ beschlagnahmt. Ritschl zog sich zurück und arbeitete von 1939 bis 1942 beim Finanzamt Wiesbaden. Sein Atelier wurde im Krieg bei einem Luftangriff zerstört.",
+   "Nach 1945 gehörte er zu den Malern der deutschen Abstraktion, war Mitglied der Gruppe ZEN 49 und des Deutschen Künstlerbunds und stellte 1955 und 1959 auf der documenta in Kassel aus. Nach dem Tod seiner Frau 1958 änderte sich seine Malerei: Ab etwa 1960 entstanden ruhige Farbflächenbilder, die als Meditationsbilder bezeichnet werden, in den 1970er Jahren auch Triptychen.",
+   "Otto Ritschl starb am 1. Juli 1976 in Wiesbaden. Seinen Nachlass betreut der Museumsverein Otto Ritschl, der Bilder als Leihgaben im Museum Wiesbaden zeigt und seit 2001 zusammen mit dem Museum den Otto-Ritschl-Preis vergibt."
+  ],
+  "museen": "Museum Wiesbaden (Leihgaben des Museumsvereins Otto Ritschl), Von der Heydt-Museum Wuppertal, Israel Museum Jerusalem, Angermuseum Erfurt, Staatsgalerie Stuttgart, Sprengel Museum Hannover, Neue Nationalgalerie Berlin, Lenbachhaus München.",
+  "timeline": [
+   [
+    "1885",
+    "geboren in Erfurt"
+   ],
+   [
+    "1908",
+    "Umzug nach Wiesbaden"
+   ],
+   [
+    "1918",
+    "erste Bilder, als Autodidakt"
+   ],
+   [
+    "1925",
+    "Gründung der Freien Künstlerschaft Wiesbaden"
+   ],
+   [
+    "1937",
+    "acht Werke als „entartet“ beschlagnahmt"
+   ],
+   [
+    "1955",
+    "documenta 1 in Kassel"
+   ],
+   [
+    "1959",
+    "documenta II"
+   ],
+   [
+    "1964",
+    "Wolff Mirus wird sein Assistent"
+   ],
+   [
+    "1976",
+    "gestorben in Wiesbaden"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühe Figurenbilder",
+   "d": "Expressionistische und neusachliche Bilder der 1920er Jahre. Selten im Handel.",
+   "bsp": "seit 2021 kein belegtes Los"
+  },
+  {
+   "t": "Abstrakte Kompositionen der 1950er Jahre",
+   "d": "Ab 1954 eine geometrisch-konstruktive Phase; die Bilder heißen oft „Abstrakte Komposition“. Darunter das teuerste belegte Los seit 2021.",
+   "bsp": "Ketterer 2024: ca. 7.000 € (1952); Lempertz 2022: 24.000 € („54/26“)"
+  },
+  {
+   "t": "Kompositionen der 1960er Jahre",
+   "d": "Große Leinwände, oft 130 × 97 cm, mit ruhigen Farbflächen. Die größte Gruppe im Handel.",
+   "bsp": "meist 5.000–7.000 €; „Komposition 66/57“ 22.000 €"
+  },
+  {
+   "t": "Spätwerk der 1970er Jahre",
+   "d": "Kompositionen bis 1976, dazu Triptychen, etwa für Kirchen in Wiesbaden und Bochum.",
+   "bsp": "4.800–6.500 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Otto Ritschl wert?",
+   "a": "Seit 2021 brachten seine Kompositionen meist {q1_all} bis {q3_all} € Zuschlag, im Median {med_all} €. Drei Bilder erzielten 22.000 bis {max_hammer} €. Dazu kommt das Aufgeld des Hauses, bei den hier erfassten Häusern 25 bis 32 %."
+  },
+  {
+   "q": "Wo werden Ritschls Bilder versteigert?",
+   "a": "Vor allem in Köln: {n_house1} der {n_lots} belegten Lose seit 2021 kamen bei Lempertz zum Aufruf, {n_house2} bei Van Ham. Ketterer verkaufte {n_house3} Bilder in Online-Auktionen. Auch Karl & Faber, Grisebach und Wettmann boten Ritschl an."
+  },
+  {
+   "q": "Was bedeutet „Komp. 66/57“ auf der Rückseite?",
+   "a": "Ritschl nummerierte seine Bilder nach Jahr und laufender Nummer. Die erste Zahl ist das Jahr, die zweite die Nummer. Unter derselben Nummer steht das Bild im Werkverzeichnis von Wolff Mirus, etwa „Komp. 64/41“ als Nr. 1964/41."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Auf die Signatur „Ritschl“ mit Jahreszahl vorne und die Werknummer auf der Rückseite achten und prüfen lassen, ob das Bild mit dieser Nummer, Datierung und Größe im Werkverzeichnis von 2017 steht. Bei Abweichungen hilft eine Expertise; der Museumsverein Otto Ritschl in Wiesbaden betreut den Nachlass."
+  },
+  {
+   "q": "Warum brachten einige Bilder über 20.000 €?",
+   "a": "Die drei teuersten Lose seit 2021 waren zwei abstrakte Kompositionen bei Lempertz (eine mit der Werknummer 54/26) und die große „Komposition 66/57“ von 1966 bei Van Ham. Ihre Schätzungen lagen bei 6.000 bis 10.000 €; die Zuschläge lagen beim Zwei- bis knapp Vierfachen der unteren Schätzung."
+  }
+ ],
+ "methodik_extra": "Lempertz nennt Ergebnisse mit Aufgeld; zurückgerechnet mit 25 % (2021), 26 % (2022–2023) und 27 % (2026, laut aktuellen Versteigerungsbedingungen), was jeweils runde Zuschläge ergibt. Bei sieben Lempertz-Losen ließ sich die Losseite nicht abrufen: Ergebnis und Schätzung stammen aus dem Künstlerverzeichnis des Hauses, das Datum aus der Ergebnisübersicht; Technik und Maße fehlen. Sie sind als Gemälde gezählt, weil sie im Day Sale Moderne Kunst liefen und die Titel Ritschls Werknummern tragen, die bei allen geprüften Losen zu Gemälden gehörten. Van Ham nennt den Aufgeldsatz (32 %) auf der Losseite; Daten der Online-Auktionen laut veryimportantlot.com (Ende der Auktion). Ketterer zeigt nur Preise mit Aufgeld; 25 % (2021) und 27 % (2024) ergeben runde Zuschläge, die Sätze sind aber nicht geprüft. Nicht aufgenommen, weil Datum, Technik oder Ergebnis nicht prüfbar waren: Karl & Faber „Komp. 72/21“ (Juni 2023, 8.890 € mit Aufgeld laut art.salon) und „Komposition: Grün Violett“ (Juni 2024, 10.795 € mit Aufgeld; Website nicht abrufbar), Karl & Faber „Komp. 75/8“ (Dezember 2025, ohne prüfbares Ergebnis), Grisebach „Komposition 34/2“ (1934, Juni 2021) und Los 461 der Auktion 372 (2025), Wettmann „Komposition 54/18“ (November 2022, Ausruf 12.500 €, Ergebnis nicht prüfbar), Van Ham „Abstrakte Komposition“ (1953, Online-Auktion November 2025) sowie kleinere Häuser, deren Ergebnisse nur über Preisdatenbanken zu finden waren.",
+ "quellen": [
+  {
+   "t": "Lempertz, Künstlerverzeichnis Otto Ritschl (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/ritschl-otto.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1188, Los 267 „Komposition 74/25“ (4.12.2021)",
+   "u": "https://www.lempertz.com/de/kataloge/lot/1188-1/267-otto-ritschl.html"
+  },
+  {
+   "t": "Lempertz, Auktionsergebnisse (Daten der Auktionen 1178–1292)",
+   "u": "https://www.lempertz.com/de/auktionen/ergebnisse.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1224 Day Sale Moderne Kunst (7.6.2023)",
+   "u": "https://www.lempertz.com/de/kataloge/detail/1224-1-day-sale-moderne-kunst.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1292 Day Sale Moderne Kunst (6.6.2026)",
+   "u": "https://www.lempertz.com/de/kataloge/detail/1292-1-day-sale-moderne-kunst.html"
+  },
+  {
+   "t": "Lempertz, Auktionen und Termine (Auktion 1303, Day Sale Moderne Kunst, 5.12.2026)",
+   "u": "https://www.lempertz.com/de/auktionen.html"
+  },
+  {
+   "t": "Lempertz, Versteigerungsbedingungen (Aufgeld 27 %)",
+   "u": "https://www.lempertz.com/de/kaufbedingungen.html"
+  },
+  {
+   "t": "Lempertz, Presse: Internationaler Rekord für Otto Ritschl (Dezember 2020)",
+   "u": "https://www.lempertz.com/en/press/international-record-for-otto-ritschl.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1162, Los 104 „Der Betrunkene“",
+   "u": "https://www.lempertz.com/en/catalogues/lot/1162-1/104-otto-ritschl.html"
+  },
+  {
+   "t": "auction.fr, Lempertz Los 104 „Der Betrunkene“ (Öl auf Leinwand, 76 × 98 cm)",
+   "u": "https://www.auction.fr/en-US/lot/otto-ritschl-der-betrunkene-ol-auf-leinwand-76-x-98-cm-mit-atelierleiste-gerahmt-unten-67173585"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A533 Los 554 (5.6.2025)",
+   "u": "https://veryimportantlot.com/en/lot/view/otto-ritschl-komposition-6657otto-ritschl-kompo-1436283"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham German Post War Los 89 (12.10.2023)",
+   "u": "https://veryimportantlot.com/en/lot/view/otto-ritschl-komposition-1045929"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1153 Los 95 (3.11.2022)",
+   "u": "https://veryimportantlot.com/en/lot/view/otto-ritschl-841627"
+  },
+  {
+   "t": "veryimportantlot.com, Wettmann A64 Los 36 „Komposition 54/18“ (26.11.2022)",
+   "u": "https://veryimportantlot.com/fr/lot/view/otto-ritschl-1885-erfurt-1976-wiesbaden-f-847259"
+  },
+  {
+   "t": "Van Ham, „Abstrakte Komposition“ (1953), Online-Auktion A1278",
+   "u": "https://auction.van-ham.com/en/otto-ritschl-abstrakte-komposition--id-81026-item.html"
+  },
+  {
+   "t": "Ketterer Kunst, verkaufte Werke von Otto Ritschl",
+   "u": "https://www.kettererkunst.de/result.php?limit_von_details=9&kuenstlernr=2446&auswahl=vk&shw=1&notobnr=119000495&nurfoto=1&objsei=1"
+  },
+  {
+   "t": "Karl & Faber, Auktion 341, Katalog (Los 694 „Komp. 75/8“, 5.12.2025)",
+   "u": "https://www.karlundfaber.de/_media/2025/09/5df36d9bd8-katalog-341-pdf.pdf"
+  },
+  {
+   "t": "Karl & Faber, Auktion 327, „Komposition: Grün Violett“",
+   "u": "https://karlundfaber.de/en/auctions/327/contemporary-art-day-sale/3270600"
+  },
+  {
+   "t": "art.salon, Auktionsergebnisse Otto Ritschl",
+   "u": "https://www.art.salon/artist/otto-ritschl"
+  },
+  {
+   "t": "Grisebach, Werkverzeichnisse Katalog 372 (Los 461, Mirus 1956/38)",
+   "u": "https://www.grisebach.com/assets/downloads/pdfs/w2025/wvz/372_wvz.pdf"
+  },
+  {
+   "t": "Wikipedia: Otto Ritschl (Maler)",
+   "u": "https://de.wikipedia.org/wiki/Otto_Ritschl_(Maler)"
+  },
+  {
+   "t": "Stadtlexikon Wiesbaden: Ritschl, Otto August Eduard",
+   "u": "https://www.wiesbaden.de/stadtlexikon/stadtlexikon-a-z/ritschl-otto-august-eduard"
+  },
+  {
+   "t": "Museum Wiesbaden: Museumsverein Otto Ritschl",
+   "u": "https://museum-wiesbaden.de/en/museum-association-otto-ritschl"
+  },
+  {
+   "t": "Ketterer Kunst, Biografie Otto Ritschl",
+   "u": "https://kettererkunst.com/bio/OttoRitschl-1885-1976.php"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Ketterer",
+   "date": "2021-05-15",
+   "sale": "Online Sale",
+   "lot": "121000424",
+   "title": "Komposition 1963/33",
+   "year": "1963",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 97,
+   "w": 80,
+   "lo": 4000,
+   "hammer": 6800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000424&anummer=22",
+   "note": "Losseite: Ergebnis 8.500 € inkl. Aufgeld; mit 25 % zurückgerechnet (Satz nicht geprüft) = 6.800 €; Schätzung 4.000 €; Velte 1963/33, Mirus 1963/33; Privatsammlung Norddeutschland"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne/Zeitgenössische Kunst – Day Sale",
+   "lot": "278",
+   "title": "Komposition 1974/12",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 6000,
+   "hammer": 4800,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1178-1/278-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 6.000 € inkl. Aufgeld ÷ 1,25 = 4.800 €; Schätzung 6.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-12-04",
+   "sale": "1188 Moderne und Zeitgenössische Kunst – Day Sale",
+   "lot": "267",
+   "title": "Komposition 74/25",
+   "year": "1974",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 6000,
+   "hi": 7000,
+   "hammer": 5200,
+   "status": "v",
+   "url": "https://www.lempertz.com/de/kataloge/lot/1188-1/267-otto-ritschl.html",
+   "note": "Losseite: 6.500 € inkl. Aufgeld ÷ 1,25 = 5.200 €; unten links signiert und datiert „Ritschl 74“, rückseitig „Ritschl Komp. 74/25“; Mirus 1974/25; Privatbesitz Hessen"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern, Post War & Contemporary",
+   "lot": "138",
+   "title": "Komposition 64/41",
+   "year": "1964",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/otto-ritschl-komposition-64-41--id-45795-item.html",
+   "note": "Losseite: 9.240 € inkl. 32 % Aufgeld = 7.000 €; Auktion 01.06.2022 laut Losseite, Nummer 483 laut veryimportantlot.com; signiert und datiert „Ritschl 64“, rückseitig „Ritschl Komp. 64/41“; Mirus/Wolff 1964/41"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-06-02",
+   "sale": "1201 Moderne Kunst – Day Sale",
+   "lot": "227",
+   "title": "Abstrakte Komposition 54/26",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 7000,
+   "hammer": 24000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1201-1/227-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 30.240 € inkl. Aufgeld ÷ 1,26 = 24.000 €; Schätzung 7.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-03",
+   "sale": "A1153 Modern Art (online)",
+   "lot": "95",
+   "title": "Ohne Titel (Komp. 59/31)",
+   "year": "1959",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 55.5,
+   "w": 85,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 3900,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/otto-ritschl-untitled-komp-59-31--id-50139-item.html",
+   "note": "Losseite: 5.148 € inkl. 32 % Aufgeld = 3.900 €; Auktion A1153 und Datum (03.11.2022) laut veryimportantlot.com; rückseitig „Ritschl Komp. 59/31“; Retuschen unter UV-Licht sichtbar"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-06",
+   "sale": "500 Modern, Post War & Contemporary",
+   "lot": "466",
+   "title": "Komposition 1967/23",
+   "year": "1967",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 7000,
+   "hi": 9000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/otto-ritschl-komposition-1967-23--id-56882-item.html",
+   "note": "Losseite: „Lot closed“, Ergebnis „Unsold“; Auktion A500 laut veryimportantlot.com, Datum laut Appraisily (art.salon: Juni 2023); Mirus/Wolff 1967/23"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-07",
+   "sale": "1224 Day Sale – Moderne Kunst",
+   "lot": "252",
+   "title": "Abstrakte Komposition",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 10000,
+   "hammer": 22000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1224-1/252-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 27.720 € inkl. Aufgeld ÷ 1,26 = 22.000 €; Schätzung 10.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht (07.06.2023 laut Katalogseite). Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Day Sale Moderne Kunst, Schätzung 10.000 €)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-10-12",
+   "sale": "German Post War (online)",
+   "lot": "89",
+   "title": "Komposition",
+   "year": "1962",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65.5,
+   "w": 80,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 5000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/otto-ritschl-komposition--id-59014-item.html",
+   "note": "Losseite: 6.600 € inkl. 32 % Aufgeld = 5.000 €; Datum laut veryimportantlot.com; signiert und datiert „Ritschl 62“, rückseitig „Komp. 62/15“; Mirus/Wolff 1962/15 (dort 70 × 90 cm); Privatsammlung Hessen"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-12-02",
+   "sale": "1234 Day Sale – Moderne Kunst",
+   "lot": "266",
+   "title": "Komposition 76/7",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 5000,
+   "hammer": 6500,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1234-1/266-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 8.190 € inkl. Aufgeld ÷ 1,26 = 6.500 €; Schätzung 5.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-04-15",
+   "sale": "Online Sale",
+   "lot": "123001850",
+   "title": "Komposition",
+   "year": "1972, Mirus 1972/17",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 4000,
+   "hammer": 5800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=123001850&anummer=22",
+   "note": "Losseite: Ergebnis 7.366 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 5.800 €; Schätzung 4.000 €; Mirus WVZ-Nr. 1972/17; in Atelierleiste gerahmt; Privatsammlung Bayern"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-04-15",
+   "sale": "Online Sale",
+   "lot": "123001851",
+   "title": "Komposition",
+   "year": "1952, Mirus 1952/22",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 97,
+   "w": 130,
+   "lo": 8000,
+   "hammer": 7000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=123001851&anummer=22",
+   "note": "Losseite: Ergebnis 8.890 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 7.000 €; Schätzung 8.000 €; Mirus WVZ-Nr. 1952/22; Provenienz Anna Fleischmann, Wiesbaden; Privatsammlung Bayern"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-04-15",
+   "sale": "Online Sale",
+   "lot": "123001852",
+   "title": "Komposition",
+   "year": "1972, Mirus 1972/15",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 4000,
+   "hammer": 5800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=123001852&anummer=22",
+   "note": "Losseite: Ergebnis 7.366 € inkl. Aufgeld; mit 27 % zurückgerechnet (Satz nicht geprüft) = 5.800 €; Schätzung 4.000 €; Mirus WVZ-Nr. 1972/15; Privatsammlung Bayern"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-05",
+   "sale": "533 Modern, Post War & Contemporary",
+   "lot": "554",
+   "title": "Komposition 66/57",
+   "year": "1966",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 130,
+   "w": 97,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 22000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/otto-ritschl-komposition-66-57--id-76967-item.html",
+   "note": "Losseite: 29.040 € inkl. 32 % Aufgeld = 22.000 €; Auktion A533 und Datum laut veryimportantlot.com; signiert und datiert „Ritschl 66“, rückseitig „Ritschl Komp. 66/57“; Provenienz Baukunst-Galerie Köln, Firmensammlung"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-06-06",
+   "sale": "1292 Day Sale – Moderne Kunst",
+   "lot": "250",
+   "title": "Komposition 65/15",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 7000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1292-1/250-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 8.890 € inkl. Aufgeld ÷ 1,27 = 7.000 €; Schätzung 7.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht und Katalogseite; Aufgeld 27 % laut aktuellen Versteigerungsbedingungen. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-12-05",
+   "sale": "1303 Day Sale – Moderne Kunst",
+   "lot": "243",
+   "title": "Komposition 60/26",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 10000,
+   "hammer": 11000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1303-1/243-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 13.970 € inkl. Aufgeld ÷ 1,27 = 11.000 €; Schätzung 10.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht (Auktionsseite: Day Sale Moderne Kunst, 05.12.2026, Lose 100–317); Aufgeld 27 % laut aktuellen Versteigerungsbedingungen. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-12-05",
+   "sale": "1303 Day Sale – Moderne Kunst",
+   "lot": "313",
+   "title": "Komposition 57/16",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 6000,
+   "hammer": 8000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1303-1/313-otto-ritschl.html",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 10.160 € inkl. Aufgeld ÷ 1,27 = 8.000 €; Schätzung 6.000 € laut Verzeichnis; Datum laut Lempertz-Ergebnisübersicht (Auktionsseite: Day Sale Moderne Kunst, 05.12.2026, Lose 100–317); Aufgeld 27 % laut aktuellen Versteigerungsbedingungen. Losseite nicht abrufbar: Technik und Maße nicht geprüft, als Gemälde gezählt (Werknummer im Titel)."
+  }
+ ]
+}

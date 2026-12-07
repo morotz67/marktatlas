@@ -299,9 +299,11 @@
    "slug": "otto-ritschl",
    "name": "Otto Ritschl",
    "wave": 1,
-   "status": "claimed",
-   "note": "Lauf 07.12.2026 nach Vorrecherche freigegeben (dritter Künstler des Laufs; die meisten Losseiten seit 2021 waren nicht direkt abrufbar): Lempertz-Künstlerverzeichnis (en) listet 30 Lose mit Auktionsnr. (seit 2021 u. a. 1178/278, 1188/267, 1201/227, 1224/252, 1234/266, 1292/250, 1303/243 und 313); Losseiten nur abrufbar, wenn sie in Suchergebnissen auftauchen (1188/267 ja). Ketterer Online Sale 22 (15.04.2024) obnr 123001850 und 123001852; Van Ham auction.van-ham.com id 59014 (Komposition 62/15, Los 89, 6.600 € inkl. 32 %, vermutlich A1190 Okt. 2023); Van Ham A1278 (5.–13.11.2025) mit Ritschl. WVZ Mirus/Wolff 2017; Lebensdaten 9.8.1885 Erfurt – 1.7.1976 Wiesbaden (Stadtlexikon Wiesbaden)",
-   "claimed_at": "2026-12-07T10:12:18Z"
+   "status": "done",
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); Lempertz 8, Van Ham 5, Ketterer 4. Offen: Technik/Maße der 7 Lempertz-Lose seit 2021 außer 1188/267 (Losseiten PROVENANCE_REQUIRED, nur Künstlerverzeichnis; als Gemälde mit tech_offen gezählt); Karl & Faber 327/600 „Grün Violett“ (06/2024, 10.795 € inkl. 27 %) und „Komp. 72/21“ (06/2023, 8.890 €) – Website SERVER_ERROR; K&F 341/694 „Komp. 75/8“ (05.12.2025) Ergebnis?; Grisebach „Komposition 34/2“ (Sommer 2021) und 372/461 (Mirus 1956/38, 11/2025); Wettmann A64/36 „Komposition 54/18“ (26.11.2022, Ausruf 12.500 €); Van Ham A1278 Los 34 (13.11.2025) Ergebnis?",
+   "claimed_at": "2026-12-07T10:12:18Z",
+   "done_at": "2026-12-07T10:40:35Z",
+   "lots": 17
   },
   {
    "slug": "rupprecht-geiger",
