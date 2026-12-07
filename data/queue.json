@@ -258,8 +258,9 @@
    "slug": "karl-raupp",
    "name": "Karl Raupp",
    "wave": 1,
-   "status": "open",
-   "eigener_bestand": true
+   "status": "claimed",
+   "eigener_bestand": true,
+   "claimed_at": "2026-12-07T07:11:55Z"
   },
   {
    "slug": "heinrich-nauen",
