@@ -15,7 +15,7 @@ STATIC = [  # handgebaute Seiten, die der Generator nicht anfasst
 ]
 # Orte der Karte auf der Startseite: Name -> (Breite, Länge, Seite des Namens: r rechts, l links)
 PLACES = {
-    "Hamburg": (53.55, 9.99, "r"), "Bremen": (53.08, 8.80, "l"), "Worpswede": (53.22, 8.93, "r"), "Lübeck": (53.87, 10.69, "r"),
+    "Hamburg": (53.55, 9.99, "l"), "Schwerin": (53.63, 11.42, "r"), "Bremen": (53.08, 8.80, "l"), "Worpswede": (53.22, 8.93, "r"), "Lübeck": (53.87, 10.69, "r"),
     "Sylt": (54.91, 8.31, "r"), "Niebüll": (54.79, 8.83, "r"), "Ahrenshoop": (54.38, 12.42, "l"), "Hiddensee": (54.55, 13.10, "r"), "Berlin": (52.52, 13.40, "r"),
     "Hannover": (52.37, 9.73, "r"), "Düsseldorf": (51.23, 6.78, "r"), "Köln": (50.94, 6.96, "r"), "Kassel": (51.31, 9.48, "r"),
     "Willingshausen": (50.85, 9.20, "r"), "Weimar": (50.98, 11.33, "r"), "Leipzig": (51.34, 12.37, "r"), "Dresden": (51.05, 13.74, "r"),
@@ -121,7 +121,8 @@ def compute_stats(a):
                  max_size=(f'{fmt_num(top["h"])} × {fmt_num(top["w"])} cm' if top.get("h") else ""))
         split = a.get("split_year", 2024)
         old = [l["hammer"] for l in base if int(l["date"][:4]) < split]; new = [l["hammer"] for l in base if int(l["date"][:4]) >= split]
-        S["years_old"] = f"{min(int(l['date'][:4]) for l in lots)}–{split - 1}"; S["years_new"] = f"{split}–{max(int(l['date'][:4]) for l in lots)}"
+        yr = lambda a, b: f"{a}" if a == b else f"{a}–{b}"  # Zeitraum aus einem Jahr ohne „2023–2023“
+        S["years_old"] = yr(min(int(l['date'][:4]) for l in lots), split - 1); S["years_new"] = yr(split, max(int(l['date'][:4]) for l in lots))
         if old: S.update(med_old=de(pct(old, .5)), n_old=len(old))
         if new: S.update(med_new=de(pct(new, .5)), q1_new=de(pct(new, .25)), q3_new=de(pct(new, .75)), n_new=len(new))
         for lab, rng in (("old", lambda y: y < split), ("new", lambda y: y >= split)):

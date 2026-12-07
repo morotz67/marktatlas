@@ -366,8 +366,11 @@
    "slug": "carl-malchin",
    "name": "Carl Malchin",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T16:11:58Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T16:11:58Z",
+   "done_at": "2026-12-07T16:33:50Z",
+   "lots": 5,
+   "note": "volle Seite; nur 5 belegte Lose (Van Ham 3, Stahl 2). Offen: Auktionshaus Schwerin (16 Lose 12/2021–03/2025 nur bei appraisily, Portal ohne JavaScript leer, Invaluable nicht abrufbar), Wendl Herbst 2021 „Bäume am Teichufer“ (robots.txt), Historia 162/7214 (Datum widersprüchlich), Henry’s 01/2026"
   },
   {
    "slug": "conrad-felixmueller",

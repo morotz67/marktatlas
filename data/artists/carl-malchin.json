@@ -1,0 +1,445 @@
+{
+ "slug": "carl-malchin",
+ "name": "Carl Malchin",
+ "status": "published",
+ "region": "moor",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1838-05-14",
+  "place": "Kröpelin",
+  "text": "14. Mai 1838 Kröpelin (Mecklenburg)"
+ },
+ "death": {
+  "date": "1923-01-23",
+  "place": "Schwerin",
+  "text": "23. Januar 1923 Schwerin"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Carl_Malchin",
+  "https://www.wikidata.org/wiki/Q1039626",
+  "https://d-nb.info/gnd/119003082",
+  "https://www.deutsche-biographie.de/pnd119003082.html"
+ ],
+ "sort_name": "Malchin",
+ "split_year": 2024,
+ "ort": "Schwerin",
+ "list_line": "Mecklenburger Landschaften · wenige belegte Verkäufe, {min_all}–{max_hammer} €",
+ "lead": "Landschaftsmaler aus Mecklenburg. Der gelernte Landvermesser studierte in Weimar, war ab 1879 Restaurator der großherzoglichen Gemäldesammlung in Schwerin und malte Dörfer, Felder, Herden und die Ostseeküste, schon 1882 auf dem Fischland. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Lehre als Landvermesser in Schwaan; Polytechnikum München 1860–1862, dort Malunterricht bei Julius Noerr; Kunstschule Weimar ab 1873 bei Theodor Hagen und Albert Brendel"
+  ],
+  [
+   "Beruf",
+   "Kammeringenieur im Vermessungsamt Schwerin; ab 1879 Restaurator der großherzoglichen Gemäldesammlung, 1890 Professor, 1915 pensioniert"
+  ],
+  [
+   "Hauptmotive",
+   "Dörfer, Felder und Herden in Mecklenburg, Ostseeküste (Fischland, Darß, Boltenhagen), Ansichten von Schwerin und Rostock"
+  ],
+  [
+   "Größter Bestand",
+   "Staatliches Museum Schwerin: 262 Gemälde, 391 Zeichnungen, vier Skizzenbücher"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines gefunden; Monografien von Lisa Jürß (1991, 2009)"
+  ]
+ ],
+ "marktwert": "{n_lots} belegte Zuschläge seit 2021: {min_all}–{max_hammer} €, Median {med_all} €",
+ "absatzmarkt": "Köln (Van Ham) und Hamburg (Stahl), soweit belegt",
+ "headline": "Dünner Markt: {n_lots} belegte Zuschläge seit 2021, von {min_all} bis {max_hammer} €",
+ "kurz": "Seit Mai 2021 ließen sich nur {n_lots} Verkäufe mit Losseite belegen, alle Gemälde und Ölstudien, von {period}: drei bei Van Ham in Köln, zwei bei Stahl in Hamburg. Die Zuschläge reichten von {min_all} bis {max_hammer} €, der Median liegt bei {med_all} €. Die drei Leinwandbilder bei Van Ham lagen alle über der oberen Schätzung. Weitere Lose liefen beim Auktionshaus Schwerin; deren Ergebnisse sind nicht mit Losseite abrufbar und fehlen hier. Für einen verlässlichen Marktwert sind fünf Verkäufe zu wenig.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1895), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median der {n_paint} belegten Zuschläge, {period}"
+  ],
+  [
+   "3 von 3",
+   "Leinwandbildern bei Van Ham mit Zuschlag über der oberen Schätzung"
+  ],
+  [
+   "{n_lots}",
+   "belegte Verkäufe seit Mai 2021: {n_house1} bei {house1}, {n_house2} bei {house2}"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Bei so wenigen Verkäufen lässt sich nur grob sagen, was ein Malchin bringt. Die drei Leinwandbilder bei Van Ham erzielten 3.300 bis {max_hammer} €, jeweils über der oberen Schätzung: „{max_title}“ (1895, {max_size}) {max_hammer} € bei 8.000–10.000 € Schätzung, „Bei der Feldarbeit im Thüringischen“ (1877, 35 × 61 cm) 8.500 € bei 5.000–6.000 € und „Kinder mit Gänseschar“ (1876, 33,5 × 58 cm) 3.300 € bei 2.000–3.000 €.",
+   "Die beiden Ölstudien auf Karton bei Stahl waren kleiner. „Sommerlandschaft an der Ostsee“ (48 × 36,5 cm) brachte im September 2024 rund 3.300 €, „Bachlauf im Frühlingswald“ (22 × 30,5 cm) im März 2025 rund 2.800 €. Beide Zuschläge sind aus dem Erlös mit Aufgeld zurückgerechnet.",
+   "Ähnliche Bilder können weit auseinanderliegen. Die beiden Weimarer Bilder von 1876 und 1877 haben fast dasselbe Format, brachten aber 3.300 und 8.500 €. Was den Unterschied ausmacht, lässt sich aus zwei Fällen nicht ableiten."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt bei Van Ham ein Aufgeld von 32 %, bei Stahl 22 % zuzüglich Umsatzsteuer auf das Aufgeld, zusammen 26,18 %. Stahl veröffentlicht nur den Erlös mit Aufgeld; die beiden Stahl-Zuschläge sind daraus zurückgerechnet.",
+  "spitzen": "Vor dem Zeitraum dieser Seite: Stahl erzielte im April 2018 für „Weg von Gressow nach Schloss Plüschow bei Wismar“ (1885, Öl auf Leinwand, 36,5 × 55,5 cm) einen Erlös von 15.100 € mit Aufgeld, Lempertz 2020 für „Burg Bischofstein an der Mosel“ (Auktion 1160) 9.375 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "15.100",
+  "9.375",
+  "1.000"
+ ],
+ "absatz": {
+  "text": [
+   "Belegt sind Verkäufe in Köln und Hamburg. {house1} versteigerte von 2023 bis 2025 drei Leinwandbilder in seinen Auktionen „Fine Art“ und „Art & Interior“, {house2} 2024 und 2025 zwei kleine Ölstudien. Stahl führt auf seiner Künstlerseite insgesamt sieben verkaufte Malchin-Lose, davon zwei seit 2021.",
+   "Hinzu kommt ein regionaler Markt in Mecklenburg. Die Ergebnis-Datenbank appraisily führt 16 Malchin-Lose beim Auktionshaus Schwerin von Dezember 2021 bis März 2025; von den 13 mit Preis liegen zehn unter 1.000 €. Titel, Technik und Maße fehlen dort, und ob die Preise Aufgeld enthalten, ist nicht angegeben. Die Losseiten des Hauses sind nicht abrufbar. Diese Lose sind hier deshalb nicht gezählt.",
+   "Einzelne Angebote gab es auch bei kleineren Häusern (Historia, Wendl, Henry's, Leo Spik, Ahrenshooper Kunstauktionen). Ihre Ergebnisse ließen sich nicht mit Losseite belegen."
+  ],
+  "liquiditaet": "Gering, soweit sichtbar. Bei den großen Häusern kam Malchin seit 2021 nur fünfmal mit Ergebnis vor, höchstens zweimal im Jahr. Alle belegten Lose wurden verkauft; die Quote von {sold_rate} sagt aber wenig, weil Stahl unverkaufte Lose nicht zeigt."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Fast immer „C. Malchin“, unten links oder rechts, oft mit Jahr („C. Malchin 1885“, „C. Malchin 1895“). Kleine Ölstudien sind teils nur „C. Malchin.“ signiert."
+   ],
+   [
+    "Weimarer Zeit",
+    "Bilder aus der Studienzeit in Weimar tragen einen Ortszusatz: „C. Malchin Wmr 76“, „C. Malchin. Weimar. 76.“ oder „C. Malchin Wmr 1877“. Malchin studierte dort ab 1873."
+   ],
+   [
+    "Verwechslung mit Wilhelm Malchin",
+    "Der Marinemaler Wilhelm Malchin (1874–1942) signierte „W. Malchin“. Die GND führt „Malchin, Wilhelm“ zugleich als Namensvariante von Carl Wilhelm Christian Malchin; in Datenbanken können die beiden daher vermischt sein. Ein Seestück „Seeschlacht bei Coronel vor der Chilenischen Küste“ mit der sonst nicht belegten Signatur „C. W. Malchin“ führte Stahl unter Carl Malchin."
+   ],
+   [
+    "Sohn, Ortsname, Nachbildungen",
+    "Sein Sohn Friedrich Malchin (1867–1911) war ebenfalls Maler. Malchin ist außerdem eine Stadt in Mecklenburg; Ansichten der Stadt von anderen Künstlern tragen den Titel „Malchin“. Mehlis bot eine Radierung von Martin Schöne „nach einem Motiv von Carl Malchin“ an, also kein Werk Malchins."
+   ],
+   [
+    "Kriegsverluste",
+    "94 Gemälde Malchins aus dem Schweriner Museum gelten laut deutscher Wikipedia seit dem Zweiten Weltkrieg als vermisst (englische Wikipedia: 92 zerstört). Bei Bildern mit unklarer Herkunft vor 1945 hilft ein Abgleich mit der Lost-Art-Datenbank."
+   ],
+   [
+    "Vergleichsbestand",
+    "Das Staatliche Museum Schwerin besitzt 262 Gemälde, 391 Zeichnungen und vier Skizzenbücher, darunter Malchins eigene Sammlung von Ölstudien, meist kleine Holztafeln, die er am Lebensende dem Museum verkaufte. Eine Stelle, die Expertisen zu Malchin ausstellt, wird in den Quellen nicht genannt."
+   ]
+  ],
+  "preis_drueckt": "Retuschen, fehlende Signatur oder Datierung, Zuschreibungen („zugeschrieben“) und unklare Herkunft.",
+  "werkverzeichnis": "Kein Werkverzeichnis gefunden. Standardliteratur: Lisa Jürß, „Carl Malchin. Ein mecklenburgischer Maler“ (Fischerhude 1991) und „Carl Malchin: ein Maler aus Mecklenburg: 1838–1923“ (Fischerhude 2009). Auktionshäuser zitieren außerdem Boettichers „Malerwerke des 19. Jahrhunderts“ und das Künstlerlexikon von Thieme-Becker. Den größten Vergleichsbestand hat das Staatliche Museum Schwerin.",
+  "provenienz": "„Kühe am Seeufer“ stammte laut Van Ham aus Familienbesitz und war ursprünglich direkt beim Künstler erworben worden. Die beiden anderen Van-Ham-Bilder kamen aus deutschem Privatbesitz. Stahl nannte keine Herkunft."
+ },
+ "leben": {
+  "text": [
+   "Carl Wilhelm Christian Malchin wurde am 14. Mai 1838 in Kröpelin geboren; sein Vater war Senator. Nach der Realschule in Rostock lernte er in Schwaan den Beruf des Landvermessers. Dort lernte er die Schweriner Maler Otto Dörr und Eduard Ehrke kennen.",
+   "Von 1860 bis 1862 studierte er am Polytechnikum in München. Er verkehrte in Künstlerateliers, lernte den Landschaftsmaler Adolf Heinrich Lier kennen und nahm Malunterricht bei Julius Noerr. Danach arbeitete er als Kammeringenieur im Vermessungsamt in Schwerin und malte nebenher. 1866 heiratete er Johanna Busch; der Sohn Friedrich wurde ebenfalls Maler.",
+   "1873 ging Malchin mit einem Stipendium des Großherzogs an die Kunstschule Weimar, zu Theodor Hagen und Albert Brendel. 1879 wurde er Restaurator der großherzoglichen Gemäldesammlung in Schwerin, 1890 erhielt er den Professorentitel. Von 1876 bis 1898 stellte er regelmäßig in Berlin und im Münchner Glaspalast aus.",
+   "Er reiste oft an die Küste: 1881 nach Boltenhagen, 1882 nach Wustrow und Ahrenshoop, ab 1887 wiederholt nach Gothmund bei Lübeck. Als Paul Müller-Kaempff und Oskar Frenzel 1889 nach Ahrenshoop kamen, trafen sie Malchin dort an. Das Staatliche Museum Schwerin sieht seine Malweise in der Schule von Barbizon verwurzelt.",
+   "Ab 1903 lebte er in Ostorf, heute ein Stadtteil von Schwerin. 1915 ging er in Pension. Am Lebensende verkaufte er seine Sammlung eigener Ölstudien an das Schweriner Museum. Er starb am 23. Januar 1923 in Schwerin. Größere Ausstellungen zeigten sein Werk 2012 in Rostock und 2019/20 im Staatlichen Museum Schwerin („Von Barbizon bis ans Meer“)."
+  ],
+  "museen": "Den größten Bestand hat das Staatliche Museum Schwerin, darunter „Blick vom Artillerieberg auf Schloß und Stadt Schwerin im Jahr 1876“, „Strand bei Boltenhagen“ (1881) und „Althagen auf Fischland im Winter“ (1891). Weitere Werke besitzen das Kunstmuseum Ahrenshoop („Hafen von Wustrow mit Wäscherinnen“, 1890) und das Kulturhistorische Museum Rostock.",
+  "timeline": [
+   [
+    "1838",
+    "geboren in Kröpelin"
+   ],
+   [
+    "1860",
+    "Polytechnikum München bis 1862, nebenher Malunterricht"
+   ],
+   [
+    "1873",
+    "mit großherzoglichem Stipendium an die Kunstschule Weimar"
+   ],
+   [
+    "1876",
+    "ab jetzt regelmäßig auf Ausstellungen in Berlin und München (bis 1898)"
+   ],
+   [
+    "1879",
+    "Restaurator der großherzoglichen Gemäldesammlung in Schwerin"
+   ],
+   [
+    "1882",
+    "malt auf dem Fischland, in Wustrow und Ahrenshoop"
+   ],
+   [
+    "1889",
+    "Müller-Kaempff und Frenzel treffen ihn in Ahrenshoop"
+   ],
+   [
+    "1890",
+    "Professorentitel"
+   ],
+   [
+    "1915",
+    "Pensionierung"
+   ],
+   [
+    "1923",
+    "gestorben in Schwerin; Gedächtnisausstellung"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Weimarer Studienzeit (ab 1873)",
+   "d": "Feldarbeit, Herden und Kinder in der Landschaft, signiert mit „Wmr“ oder „Weimar“.",
+   "bsp": "„Kinder mit Gänseschar“ (1876): 3.300 €; „Bei der Feldarbeit im Thüringischen“ (1877): 8.500 €"
+  },
+  {
+   "t": "Dorf und Feld in Mecklenburg",
+   "d": "Dorfstraßen, Katen, Weiden mit Kühen und Schafen, Winterdörfer; auch die beginnende Technik auf dem Land, etwa die erste Dreschmaschine in Lankow bei Schwerin.",
+   "bsp": "„Kühe am Seeufer“ (1895): {max_hammer} €"
+  },
+  {
+   "t": "Ostseeküste",
+   "d": "Boltenhagen, Wustrow, Ahrenshoop, Fischland und Darß, ab den frühen 1880er Jahren.",
+   "bsp": "„Sommerlandschaft an der Ostsee“: rund 3.300 €"
+  },
+  {
+   "t": "Ölstudien",
+   "d": "Kleine Naturausschnitte, meist auf Holz oder Karton. Eine große Sammlung verkaufte Malchin selbst an das Schweriner Museum.",
+   "bsp": "„Bachlauf im Frühlingswald“ (22 × 30,5 cm): rund 2.800 €"
+  },
+  {
+   "t": "Stadtansichten",
+   "d": "Schwerin und Rostock, etwa der Blick vom Artillerieberg auf Schloss und Stadt Schwerin (1876).",
+   "bsp": "seit 2021 kein belegter Verkauf"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Carl Malchin wert?",
+   "a": "Belegt sind seit 2021 nur {n_lots} Verkäufe. Gemälde und Ölstudien brachten {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €: Leinwandbilder bei Van Ham 3.300 bis {max_hammer} €, kleine Ölstudien auf Karton bei Stahl rund 2.800 und 3.300 €. Dazu kommt das Aufgeld. Für eine genauere Einschätzung sind es zu wenige Verkäufe."
+  },
+  {
+   "q": "Wo wird Malchin versteigert?",
+   "a": "Belegte Verkäufe seit 2021 gab es bei Van Ham in Köln und bei Stahl in Hamburg. Weitere Lose liefen beim Auktionshaus Schwerin und bei kleineren Häusern; deren Ergebnisse sind nicht mit Losseite einsehbar."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "An der Signatur „C. Malchin“, unten links oder rechts, oft mit Jahr. Bilder aus der Weimarer Zeit tragen zusätzlich „Wmr“ oder „Weimar“. Ein Werkverzeichnis gibt es nicht; die meisten Vergleichswerke besitzt das Staatliche Museum Schwerin."
+  },
+  {
+   "q": "Ist ein Bild mit „W. Malchin“ von Carl Malchin?",
+   "a": "Nicht unbedingt. Der Marinemaler Wilhelm Malchin (1874–1942) signierte „W. Malchin“; Stahl ordnete ihm ein Seestück mit „W. Malchin 1921“ zu. Vorsicht bei Datenbanken: Die GND führt „Malchin, Wilhelm“ als Namensvariante von Carl Malchin."
+  },
+  {
+   "q": "Kann ein angebotenes Bild ein Kriegsverlust aus Schwerin sein?",
+   "a": "Das ist möglich. 94 Gemälde Malchins aus dem Schweriner Bestand gelten laut Wikipedia seit dem Zweiten Weltkrieg als vermisst. Die Lost-Art-Datenbank hilft beim Abgleich, vor allem wenn die Herkunft vor 1945 unklar ist."
+  },
+  {
+   "q": "Gehörte Malchin zur Künstlerkolonie Ahrenshoop?",
+   "a": "Er war früher da. Malchin malte schon 1882 in Wustrow und Ahrenshoop. Als Paul Müller-Kaempff 1889 nach Ahrenshoop kam, traf er Malchin dort an. Als Mitglied der Kolonie führen ihn die Quellen nicht."
+  }
+ ],
+ "methodik_extra": "Van Ham zeigt Ergebnisse mit 32 % Aufgeld; geteilt durch 1,32 ergeben alle drei Lose glatte Zuschläge. Stahl zeigt nur den Erlös mit Aufgeld (22 % zuzüglich Umsatzsteuer = 26,18 %, auf volle hundert Euro gerundet); die Zuschläge sind daraus zurückgerechnet und geschätzt, die Gegenprobe ergibt jeweils wieder den Erlös, und die Datenbank appraisily nennt dieselben Zuschläge. Startpreise zeigt Stahl nach dem Verkauf nicht. „Kinder mit Gänseschar“: Van Ham nennt den 30.01.2024, veryimportantlot führt das Los am zweiten Auktionstag mit Katalogdatum 31.01.2024. Nicht aufgenommen: 16 Lose beim Auktionshaus Schwerin (Dezember 2021 bis März 2025, nur bei appraisily, ohne Titel, Technik und Losseite), Historia Auktion 162 Los 7214 „Uferpartie bei Rheinsberg im Abendlicht“ (Datum widersprüchlich, Preis nur aus einer Datenbank), Wendl Herbst 2021 „Bäume am Teichufer“ (Hausseiten per robots.txt gesperrt), Henry's Januar 2026 (nur Datenbank), Leo Spik Oktober 2022 und Ahrenshooper Kunstauktionen Dezember 2024 (ohne veröffentlichtes Ergebnis), Siebers (ohne Datum), ein zugeschriebenes Bild bei Mehlis, Lose in fremder Währung (Cutler Bay, Bukowskis), Werke von Wilhelm Malchin und Lose vor Mai 2021. Nicht abrufbar: Invaluable, LotSearch, das Online-Portal des Auktionshauses Schwerin und die Losseiten von Wendl; unverkaufte Lose sind daher nicht ausgeschlossen.",
+ "quellen": [
+  {
+   "t": "Van Ham, Künstlerseite Carl Wilhelm Christian Malchin",
+   "u": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin.html"
+  },
+  {
+   "t": "Van Ham, Auktion 532, Los 1320 „Kühe am Seeufer“ (16.5.2025)",
+   "u": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/kuehe-am-seeufer.html"
+  },
+  {
+   "t": "Van Ham, Online-Losseite „Cows on Lakeshore“",
+   "u": "https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-cows-on-lakeshore--id-76135-item.html"
+  },
+  {
+   "t": "Van Ham, Auktion 508, Los 1309 A „Bei der Feldarbeit im Thüringischen“ (17.11.2023)",
+   "u": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/bei-der-feldarbeit-im-thueringischen.html"
+  },
+  {
+   "t": "Van Ham, Online-Losseite „During Fieldwork in Thuringia“",
+   "u": "https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-during-fieldwork-in-thuringia--id-59980-item.html"
+  },
+  {
+   "t": "Van Ham, Auktion 512, Los 1263 „Kinder mit Gänseschar“ (30.1.2024)",
+   "u": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/kinder-mit-gaenseschar.html"
+  },
+  {
+   "t": "Van Ham, Online-Losseite „Kinder mit Gänseschar“",
+   "u": "https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-kinder-mit-gaenseschar--id-63235-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham 532 „Kühe am Seeufer“",
+   "u": "https://veryimportantlot.com/en/lot/view/kuhe-am-seeufercows-on-lakeshore-1424199"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A512 Art & Interior (Katalogdatum)",
+   "u": "https://veryimportantlot.com/de/auction/van-ham-kunstauktionen-gmbh/cat-3995/artworks"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Carl Wilhelm Christian Malchin",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/2773-carl-wilhelm-christian-malchin"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 520 „Sommerlandschaft an der Ostsee“ (28.9.2024)",
+   "u": "https://www.auktionshaus-stahl.de/de/artikel/109495-carl-wilhelm-christian-malchin-sommerlandschaft-an-der-ostsee"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 548 „Bachlauf im Frühlingswald“ (1.3.2025)",
+   "u": "https://www.auktionshaus-stahl.de/de/artikel/110979-carl-wilhelm-christian-malchin-bachlauf-im-fruehlingswald"
+  },
+  {
+   "t": "Auktionshaus Stahl, Auktion 365 (27./28.9.2024)",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/365-27-und-28-september-2024-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl, Auktion 367 (28.2./1.3.2025)",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/367-28-februar-und-1-maerz-2025-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "lot-tissimo, Versteigerungsbedingungen Stahl 2026 (22 % Aufgeld zzgl. USt.)",
+   "u": "https://www.lot-tissimo.com/de-de/auction-catalogues/stahl/catalogue-id-stahl10080/terms-and-conditions"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Weg von Gressow nach Schloss Plüschow bei Wismar“ (April 2018, vor dem Zeitraum)",
+   "u": "https://www.auktionshaus-stahl.de/de/artikel/92399-carl-wilhelm-christian-malchin-weg-von-gressow-nach-schloss-plueschow-bei-wismar"
+  },
+  {
+   "t": "Lempertz, Auktion 1160, Los 2302 „Burg Bischofstein an der Mosel“ (2020, vor dem Zeitraum)",
+   "u": "https://www.lempertz.com/en/catalogues/lot/1160-2/2302-carl-wilhelm-christian-malchin.html"
+  },
+  {
+   "t": "appraisily, Carl Malchin – Auction Profile (u. a. Auktionshaus Schwerin)",
+   "u": "https://appraisily.com/api/scraper-search/artists/carl-malchin/llm.md"
+  },
+  {
+   "t": "Historia, 162. Auktion, Los 7214 (nicht aufgenommen)",
+   "u": "https://historia.de/auction/162-auktion/lot-7214-12/"
+  },
+  {
+   "t": "Auktionshaus Stahl, Wilhelm Malchin „German Submarine“ (Signatur „W. Malchin 1921“)",
+   "u": "https://auktionshaus-stahl.de/en/article/103279-wilhelm-malchin-german-submarine"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Seeschlacht bei Coronel“ (Signatur „C. W. Malchin“)",
+   "u": "https://auktionshaus-stahl.de/en/article/62425-carl-wilhelm-christian-malchin-naval-battle-near-coronel-offshore-chile"
+  },
+  {
+   "t": "Mehlis, Martin Schöne nach Carl Malchin „Winter im Dorf“ (Radierung)",
+   "u": "https://www.mehlis.eu/de/catalogs/10221/item/3722/"
+  },
+  {
+   "t": "Wikipedia: Carl Malchin",
+   "u": "https://de.wikipedia.org/wiki/Carl_Malchin"
+  },
+  {
+   "t": "Wikipedia (englisch): Carl Malchin",
+   "u": "https://en.wikipedia.org/wiki/Carl_Malchin"
+  },
+  {
+   "t": "Deutsche Biographie: Malchin, Carl Wilhelm Christian (GND 119003082)",
+   "u": "https://www.deutsche-biographie.de/pnd119003082.html"
+  },
+  {
+   "t": "Staatliches Museum Schwerin: Ausstellung Carl Malchin",
+   "u": "https://museum-schwerin.de/en/exhibitions/carl-malchin"
+  },
+  {
+   "t": "Kunstmuseum Ahrenshoop (Google Arts & Culture): „Hafen von Wustrow mit Wäscherinnen“",
+   "u": "https://artsandculture.google.com/asset/MAFBPF7ZWrAY8A"
+  },
+  {
+   "t": "Wikipedia: Paul Müller-Kaempff",
+   "u": "https://de.wikipedia.org/wiki/Paul_M%C3%BCller-Kaempff"
+  },
+  {
+   "t": "Deutsche Digitale Bibliothek: Lisa Jürß, Carl Malchin (1991)",
+   "u": "https://deutsche-digitale-bibliothek.de/item/BOXIWINVO73QFNBVWXQZGKA4BNMO22JF"
+  },
+  {
+   "t": "Lost-Art-Datenbank",
+   "u": "https://kulturgutverluste.de/en/databases/lost-art"
+  },
+  {
+   "t": "museum-digital: Ort Schwerin (Koordinaten)",
+   "u": "https://term.museum-digital.de/md-de/place/470"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2023-11-17",
+   "sale": "508 Fine Art",
+   "lot": "1309A",
+   "title": "Bei der Feldarbeit im Thüringischen",
+   "year": "1877",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 35,
+   "w": 61,
+   "lo": 5000,
+   "hi": 6000,
+   "hammer": 8500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/bei-der-feldarbeit-im-thueringischen.html",
+   "note": "Van Ham zeigt 11.220 € inkl. 32 % Aufgeld; 11.220 ÷ 1,32 = 8.500 € (glatt). Auktion 508, Datum 17.11.2023 und Los 1309 A laut englischer Van-Ham-Künstlerseite; Online-Losseite https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-during-fieldwork-in-thuringia--id-59980-item.html zeigt „Lot was sold“, Schätzung 5.000–6.000 €. Signiert und datiert unten links „C. Malchin Wmr 1877“. Provenienz: Privatbesitz, Deutschland. veryimportantlot führt das Los als 1309."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-01-30",
+   "sale": "512 Art & Interior",
+   "lot": "1263",
+   "title": "Kinder mit Gänseschar",
+   "year": "1876",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 33.5,
+   "w": 58,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 3300,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/kinder-mit-gaenseschar.html",
+   "note": "Van Ham zeigt 4.356 € inkl. 32 % Aufgeld; 4.356 ÷ 1,32 = 3.300 € (glatt). Online-Losseite https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-kinder-mit-gaenseschar--id-63235-item.html: „Lot was sold“, Schätzung 2.000–3.000 €. Datum 30.01.2024 laut englischer Van-Ham-Künstlerseite (Auktion 512); veryimportantlot führt das Los unter „A512 Art & Interior, Day 2“ mit Katalogdatum 31.01.2024. Signiert und datiert unten rechts „C. Malchin Wmr 76“. Provenienz: Privatbesitz, Deutschland."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts (Katalog 210)",
+   "lot": "520",
+   "title": "Sommerlandschaft an der Ostsee",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 48,
+   "w": 36.5,
+   "hammer": 3300,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/109495-carl-wilhelm-christian-malchin-sommerlandschaft-an-der-ostsee",
+   "note": "Losseite zeigt nur „Ergebnis/Proceeds : 4.200 €“ (Erlös inkl. 22 % Aufgeld + USt. auf das Aufgeld = 1,2618, auf 100 € gerundet). Zuschlag = 4.200 ÷ 1,2618 = 3.329 → 3.300 €; Gegenprobe 3.300 × 1,2618 = 4.164 → 4.200 € (3.200 ergäbe 4.000, 3.400 ergäbe 4.300). appraisily nennt ebenfalls 3.300 €. Startpreis nach dem Verkauf nicht angezeigt. Datum: Auktion 365 (27./28.9.2024), Kunst des 20. und 21. Jahrhunderts am 28.09.2024. R. u. sign. „C. Malchin.“; Zustand: Retuschen. Englische Losseite „Summer Landscape“: https://www.auktionshaus-stahl.de/en/article/109495-carl-wilhelm-christian-malchin-summer-landscape"
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts (Katalog 232)",
+   "lot": "548",
+   "title": "Bachlauf im Frühlingswald",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 22,
+   "w": 30.5,
+   "hammer": 2800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/110979-carl-wilhelm-christian-malchin-bachlauf-im-fruehlingswald",
+   "note": "Losseite zeigt nur „Ergebnis“ 3.500 € (Erlös inkl. 22 % Aufgeld + USt. auf das Aufgeld = 1,2618, auf 100 € gerundet). Zuschlag = 3.500 ÷ 1,2618 = 2.774 → 2.800 €; Gegenprobe 2.800 × 1,2618 = 3.533 → 3.500 € (2.700 ergäbe 3.400, 2.900 ergäbe 3.700). appraisily nennt ebenfalls 2.800 €. Startpreis nach dem Verkauf nicht angezeigt. Datum: Auktion 367 (28.2./1.3.2025), Kunst des 20. und 21. Jahrhunderts am 01.03.2025. R. u. sign. „C. Malchin.“. Leinwand auf Karton als Ölstudie (karton) gezählt. Englische Losseite „Creek in a Wood“: https://www.auktionshaus-stahl.de/en/article/110979-carl-wilhelm-christian-malchin-creek-in-a-wood"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-05-16",
+   "sale": "532 Fine Art",
+   "lot": "1320",
+   "title": "Kühe am Seeufer",
+   "year": "1895",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 56.5,
+   "w": 47,
+   "lo": 8000,
+   "hi": 10000,
+   "hammer": 11000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/carl-wilhelm-christian-malchin/kuehe-am-seeufer.html",
+   "note": "Van-Ham-Künstlerseite: „Result: € 14.520 (incl. premium)“; 14.520 ÷ 1,32 = 11.000 € (glatt). Auktion 532 Fine Art, 16.05.2025, Los 1320. Online-Losseite https://auction.van-ham.com/en/carl-wilhelm-christian-malchin-cows-on-lakeshore--id-76135-item.html: Schätzung 8.000–10.000 € (Künstlerseite nennt nur 8.000 €), Aufruf 16.05.2025 ca. 16:32 Uhr, „32% buyer's premium on the hammer price“; veryimportantlot bestätigt „Sold“ 14.520 €. Signiert und datiert unten links „C. Malchin 1895“. Provenienz: Familienbesitz, Deutschland, ursprünglich direkt beim Künstler erworben."
+  }
+ ]
+}
