@@ -389,8 +389,11 @@
    "slug": "carl-lohse",
    "name": "Carl Lohse",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T22:11:45Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T22:11:45Z",
+   "done_at": "2026-12-07T22:41:31Z",
+   "lots": 10,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); nur 10 belegte Lose (9 Zuschläge): Schmidt 5, Lehr 2, Lempertz 2, Stahl 1. Offen: weitere Schmidt-Lose 2024–2026 (Künstlerseite 30_archiv_topSales.php?kue=438 PROVENANCE_REQUIRED), Günther Dresden, Kunstauktionshaus Leipzig, Kloss, Dannenberg (nur appraisily, Hausseiten nicht abrufbar), Lehr „Heuernte“ (Au61) und „Wolken“ (Au63) ohne Losnummer, Grisebach 2022–2026 ohne Ergebnis, JVV 158/298, Lempertz 1292/163 „Stadtwald“ Technik offen"
   },
   {
    "slug": "otto-niemeyer-holstein",

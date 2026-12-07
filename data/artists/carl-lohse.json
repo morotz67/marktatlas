@@ -1,0 +1,504 @@
+{
+ "slug": "carl-lohse",
+ "name": "Carl Lohse",
+ "status": "published",
+ "region": "mitte",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1895-10-24",
+  "place": "Hamburg",
+  "text": "24. Oktober 1895 Hamburg"
+ },
+ "death": {
+  "date": "1965-05-03",
+  "place": "Bischofswerda",
+  "text": "3. Mai 1965 Bischofswerda"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Carl_Lohse",
+  "https://d-nb.info/gnd/118574094",
+  "https://www.deutsche-biographie.de/118574094.html"
+ ],
+ "sort_name": "Lohse",
+ "split_year": 2024,
+ "ort": "Dresden",
+ "list_line": "Expressionist aus Bischofswerda · Gemälde seit 2021 {min_all}–{max_hammer} €",
+ "lead": "Maler aus Hamburg, der ab 1919 in Bischofswerda bei Dresden lebte. Seine expressionistischen Bildnisse und Landschaften der Jahre um 1920 wurden erst spät wiederentdeckt. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Gewerbeschule und Malschule von Arthur Siebelist in Hamburg 1909–1910; Kunstschule Weimar 1913"
+  ],
+  [
+   "Wirkungsort",
+   "Bischofswerda in der Oberlausitz ab 1919, von 1921 bis 1929 wieder in Hamburg"
+  ],
+  [
+   "Werkphasen",
+   "expressionistisches Frühwerk 1919–1921, zweite Phase 1929–1939, Spätwerk 1946–1965"
+  ],
+  [
+   "Hauptmotive",
+   "Bildnisse und Akte, Landschaften der Oberlausitz, Stadtansichten, der Hamburger Hafen"
+  ],
+  [
+   "Werkverzeichnis",
+   "in Vorbereitung (Ophelia Rehor, Museum Bautzen)"
+  ],
+  [
+   "Nachlass",
+   "Carl-Lohse-Galerie Bischofswerda; schriftlicher Nachlass in der SLUB Dresden"
+  ]
+ ],
+ "marktwert": "Gemälde 2021–2026 {min_all}–{max_hammer} € Zuschlag, Zeichnungen, Aquarelle und Pastelle 200–1.600 €",
+ "absatzmarkt": "Dresden und Berlin, für große Gemälde auch Köln",
+ "headline": "Gemälde brachten seit 2021 {min_all} bis {max_hammer} €, Papierarbeiten 200 bis 1.600 €",
+ "kurz": "Lohse wird vor allem bei kleineren Häusern in Sachsen und Berlin angeboten, die ihre Ergebnisse oft nicht veröffentlichen. Belegen ließen sich für {period} {n_lots} Lose bei {n_houses} Häusern, {n_sold} davon mit Zuschlag. Sechs Gemälde brachten {min_all} bis {max_hammer} €, im Median {med_all} €. Den höchsten Zuschlag erzielte das frühe „{max_title}“ (um 1913) im Juni {max_year} bei {max_house} in Dresden, bei 10.000 € Aufruf. Knapp darunter lagen die „Bergige Landschaft“ (um 1920) bei Lempertz mit 14.800 € und die „Dorflandschaft mit Pferdewagen“ (um 1930/35) bei Lehr in Berlin mit 14.000 €. Zwei Bilder aus den 1930er Jahren brachten 2021 bei Schmidt 4.000 und 6.000 €. Zeichnungen, Aquarelle und Pastelle lagen bei 200 bis 1.600 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (um 1913), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} belegten Gemälde seit 2021"
+  ],
+  [
+   "200–1.600 €",
+   "Zuschläge für eine Zeichnung, ein Aquarell und ein Pastell"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Am meisten brachten frühe Bilder und große Landschaften. Das „Selbstbildnis vor blauem Grund“ (um 1913) erzielte bei Schmidt in Dresden im Juni 2026 17.000 € bei 10.000 € Aufruf. Die „Bergige Landschaft“ (um 1920, 98 × 119,5 cm) brachte bei Lempertz im Dezember 2025 14.800 €, blieb damit aber unter der Schätzung von 20.000–30.000 €.",
+   "Auch ein Bild der 1930er Jahre kann viel bringen: Die „Dorflandschaft mit Pferdewagen“ (um 1930/35, Öl auf Pappe, auf der Rückseite ein zweites Ölbild) erzielte bei Lehr in Berlin im Oktober 2024 14.000 €. Das große Bildnis „Meine Mutter“ (1933, 100,5 × 100,2 cm) brachte bei Schmidt 2021 dagegen 6.000 € bei 7.200 € Schätzpreis, der „Strand von Rügen“ (um 1937) 4.000 € bei 5.000 €. Lempertz verkaufte im Juni 2026 ein Bild mit dem Titel „Stadtwald“ für 6.000 €.",
+   "Arbeiten auf Papier sind deutlich günstiger. Belegt sind rund 1.500 € für das Aquarell „Mann mit Geige“ (Stahl 2021), 1.600 € für ein Pastell des Hamburger Hafens von 1930 (Lehr 2025) und 200 € für eine große Kohlezeichnung (Schmidt 2023). Eine Tuschzeichnung mit zwei Akten blieb 2023 bei 350 € Schätzpreis ohne Zuschlag."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Lempertz 26 % (2025) und 27 % (2026), bei Stahl 22 % zuzüglich Umsatzsteuer. Schmidt und Lehr veröffentlichen den Zuschlag ohne Aufgeld; ihre Aufgeldsätze ließen sich nicht abrufen. Weil Lohses Werke bis Ende 2035 urheberrechtlich geschützt sind, fällt zusätzlich die Folgerechtsabgabe an; Schmidt weist 2 bis 2,5 % aus.",
+  "spitzen": "Vor 2021 lag das höchste hier gefundene Ergebnis bei Ketterer in München: „Vor dem Schnitt (Landschaft mit Getreide- und Kohlfeldern)“, um 1930, brachte im Dezember 2019 43.750 € mit Aufgeld. Ketterers Liste der verkauften Lohse-Werke auf dieser Losseite reicht nur bis 2020."
+ },
+ "euro_ok": [
+  "43.750"
+ ],
+ "absatz": {
+  "text": [
+   "Lohses Markt liegt im Osten. {house1} in Dresden bot seit 2021 die meisten belegten Lose an ({n_house1}), vom großen Bildnis der Mutter bis zur Kohlezeichnung, und erzielte 2026 den höchsten Zuschlag. In Berlin verkaufte {house2} zwei Arbeiten, darunter die „Dorflandschaft mit Pferdewagen“ für 14.000 €.",
+   "Im Westen erscheint Lohse selten. Lempertz in Köln verkaufte 2025 und 2026 zwei Gemälde, Stahl in Hamburg 2021 ein Aquarell. Grisebach in Berlin bot 2025 ein Frauenbildnis von 1931 und 2026 ein Aquarell an; ob sie verkauft wurden, ließ sich nicht prüfen. Weitere Häuser in Dresden, Leipzig und Berlin (Kunstauktionshaus Günther, Kunstauktionshaus Leipzig, Kloss, Dannenberg) boten Lohse laut Auktionsportalen ebenfalls an. Ihre Ergebnisse ließen sich auf den Seiten der Häuser nicht prüfen und fehlen hier."
+  ],
+  "liquiditaet": "Gering. Seit 2021 ließen sich nur {n_lots} Lose belegen, davon {n_paint} verkaufte Gemälde. Von den belegten Losen fanden {sold_rate} einen Käufer. Die Quote ist wenig aussagekräftig, weil die meisten Quellen, etwa die Ergebnislisten von Schmidt und Lehr und das Künstlerverzeichnis von Lempertz, nur verkaufte Lose führen. Viele weitere Angebote liefen über kleinere Häuser in Sachsen und Berlin, deren Ergebnisse nicht veröffentlicht oder nicht abrufbar sind."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Lohse signierte mit „C. Lohse“, auf Gemälden oft mit zweistelliger Jahreszahl, etwa „C. Lohse 31“ auf einem Frauenbildnis von 1931 (Grisebach). Die „Bergige Landschaft“ ist unten links in Grün „C. Lohse“ signiert, „Meine Mutter“ trägt „C. Lohse“ und ein Datum oben rechts. Zeichnungen tragen auch nur „Lohse“. Viele Arbeiten sind unsigniert, etwa das „Selbstbildnis vor blauem Grund“ und der „Strand von Rügen“."
+   ],
+   [
+    "Nachlassstempel und Herkunft",
+    "Werke aus dem Nachlass tragen auf der Rückseite einen Nachlassstempel, etwa eine Kreidezeichnung um 1940, die über den Staatlichen Kunsthandel der DDR in den Westen kam (Van Ham). Das Pastell des Hamburger Hafens trägt auf der Rückseite von fremder Hand den Vermerk „Nachlass Carl Lohse“ (Lehr)."
+   ],
+   [
+    "Beidseitig bemalte Bilder",
+    "Die „Dorflandschaft mit Pferdewagen“ trägt auf der Rückseite ein zweites, dort signiertes Ölbild mit Schiffen in der Warnow-Werft aus den 1950er Jahren. Beide Seiten gehören zur Beschreibung."
+   ],
+   [
+    "Werkverzeichnis in Vorbereitung",
+    "Ophelia Rehor vom Museum Bautzen bereitet ein Werkverzeichnis vor. Lehr (2024) und Schmidt (2026) vermerkten, dass die angebotenen Gemälde darin aufgenommen werden. Für das Aquarell „Mann mit Geige“ bestätigte sie 2021 die Echtheit (Stahl)."
+   ],
+   [
+    "Unikate statt Druckgrafik",
+    "Unter den geprüften Angeboten seit 2021 war keine Druckgrafik. Gehandelt werden Gemälde, auch auf Pappe und Hartfaser, dazu Aquarelle, Pastelle und Zeichnungen."
+   ],
+   [
+    "Verwechslung",
+    "Nicht verwechseln mit Richard Paul Lohse (1902–1988), dem Schweizer Maler der Konkreten Kunst. Seine Werke stehen in Auktionslisten oft ebenfalls unter „Lohse“."
+   ]
+  ],
+  "preis_drueckt": "Unsignierte Arbeiten ohne belegte Herkunft, Schäden und Restaurierungen, kleine Papierarbeiten. Die höchsten Zuschläge seit 2021 gingen an ein frühes Selbstbildnis und an große Landschaften.",
+  "werkverzeichnis": "Ein Werkverzeichnis ist noch nicht erschienen; Ophelia Rehor (Museum Bautzen) bereitet eines vor, laut Lehr und Schmidt. Grundlegend sind die Monografie von Frank Tiesler (Reihe „Maler und Werk“, Dresden 1978), der Katalog „Carl Lohse. Kraftfelder. Die Bilder 1920/21“ (Sandstein Verlag) und der Katalog „Carl Lohse. Seelenbilder. Porträts und Landschaften 1910–1940“ (Cottbus 2023).",
+  "provenienz": "Ein großer Teil des Nachlasses ging als Schenkung an die Stadt Bischofswerda und ist seit 1993 in der Carl-Lohse-Galerie zu sehen. Das Museum Bautzen erwarb 2005 insgesamt 32 Frühwerke. Der schriftliche Nachlass liegt in der SLUB Dresden. Werke aus dem Nachlass kamen zu DDR-Zeiten auch über den Staatlichen Kunsthandel in den Handel."
+ },
+ "leben": {
+  "text": [
+   "Carl Lohse wurde am 24. Oktober 1895 in Hamburg geboren. 1909/10 besuchte er die Gewerbeschule und die Malschule von Arthur Siebelist, gefördert von Alfred Lichtwark, dem Direktor der Hamburger Kunsthalle. 1913 ging er an die Kunstschule in Weimar, die er bald wieder verließ, und arbeitete 1913/14 bei seinem Freund Otto Pankok in Dötlingen. Im Ersten Weltkrieg war er Soldat in Nordfrankreich und von 1916 bis 1919 in britischer Kriegsgefangenschaft.",
+   "Im Oktober 1919 zog er auf Einladung des Fabrikanten Karl Hebenstreit nach Bischofswerda in der Oberlausitz. Dort entstanden bis 1921 seine expressionistischen Bildnisse, Landschaften und Stadtansichten. Er stellte sie 1920 in der Galerie Arnold und 1921 bei Emil Richter in Dresden aus; die Kritik lobte sie, verkauft wurde wenig. 1921 gab Lohse die Malerei auf und ging zurück nach Hamburg. 1925 heiratete er Johanna Scheumann, die Tochter eines Bischofswerdaer Großhändlers. 1929 kehrte er nach Bischofswerda zurück und malte wieder, nun mit realistischerer Farbigkeit.",
+   "1936 wurde Lohse aus der Reichskammer der bildenden Künste ausgeschlossen. Nach 1946 malte er vor allem Bildnisse und Landschaften. Nach einer Ausstellung in Zittau 1951 wurde er in der Formalismus-Debatte der DDR angegriffen. Er starb am 3. Mai 1965 in Bischofswerda. Seit 1993 zeigt die Carl-Lohse-Galerie dort seinen Nachlass. Eine Ausstellung im Ernst Barlach Haus Hamburg und im Albertinum Dresden machte 2017/18 sein Frühwerk wieder bekannt."
+  ],
+  "museen": "Werke unter anderem in der Pinakothek der Moderne München („Vorlesen“, 1920), in der Galerie Neue Meister und im Kupferstich-Kabinett Dresden, im Museum Bautzen, in der Nationalgalerie Berlin, im Brandenburgischen Landesmuseum für moderne Kunst Cottbus und in der Kunsthalle Rostock.",
+  "timeline": [
+   [
+    "1895",
+    "geboren in Hamburg"
+   ],
+   [
+    "1913",
+    "Kunstschule Weimar, bei Otto Pankok in Dötlingen"
+   ],
+   [
+    "1916",
+    "britische Kriegsgefangenschaft bis 1919"
+   ],
+   [
+    "1919",
+    "Umzug nach Bischofswerda"
+   ],
+   [
+    "1921",
+    "gibt die Malerei vorerst auf"
+   ],
+   [
+    "1929",
+    "zurück in Bischofswerda"
+   ],
+   [
+    "1951",
+    "Ausstellung in Zittau, Formalismus-Vorwurf"
+   ],
+   [
+    "1965",
+    "gestorben in Bischofswerda"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühwerk um 1913–1921",
+   "d": "Selbstbildnisse, Bildnisse, Landschaften und Stadtansichten in starken Farben, vor allem 1919–1921 in Bischofswerda entstanden. Viele Hauptwerke sind in Museen.",
+   "bsp": "Schmidt 2026: {max_hammer} €, Lempertz 2025: 14.800 €"
+  },
+  {
+   "t": "Bilder der 1930er Jahre",
+   "d": "Landschaften der Oberlausitz und der Ostsee, Bildnisse aus der Familie, ruhiger in der Farbe.",
+   "bsp": "4.000–14.000 €"
+  },
+  {
+   "t": "Spätwerk nach 1946",
+   "d": "Bildnisse, Landschaften und Akte. Seit 2021 ohne belegten Zuschlag bei den geprüften Häusern."
+  },
+  {
+   "t": "Zeichnungen, Aquarelle, Pastelle",
+   "d": "Bildnisstudien, Akte, ein Geiger, Hafenansichten; oft unsigniert oder nur „Lohse“ signiert.",
+   "bsp": "200–1.600 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Carl Lohse wert?",
+   "a": "Seit 2021 brachten {n_paint} belegte Gemälde {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Am höchsten lagen ein frühes Selbstbildnis (um 1913) und große Landschaften von etwa 1920 und 1930/35. Dazu kommen Aufgeld und Folgerechtsabgabe."
+  },
+  {
+   "q": "Was sind Zeichnungen und Aquarelle wert?",
+   "a": "Belegt sind 200 € für eine große Kohlezeichnung, rund 1.500 € für das Aquarell „Mann mit Geige“ und 1.600 € für ein Pastell des Hamburger Hafens. Eine Tuschzeichnung mit 350 € Schätzpreis blieb ohne Zuschlag."
+  },
+  {
+   "q": "Wo verkauft man einen Lohse?",
+   "a": "Die meisten belegten Lose seit 2021 kamen bei Schmidt in Dresden zur Auktion, dort fiel 2026 auch der höchste Zuschlag. Lehr in Berlin und Lempertz in Köln verkauften Gemälde für 14.000 € und 14.800 €."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Noch nicht. Ophelia Rehor vom Museum Bautzen bereitet eines vor; Auktionshäuser vermerken im Katalog, wenn ein Bild darin aufgenommen wird. Ältere Grundlage ist die Monografie von Frank Tiesler (Dresden 1978)."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Lohse signierte „C. Lohse“, oft mit Jahreszahl, viele Arbeiten sind aber unsigniert. Wichtig sind die Herkunft, etwa ein Nachlassstempel, und eine Bestätigung durch die Bearbeiterin des Werkverzeichnisses."
+  },
+  {
+   "q": "Ist Richard Paul Lohse derselbe Künstler?",
+   "a": "Nein. Richard Paul Lohse (1902–1988) war ein Schweizer Maler der Konkreten Kunst. In Auktionslisten stehen beide oft nur als „Lohse“; die Lebensdaten helfen bei der Unterscheidung."
+  }
+ ],
+ "methodik_extra": "Schmidt Kunstauktionen Dresden und Lehr Kunstauktionen Berlin nennen den Zuschlag ohne Aufgeld; die Beträge sind übernommen. Die beiden Schmidt-Lose von 2021 stammen aus der Künstlersuche des Hauses, die das Abrufwerkzeug als gespeicherte Kopie lieferte; Los 297 der 75. Auktion ist über die Ergebnisliste belegt, in der Losnummern und Preise in getrennten Spalten stehen (Zuordnung über die Reihenfolge der Preisspalte, zweimal übereinstimmend ausgezählt). Lehr nennt auf den Losseiten weder Auktion noch Datum; zugeordnet wurde über die Ergebnislisten: Los 194 (14.000 €) in Auktion 61 vom 26.10.2024, Los 206 (1.600 €) nur in Auktion 62 vom 3.5.2025 – für dieses Pastell ist ein früherer Verkauf vor 2021 nicht ganz ausgeschlossen. Lempertz nennt Ergebnisse mit Aufgeld: ÷ 1,26 (Dezember 2025) und ÷ 1,27 (Juni 2026, Satz laut Versteigerungsbedingungen) ergeben glatte Zuschläge. Für „Stadtwald“ war die Losseite nicht abrufbar; Technik und Maße fehlen, das Bild ist als Gemälde gezählt, aber nicht in den Technik-Zeilen. Stahl nennt einen auf volle hundert Euro gerundeten Preis mit 22 % Aufgeld und Umsatzsteuer (26,18 %); der Zuschlag ist geschätzt. Nicht aufgenommen, weil Ergebnis oder Datum nicht auf den Seiten der Häuser prüfbar waren: weitere Schmidt-Lose 2024–2026 (u. a. „Selbstbildnis mit Schwiegervater“ 2024, „Lesestunde“ 2025, „Hamburger Hafen“ 2026; die Künstlerseite des Hauses war gesperrt), Lose bei Kunstauktionshaus Günther (Dresden), Kunstauktionshaus Leipzig, Kloss und Dannenberg (Berlin), die nur über Auktionsportale bekannt sind, zwei weitere Lehr-Lose ohne Losnummer („Heuernte“ 2024, „Wolken“ 2025), Grisebach-Lose 2022–2026 ohne Ergebnis auf den abrufbaren Seiten, Jeschke van Vliet Dezember 2025 („Hamburger Hafen“, Ergebnis nicht abrufbar) und eine Van-Ham-Kreidezeichnung ohne belegtes Datum und Ergebnis. Die Gemälde-Kennzahlen beruhen daher auf wenigen Losen.",
+ "quellen": [
+  {
+   "t": "Schmidt Kunstauktionen Dresden, Archiv „Gemälde Moderne – Dresden/Sachsen“ (85. Kunstauktion, 20.6.2026, Los 059)",
+   "u": "https://schmidt-auktionen.de/30_archiv_topSales.php?kategTS=GEM_MODERN_DD"
+  },
+  {
+   "t": "Schmidt Kunstauktionen Dresden, Künstlersuche Carl Lohse (67. Kunstauktion, 20.3.2021)",
+   "u": "https://schmidt-auktionen.de/00_suche.php?kue=438"
+  },
+  {
+   "t": "Schmidt Kunstauktionen Dresden, Ergebnisliste 75. Kunstauktion (25.3.2023)",
+   "u": "https://schmidt-auktionen.de/auktionen/auktion_75/pdf/results.pdf"
+  },
+  {
+   "t": "Schmidt Kunstauktionen Dresden, Online-Katalog 76. Kunstauktion (24.6.2023), Los 377",
+   "u": "https://schmidt-auktionen.de/12_katalog_online.php?nr=76&page=20"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 194 „Dorflandschaft mit Pferdewagen“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/194-lohse-carl-2/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 206 „o.T. (Hamburger Hafen)“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/206-lohse-carl/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Ergebnisliste Auktion 61 (26.10.2024)",
+   "u": "https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au61.pdf"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Ergebnisliste Auktion 62 (3.5.2025)",
+   "u": "https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au62.pdf"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Übersicht der Ergebnislisten",
+   "u": "https://lehr-kunstauktionen.de/ergebnislisten/"
+  },
+  {
+   "t": "Lempertz, Auktion 1279, Los 167 „Bergige Landschaft“ (5.12.2025)",
+   "u": "https://www.lempertz.com/de/kataloge/lot/1279-1/167-carl-lohse.html"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Carl Lohse",
+   "u": "https://www.lempertz.com/de/kataloge/kuenstlerverzeichnis/detail/lohse-carl.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1292 Day Sale Moderne Kunst (6.6.2026)",
+   "u": "https://www.lempertz.com/de/kataloge/detail/1292-1-day-sale-moderne-kunst.html"
+  },
+  {
+   "t": "Lempertz, Versteigerungsbedingungen (Aufgeld 27 %)",
+   "u": "https://www.lempertz.com/en/conditions-of-sale.html"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Mann mit Geige“ (25.9.2021)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/101935-carl-lohse-mann-mit-geige"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Carl Lohse",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/7570-carl-lohse"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 494, Los 481 „Vor dem Schnitt“ (7.12.2019), mit Liste der verkauften Lohse-Objekte",
+   "u": "https://www.kettererkunst.com/details-e.php?obnr=119002659&anummer=494"
+  },
+  {
+   "t": "Grisebach, Auktion 751, Los 1137 „Bildnis einer Frau“ (1931)",
+   "u": "https://grisebach.com/en/lot/4070088"
+  },
+  {
+   "t": "Grisebach, Auktion 762, Frauenbildnis (Aquarell)",
+   "u": "https://www.grisebach.com/en/lot/4074005"
+  },
+  {
+   "t": "Van Ham, Carl Lohse, Ohne Titel (Kreide, um 1940, Nachlassstempel)",
+   "u": "https://auction.van-ham.com/en/carl-lohse-untitled--id-78420-item.html"
+  },
+  {
+   "t": "appraisily, Auktionsprofil Karl Lohse (Wegweiser zu Häusern und Daten)",
+   "u": "https://appraisily.com/api/scraper-search/artists/karl-lohse/llm.md"
+  },
+  {
+   "t": "Wikipedia: Carl Lohse",
+   "u": "https://de.wikipedia.org/wiki/Carl_Lohse"
+  },
+  {
+   "t": "Deutsche Biographie: Lohse, Carl",
+   "u": "https://www.deutsche-biographie.de/118574094.html"
+  },
+  {
+   "t": "Berlinische Galerie, Sammlung online: Carl Lohse",
+   "u": "https://sammlung-online.berlinischegalerie.de/de/artists/artist/27865"
+  },
+  {
+   "t": "Stadt Bischofswerda, Faltblatt Carl-Lohse-Galerie",
+   "u": "https://www.bischofswerda.de/fileadmin/Stadt_Bischofswerda/Bilder/Kultur_Freizeit/Carl-Lohse-Galerie/Flyer-Galerie-Doppelseiten_Druck.pdf"
+  },
+  {
+   "t": "Kunstmuseum Ravensburg, Pressemappe „Carl Lohse. Ein Maler des Expressionismus“ (2022)",
+   "u": "https://www.ravensburg.de/km-wAssets/docs/Kunstmuseum-Ravensburg-Carl-Lohse-Pressemappe.pdf"
+  },
+  {
+   "t": "artdaily: Albertinum Dresden zeigt Carl Lohse (17.12.2017)",
+   "u": "https://artdaily.com/news/101050/images/close.gif"
+  },
+  {
+   "t": "Pinakothek der Moderne: Carl Lohse, Vorlesen (1920)",
+   "u": "https://www.sammlung.pinakothek.de/en/artwork/y7GE0JMLPV/carl-lohse/vorlesen"
+  },
+  {
+   "t": "Museum Bautzen, Museumspädagogik Expressionismus",
+   "u": "https://www.museum-bautzen.de/fileadmin/media/museum/Museumspaedagogik-Expressionismus.pdf"
+  },
+  {
+   "t": "Deutsche Digitale Bibliothek: Nachlass Carl Lohse in der SLUB Dresden",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/LSKCQQN6QQVUWMDREDBDARGZPISKBKGM?lang=en"
+  },
+  {
+   "t": "Katalog „Carl Lohse. Seelenbilder“ (Cottbus 2023), Bibliotheksnachweis",
+   "u": "https://bga.vufind.net/bga/Record/a0036144/Description?lng=en-gb"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Schmidt",
+   "date": "2021-03-20",
+   "sale": "67 Kunstauktion",
+   "lot": "073",
+   "title": "Meine Mutter",
+   "year": "1933",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100.5,
+   "w": 100.2,
+   "lo": 7200,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://schmidt-auktionen.de/00_suche.php?kue=438",
+   "note": "Schmidt-Künstlersuche (Lohse, kue=438), vom Abrufwerkzeug als gespeicherte Kopie geliefert: 67. Kunstauktion, 20. März 2021, Los 073, Schätzpreis 7.200 €, Zuschlag 6.000 €; signiert „C. Lohse“, datiert oben rechts; Rahmen 121 × 121 cm; zzgl. Folgerecht 2 %. Keine eigene Losseite abrufbar."
+  },
+  {
+   "house": "Schmidt",
+   "date": "2021-03-20",
+   "sale": "67 Kunstauktion",
+   "lot": "074",
+   "title": "Strand von Rügen (Königsstuhl)",
+   "year": "wohl um 1937",
+   "tech": "Öltempera auf Leinwand",
+   "medium": "lw",
+   "h": 60,
+   "w": 80,
+   "lo": 5000,
+   "hammer": 4000,
+   "status": "v",
+   "url": "https://schmidt-auktionen.de/00_suche.php?kue=438",
+   "note": "Schmidt-Künstlersuche (kue=438, gespeicherte Kopie): Los 074, Schätzpreis 5.000 €, Zuschlag 4.000 €; unsigniert; Rahmen 70 × 90 cm."
+  },
+  {
+   "house": "Schmidt",
+   "date": "2023-03-25",
+   "sale": "75 Kunstauktion",
+   "lot": "297",
+   "title": "Bildnis Paul Ahnert",
+   "year": "späte 1930er Jahre",
+   "tech": "Kohlestiftzeichnung",
+   "medium": "papier",
+   "h": 79.8,
+   "w": 59,
+   "lo": 240,
+   "hammer": 200,
+   "status": "v",
+   "url": "https://schmidt-auktionen.de/auktionen/auktion_75/pdf/results.pdf",
+   "note": "Los 297 steht in der Ergebnisliste der 75. Kunstauktion (Auktion und Nachverkauf, Stand 25.03.2023; nur verkaufte Lose). Im PDF stehen Losnummern und Preise in getrennten Spalten; zwei unabhängige Auszählungen ergaben für Los 297 jeweils 200 € (beide Nachbarpositionen der Preisspalte lauten ebenfalls 200 €). Der Wert ist ein Zuschlag ohne Aufgeld; unsicher ist nur die Zuordnung über die Spalten. Schätzpreis 240 €, Technik und Maße aus der Schmidt-Künstlersuche (kue=438); unsigniert."
+  },
+  {
+   "house": "Schmidt",
+   "date": "2023-06-24",
+   "sale": "76 Kunstauktion",
+   "lot": "377",
+   "title": "Zwei weibliche Akte",
+   "year": "wohl 1950er Jahre",
+   "tech": "Pinselzeichnung in Tusche",
+   "medium": "papier",
+   "h": 58.6,
+   "w": 57.8,
+   "lo": 350,
+   "status": "n",
+   "url": "https://schmidt-auktionen.de/12_katalog_online.php?nr=76&page=20",
+   "note": "Online-Katalog der 76. Kunstauktion (24.06.2023), Seite 20: kein Zuschlag angezeigt; Schätzpreis 350 €; unsigniert; zzgl. Folgerecht 2,5 %; Provenienz Dresdner Privatbesitz, Kunstausstellung Kühl."
+  },
+  {
+   "house": "Schmidt",
+   "date": "2026-06-20",
+   "sale": "85 Kunstauktion",
+   "lot": "059",
+   "title": "Selbstbildnis vor blauem Grund",
+   "year": "um 1913",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 55.5,
+   "w": 65.5,
+   "lo": 10000,
+   "hammer": 17000,
+   "status": "v",
+   "url": "https://schmidt-auktionen.de/30_archiv_topSales.php?kategTS=GEM_MODERN_DD",
+   "note": "Schmidt-Archiv „Gemälde Moderne – Dresden/Sachsen“ (live abgerufen am 7.12.2026): 85. Kunstauktion, 20. Juni 2026, Los 059, Aufruf 10.000 €, Zuschlag 17.000 €; unsigniert; Rahmen 66 × 76 cm; „Die Arbeit wird in das in Vorbereitung befindliche WVZ von Ophelia Rehor, Bautzen, aufgenommen.“ lo = Aufrufpreis."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-10-26",
+   "sale": "61 Auktion",
+   "lot": "194",
+   "title": "Dorflandschaft mit Pferdewagen",
+   "year": "um 1930/35",
+   "tech": "Öl auf Pappe, rückseitig ein weiteres Ölbild",
+   "medium": "karton",
+   "h": 59.5,
+   "w": 79,
+   "hammer": 14000,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/194-lohse-carl-2/",
+   "note": "Losseite: „Zuschlag: 14.000 €“, ohne Schätzpreis, Auktionsnummer und Datum. Ergebnisliste der Auktion 61 (https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au61.pdf, „Zuschlagspreise in Euro ohne Aufgeld und MwSt.“) führt Los 194 mit 14.000 €; Datum 26.10.2024 laut https://lehr-kunstauktionen.de/ergebnislisten/. Verso weiteres Ölgemälde (Schiffe im Hafen in der Warnow-Werft, 50er Jahre), dort signiert; untere rechte Ecke restauriert; Aufnahme in das in Vorbereitung befindliche Werkverzeichnis von Ophelia Rehor."
+  },
+  {
+   "house": "Lehr",
+   "date": "2025-05-03",
+   "sale": "62 Auktion",
+   "lot": "206",
+   "title": "Ohne Titel (Hamburger Hafen)",
+   "year": "1930",
+   "tech": "Pastell auf braunem Karton",
+   "medium": "papier",
+   "h": 50,
+   "w": 70.4,
+   "hammer": 1600,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/206-lohse-carl/",
+   "note": "Losseite: Zuschlag 1.600 €, ohne Auktionsnummer und Datum. Datum erschlossen: In den Lehr-Ergebnislisten der Auktionen 54–65 (2021–2026) zeigt Los 206 nur in Auktion 62 (3. Mai 2025, https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au62.pdf) den Zuschlag 1.600 €; ein Verkauf vor 2021 ist nicht ganz ausgeschlossen. Signiert und datiert; verso von fremder Hand „Nachlass Carl Lohse“ und „4. Hafenklänge“."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-12-05",
+   "sale": "1279 Moderne Kunst",
+   "lot": "167",
+   "title": "Bergige Landschaft",
+   "year": "um 1920",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 98,
+   "w": 119.5,
+   "lo": 20000,
+   "hi": 30000,
+   "hammer": 14800,
+   "status": "v",
+   "url": "https://www.lempertz.com/de/kataloge/lot/1279-1/167-carl-lohse.html",
+   "note": "Losseite: „Ergebnis: 18.648 € (inkl. Aufgeld)“, Schätzpreis 20.000–30.000 €, Auktion 1279, Köln, 05.12.2025. ÷ 1,26 = 14.800 € (glatt; ÷ 1,27 nicht glatt). Unten links grün signiert „C. Lohse“; Provenienz Galerie Brockstedt, Hamburg; Galerie Remmert und Barth, Düsseldorf (1995); Privatsammlung NRW; ausgestellt Regensburg/Hamburg 1986, Düsseldorf 1995."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-06-06",
+   "sale": "1292 Day Sale Moderne Kunst",
+   "lot": "163",
+   "title": "Stadtwald",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 5000,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://www.lempertz.com/de/kataloge/kuenstlerverzeichnis/detail/lohse-carl.html",
+   "note": "Lempertz-Künstlerverzeichnis: Auktion 1292, Los 163, Schätzpreis 5.000 € (nur unterer Wert), „7.620 € (inkl. Aufgeld)“ ÷ 1,27 = 6.000 € (27 % laut Lempertz-Versteigerungsbedingungen, Stand April 2026). Datum 06.06.2026 laut Katalogseite https://www.lempertz.com/de/kataloge/detail/1292-1-day-sale-moderne-kunst.html. Losseite nicht abrufbar: Technik, Maße und Datierung unbekannt; medium „lw“ nur als Standard, nicht belegt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2021-09-25",
+   "sale": "352 Kunst und Antiquitäten",
+   "lot": "211",
+   "title": "Mann mit Geige",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "h": 43,
+   "w": 34,
+   "hammer": 1500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/101935-carl-lohse-mann-mit-geige",
+   "note": "Stahl nennt „Proceeds: 1.900 €“ (auf 100 € gerundeter Preis mit 22 % Aufgeld zzgl. USt = 26,18 %); 1.900 ÷ 1,2618 = 1.506 → ca. 1.500 €. Datum laut Losseite und Künstlerseite (25.09.2021). Unten links signiert „C. Lohse“; Echtheit bestätigt von Ophelia Rehor, Museum Bautzen."
+  }
+ ]
+}
