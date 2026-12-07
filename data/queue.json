@@ -359,7 +359,8 @@
    "slug": "louis-douzette",
    "name": "Louis Douzette",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T13:13:10Z"
   },
   {
    "slug": "carl-malchin",
