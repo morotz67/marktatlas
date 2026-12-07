@@ -290,7 +290,8 @@
    "slug": "carl-reiser",
    "name": "Carl Reiser",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T09:34:13Z"
   },
   {
    "slug": "otto-ritschl",
