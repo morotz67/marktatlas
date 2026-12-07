@@ -309,7 +309,8 @@
    "slug": "rupprecht-geiger",
    "name": "Rupprecht Geiger",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T10:41:01Z"
   },
   {
    "slug": "fritz-winter",
