@@ -349,8 +349,11 @@
    "slug": "hans-peter-feddersen",
    "name": "Hans Peter Feddersen",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T12:39:18Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T12:39:18Z",
+   "done_at": "2026-12-07T13:04:56Z",
+   "lots": 34,
+   "note": "volle Seite; 34 Lose, alle Stahl (verkauft). Offen: 9 weitere Stahl-Verkäufe seit 09/2021 ohne belegte Losnummer/Technik; unverkaufte Lose zeigt Stahl nicht"
   },
   {
    "slug": "louis-douzette",

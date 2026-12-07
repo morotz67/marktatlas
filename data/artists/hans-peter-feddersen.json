@@ -1,0 +1,927 @@
+{
+ "slug": "hans-peter-feddersen",
+ "name": "Hans Peter Feddersen",
+ "status": "published",
+ "region": "kueste",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1848-05-29",
+  "place": "Westerschnatebüll bei Niebüll",
+  "text": "29. Mai 1848 Westerschnatebüll bei Niebüll"
+ },
+ "death": {
+  "date": "1941-12-13",
+  "place": "Kleiseerkoog (heute Galmsbüll)",
+  "text": "13. Dezember 1941 Kleiseerkoog (heute Galmsbüll)"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Hans_Peter_Feddersen_(Maler)",
+  "https://d-nb.info/gnd/118686348"
+ ],
+ "sort_name": "Feddersen",
+ "split_year": 2024,
+ "ort": "Niebüll",
+ "list_line": "Nordfriesische Marsch und Küste · Gemälde meist {q1_all}–{q3_all} €",
+ "lead": "Landschaftsmaler aus Nordfriesland, auch „der Jüngere“ genannt. Nach dem Studium in Düsseldorf und Weimar lebte er ab 1885 auf einem Hof im Kleiseerkoog bei Niebüll und malte Marsch, Deiche, Friesenhäuser, Vieh und hohe Himmel. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Lehre beim Stuben- und Porzellanmaler Heinrich Andreas Sutor in Niebüll ab 1864; Kunstakademie Düsseldorf ab 1866 (Andreas Müller, ab 1868 Oswald Achenbach); ab 1871 Kunstschule Weimar bei Theodor Hagen"
+  ],
+  [
+   "Wirkungsorte",
+   "Düsseldorf, Weimar, Bad Kreuznach (1878–1880), Düsseldorf; ab 1885 Hof im Kleiseerkoog bei Niebüll"
+  ],
+  [
+   "Hauptmotive",
+   "Nordfriesische Marsch, Deiche, Watt, Friesenhäuser, Vieh und Wolkenhimmel; früh Dünen auf Sylt, Studien aus Masuren und Italien"
+  ],
+  [
+   "Ehrungen",
+   "Professor 1910, Mitglied der Preußischen Akademie der Künste 1926"
+  ],
+  [
+   "Werkverzeichnis",
+   "Martius/Stubbe, „Der Maler Hans Peter Feddersen“ (1966); Online-Werkverzeichnis von Gregor v. Bochmann mit F-Nummern"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag, bis {max_hammer} €; Papierarbeiten 600–2.600 €",
+ "absatzmarkt": "Hamburg (Stahl)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Spitze {max_hammer} €; verkauft fast nur bei Stahl",
+ "kurz": "Von {period} ließen sich {n_lots} verkaufte Lose belegen, alle beim Auktionshaus Stahl in Hamburg. Die {n_paint} Gemälde und Ölstudien brachten {min_all} bis {max_hammer} €, im Median {med_all} €; die mittlere Hälfte lag bei {q1_all}–{q3_all} €. Den höchsten Zuschlag erzielte „{max_title}“ (1926, {max_size}) {max_year}. Unverkaufte Lose zeigt Stahl nicht, eine Verkaufsquote lässt sich daher nicht angeben.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“ (1926), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} Gemälde und Ölstudien, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{med_old_main} → {med_new_main} €",
+   "Median bei Stahl {years_old} und {years_new}: kaum verändert"
+  ],
+  [
+   "600–2.600 €",
+   "Zuschlag für Zeichnungen, Gouachen und ein Pastell, 2023–2026"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Bei Feddersen zählt vor allem die Werkphase. Die farbstarken Luft- und Marschbilder ab 1911 erzielten die höchsten Zuschläge: „{max_title}“ (1926, {max_size}) rund {max_hammer} €, das kleine „Gewitter über der Marsch“ (1917, 31,5 × 38,5 cm) rund 22.000 €, „Blick von meiner Werft“ (1911, 115 × 76 cm) rund 20.000 € und „Mühle im Kleiseerkoog, Luftstimmung II“ (1911, Öl auf Karton, 43,5 × 52 cm) rund 15.000 €. Andere späte Bilder blieben deutlich darunter, etwa „Abendluft“ (1926) mit rund 4.500 €.",
+   "Frühe Arbeiten aus der Düsseldorfer und Weimarer Zeit (1869–1874) brachten rund 1.900 bis 5.500 €, etwa „Blühende Wiese“ (1872, 19 × 30,5 cm) rund 5.500 € und die Kopfstudie „Alter Mann“ (1874) rund 1.900 €. Landschaften der 1880er und 1890er Jahre streuen weit: „Klintumer Heide“ (1894, 49,5 × 70,5 cm) rund 15.000 €, „Weg in Deezbüll“ (1898) rund 12.000 €, „Linden vor meinem Haus“ (1896) rund 3.600 €.",
+   "Größe allein entscheidet nicht. Die „Landschaft mit zwei großen Kühen“ (83,5 × 111,5 cm) brachte 2025 nur rund 3.500 €; ihr Monogramm ist übermalt, und sie stand noch nicht im Werkverzeichnis. Zeichnungen, Gouachen und ein Pastell lagen bei 600 bis 2.600 €, darunter zwei Gouachen aus dem Taunus (1911) mit rund 900 und 1.300 €.",
+   "Die Preise blieben über die Jahre stabil: Der Median der Gemälde und Ölstudien lag {years_old} bei {med_old_main} € ({n_old_main} Bilder) und {years_new} bei {med_new_main} € ({n_new_main} Bilder)."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt bei Stahl ein Aufgeld von 22 % zuzüglich Umsatzsteuer auf das Aufgeld, zusammen 26,18 %. Stahl veröffentlicht für diese Lose nur den Erlös mit Aufgeld; alle Zuschläge auf dieser Seite sind daraus zurückgerechnet und geschätzt."
+ },
+ "absatz": {
+  "text": [
+   "Der belegte Markt liegt fast ganz in Hamburg. {house1} verkaufte seit September 2021 laut eigener Künstlerseite 43 Werke von Feddersen; {n_lots} davon sind hier mit Losnummer, Technik und Maßen belegt. 2025 war er in vier Stahl-Auktionen vertreten.",
+   "Ein Teil kam direkt aus der Familie: Im November 2022 und im September 2023 versteigerte Stahl Bilder, die Feddersens Tochter Christiane gehört hatten und an einen Urenkel vererbt worden waren. Andere große Häuser hatten Feddersen seit 2021 nicht im Angebot, soweit prüfbar; die letzten Lose bei Van Ham (2018), Bassenge (2019) und Ketterer (2017) liegen vor dem Zeitraum dieser Seite."
+  ],
+  "liquiditaet": "Gut, soweit sichtbar. Stahl verkaufte Jahr für Jahr mehrere Werke, 2025 allein 14 der hier belegten. Unverkaufte Lose zeigt Stahl nicht; wie viele Angebote liegen blieben, ist daher unbekannt, und die Quote von {sold_rate} sagt nichts über die tatsächliche Verkaufsquote."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur und Monogramm",
+    "Ausgeführte Bilder sind oft „HP Feddersen“ oder „H. P. Feddersen“ signiert, meist mit Ort und Jahr („HP Feddersen Kleiseerkoog 94“, „H. P. Feddersen Dsf 1870“ für Düsseldorf). Häufig ist das ligierte Monogramm „HPF“, auch mit Jahr („HPF 1926“ auf „Priel auf Sylt“). Frühe Studien tragen teils nur „F“ mit Ort und Datum („F Weimar Mai 1872“)."
+   ],
+   [
+    "Werkverzeichnis-Nummer",
+    "Das Gemäldeverzeichnis von Martius und Stubbe (1966) umfasst laut Wikipedia 1466 Werke. Das Online-Werkverzeichnis von Gregor v. Bochmann, einem Urenkel, übernimmt dessen Nummern als F-Nummern und ergänzt später gefundene Bilder bis F1602. Stahl nennt bei den meisten Losen beide Nummern."
+   ],
+   [
+    "Bestätigung und Zweifelsfälle",
+    "Für noch nicht verzeichnete Werke nannte Stahl 2025 eine Bestätigung der Echtheit durch Gregor Bochmann und die angekündigte Aufnahme ins Verzeichnis. Das Online-Verzeichnis führt eine Liste zugeschriebener Bilder und hat ein Bild gestrichen, das von Edmund Berninger stammt."
+   ],
+   [
+    "Vater, Sohn, Bildhauer",
+    "Der Maler heißt im Handel auch „Hans Peter Feddersen d. J.“. Sein Vater Hans Peter Feddersen d. Ä. (1788–1860) zeichnete Porträtminiaturen, die ebenfalls angeboten werden. Ein Bildhauer gleichen Namens lebte von 1905 bis 1998."
+   ],
+   [
+    "Kriegsverluste",
+    "Mehrere Studien der Kunsthalle zu Kiel wurden laut Online-Werkverzeichnis im Mai 1945 bei der Auslagerung entwendet, darunter „Knabe mit Kuh“ (1872). Taucht ein solches Werk auf, ist die Herkunft zu klären."
+   ],
+   [
+    "Rückseiten",
+    "Viele Bilder sind auf der Rückseite betitelt, manche nummeriert („99“ auf „Abendluft“). Einige Papierarbeiten wurden ungeöffnet unter Glas angeboten."
+   ]
+  ],
+  "preis_drueckt": "Übermalte oder fehlende Signatur, fehlende Werkverzeichnis-Nummer, Retuschen, Spannungsrisse und Farbverluste.",
+  "werkverzeichnis": "Lilli Martius, Ethe Stubbe und Hans-Jürgen Stubbe: „Der Maler Hans Peter Feddersen. Leben, Briefe, Gemäldeverzeichnis“ (Neumünster 1966). Darauf beruht das Online-Werkverzeichnis von Gregor v. Bochmann mit Ethe Stubbe, Bärbel Manitz und Berend Harke Gloyer (erste Fassung 2009, zuletzt aktualisiert 2018) mit F-Nummern, Nachträgen und einer Liste von Zweifelsfällen. Weitere Literatur: Dorothee Bieske (1998), Ulrike Wolff-Thomsen (Hrsg., 2015).",
+  "provenienz": "Mehrere Bilder stammen aus der Familie: Christiane Feddersen, Tochter des Malers, und von ihr durch Erbgang an einen Urenkel (Stahl 2022 und 2023). Andere Herkünfte: Pastor A. Lensch in Itzehoe/Plön vor 1966 („Ballade“), die Kunstsammlung eines norddeutschen Finanzunternehmens (Stahl 2023), eine Privatsammlung in Schleswig-Holstein („Priel auf Sylt“). Museen nennen den Nachlass des Malers (bis 1943) und seine zweite Frau Sophie Feddersen als Vorbesitzer."
+ },
+ "leben": {
+  "text": [
+   "Hans Peter Feddersen wurde am 29. Mai 1848 in Westerschnatebüll bei Niebüll geboren, als jüngstes von sechs Kindern. Sein Vater war Landwirt und zeichnete nebenbei Porträtminiaturen; er starb 1860. Ab 1864 lernte der Sohn beim Stuben- und Porzellanmaler Heinrich Andreas Sutor in Niebüll.",
+   "1866 kam er an die Kunstakademie Düsseldorf, zunächst zu Andreas Müller, 1868 in die Landschaftsklasse von Oswald Achenbach. 1871 wechselte er an die Kunstschule Weimar zu Theodor Hagen und schloss Freundschaft mit Stanislaus und Leopold von Kalckreuth. Studienreisen führten ihn nach Sylt, Rügen, Masuren, Italien und Holland.",
+   "1878 wurde er Zeichenlehrer in Bad Kreuznach, 1880 zog er nach Düsseldorf zurück. 1879 heiratete er Margarethe Hansen vom Hof Gottesberg im Kleiseerkoog. 1885 ließ er sich dort auf einem eigenen Hof nieder, dem heutigen Feddersenhof, und blieb bis zu seinem Tod. Nach dem Tod seiner ersten Frau 1908 heiratete er 1909 Sophie Lorenzen.",
+   "Er begann naturalistisch, zeigte um 1900 impressionistische Züge und Einflüsse des Jugendstils und malte im Spätwerk farbintensive Himmel. Er stellte unter anderem auf der Weltausstellung Wien 1873, im Münchner Glaspalast und 1906 auf der Jahrhundertausstellung in Berlin aus. 1910 wurde er Professor, 1926 Mitglied der Preußischen Akademie der Künste; von 1919 bis 1922 leitete er die Schleswig-Holsteinische Kunstgenossenschaft. Mit Emil Nolde verfolgte er trotz räumlicher Nähe, so das Museum Kunst der Westküste, andere künstlerische Ziele.",
+   "1937 wurde eine Einstufung seiner Kunst als „entartet“ abgewendet. Hans Peter Feddersen starb am 13. Dezember 1941 auf seinem Hof im Kleiseerkoog. 1943 zeigte Flensburg eine Nachlassausstellung mit 527 Werken; Retrospektiven folgten 1979 in der Kunsthalle zu Kiel, 1998 in Husum, Flensburg und Niebüll und 2015 im Museum Kunst der Westküste auf Föhr."
+  ],
+  "museen": "Werke unter anderem im Museumsberg Flensburg („Polnisches Dorf“, 1874; „Große Marine Capri“, 1877), in der Kunsthalle zu Kiel („Kampener Dünen“ und „Lister Dünen“, 1872), im Nordfriesischen Museum Nissenhaus Husum („Blanker Hans“, 1902), im Museum Kunst der Westküste in Alkersum auf Föhr („Russischer Wochenmarkt“, 1874; „Fanø-Landschaft“) und in der Alten Nationalgalerie Berlin („Lister Dünen“, 1872).",
+  "timeline": [
+   [
+    "1848",
+    "geboren in Westerschnatebüll"
+   ],
+   [
+    "1864",
+    "Lehre bei einem Stuben- und Porzellanmaler in Niebüll"
+   ],
+   [
+    "1866",
+    "Kunstakademie Düsseldorf, ab 1868 bei Oswald Achenbach"
+   ],
+   [
+    "1871",
+    "Kunstschule Weimar bei Theodor Hagen"
+   ],
+   [
+    "1878",
+    "Zeichenlehrer in Bad Kreuznach"
+   ],
+   [
+    "1885",
+    "Hof im Kleiseerkoog bei Niebüll"
+   ],
+   [
+    "1906",
+    "Jahrhundertausstellung Berlin"
+   ],
+   [
+    "1910",
+    "Professor"
+   ],
+   [
+    "1926",
+    "Mitglied der Preußischen Akademie der Künste"
+   ],
+   [
+    "1941",
+    "gestorben im Kleiseerkoog"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühe Arbeiten (1869–1874)",
+   "d": "Freilichtstudien und erste Bilder aus Düsseldorf, Weimar, Sylt und Masuren, oft klein und mit Ort und Datum bezeichnet.",
+   "bsp": "rund 1.900–5.500 €"
+  },
+  {
+   "t": "Nordfriesische Landschaften 1880–1910",
+   "d": "Marsch, Heide, Dörfer und Höfe um Kleiseerkoog, Deezbüll, Klintum und Niebüll.",
+   "bsp": "„Klintumer Heide“ (1894): rund 15.000 €; „Linden vor meinem Haus“: rund 3.600 €"
+  },
+  {
+   "t": "Luft- und Marschbilder ab 1911",
+   "d": "Farbstarke Himmel über Marsch, Mühlen, Watt und Sylt bis in die späten 1920er Jahre.",
+   "bsp": "„Abendluft“ (1926): rund 4.500 €; „Priel auf Sylt“: rund {max_hammer} €"
+  },
+  {
+   "t": "Reisestudien",
+   "d": "Studien aus Rom (1890) und dem Taunus (1911), Genrebilder aus Masuren.",
+   "bsp": "„Im Park der Villa Borghese“: rund 2.000 €"
+  },
+  {
+   "t": "Zeichnungen, Gouachen, Pastelle",
+   "d": "Bleistiftzeichnungen, Gouachen und Pastelle, meist kleinformatig.",
+   "bsp": "600–2.600 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Hans Peter Feddersen wert?",
+   "a": "Seit 2021 brachten {n_paint} Gemälde und Ölstudien bei Stahl {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Späte Luft- und Marschbilder ab 1911 lagen oft bei 9.500 € und mehr, frühe Arbeiten bis 1874 bei rund 1.900 bis 5.500 €. Dazu kommt das Aufgeld, bei Stahl 26,18 %."
+  },
+  {
+   "q": "Wo wird Feddersen versteigert?",
+   "a": "Fast nur bei {house1} in Hamburg: Alle {n_lots} belegten Lose seit 2021 kamen dort unter den Hammer. Bei anderen großen Häusern ließ sich seit 2021 kein Angebot finden."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "An der Signatur „H. P. Feddersen“ oder dem ligierten Monogramm „HPF“, oft mit Ort und Datum; frühe Studien tragen teils nur „F“. Wichtig ist die Nummer im Werkverzeichnis von Martius/Stubbe (1966) oder im Online-Werkverzeichnis von Gregor v. Bochmann. Für nicht verzeichnete Werke nannte Stahl 2025 Bestätigungen von Gregor Bochmann."
+  },
+  {
+   "q": "Welcher Feddersen ist es?",
+   "a": "Der Maler (1848–1941) wird auch „der Jüngere“ genannt. Sein Vater Hans Peter Feddersen d. Ä. (1788–1860) zeichnete Porträtminiaturen, ein Bildhauer gleichen Namens lebte von 1905 bis 1998. Lebensdaten, Technik und Motiv helfen bei der Zuordnung."
+  },
+  {
+   "q": "Was bringen Zeichnungen und Gouachen?",
+   "a": "Seit 2021 brachten fünf Papierarbeiten bei Stahl 600 bis 2.600 €: eine Bleistiftzeichnung (1873) rund 600 €, Gouachen rund 900 bis 2.400 € und ein Pastell (1911) rund 2.600 €."
+  }
+ ],
+ "methodik_extra": "Alle Lose stammen von Stahl in Hamburg. Stahl zeigt auf Losseiten, Katalog-Ergebnisseiten und der Künstlerseite nur den Erlös mit Aufgeld (22 % zuzüglich Umsatzsteuer = 26,18 %, auf volle hundert Euro gerundet); die Zuschläge sind daraus auf volle hundert Euro zurückgerechnet und geschätzt, die Gegenprobe ergibt jeweils wieder den Erlös. Bei Steigerungen in 50-€-Schritten kann der tatsächliche Zuschlag um 50 € abweichen. Startpreise zeigt Stahl nach dem Verkauf nicht mehr, unverkaufte Lose früherer Auktionen ebenfalls nicht; die Verkaufsquote ist daher nicht aussagekräftig. Viele deutsche Titel stammen aus den Adressen der Stahl-Seiten, weil nur die englischen Losseiten abrufbar waren. „Weg in Deezbüll“: Technik, Maße und Datierung aus dem Stahl-Katalog auf lot-tissimo. Leinwand auf Karton, Holz oder Sperrholz zählt als Ölstudie (karton). Nicht aufgenommen: neun weitere Verkäufe bei Stahl seit September 2021, deren Losnummer oder Technik sich nicht belegen ließ (darunter „Schleuse bei Deezbülleck“ 2022, „Dünen auf Sylt“ 2024, „Gehöft am Wasser“ 2025 und „Altes Haus in Kleiseerkoog“ 2026), Lose vor Mai 2021 (Van Ham 2018, Ketterer bis 2017, Bassenge 2013 und 2019), Werke des Vaters, ein undeutlich monogrammiertes Bild bei Wendl (2022), zugeschriebene Werke und Lose in fremder Währung. Nicht abrufbar: LotSearch, Invaluable, artnet und Ketterers Liste aller Lose; unverkaufte Lose bei Ketterer und Schloss Ahlden sind daher nicht ausgeschlossen.",
+ "quellen": [
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Hans Peter Feddersen (Ergebnisse)",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/4949-hans-peter-feddersen"
+  },
+  {
+   "t": "Auktionshaus Stahl, Auktionen und Sitzungstage",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 183 (26.11.2022)",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/183-kunst-und-antiquitaeten/60"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 199 (25.5.2024), Ergebnisseite",
+   "u": "https://www.auktionshaus-stahl.de/de/katalog/199-25-mai-2024-kunst-auktion/70"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 210 (28.9.2024), Ergebnisseite",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/210-art-of-the-20th-and-21st-century/40"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 236 (24.5.2025), Ergebnisseite",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/236-art-of-the-20th-and-21st-century/40"
+  },
+  {
+   "t": "Auktionshaus Stahl, Auktion 370 (28./29.11.2025)",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/370-28-und-29-november-2025-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl, Auktion 372 (5./6.6.2026)",
+   "u": "https://www.auktionshaus-stahl.de/de/auktionen/372-nachverkauf-5-und-6-juni-2026-kunst-und-schmuck-auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 166 „Priel auf Sylt“ (5.6.2026)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/113955-hans-peter-feddersen-priel-auf-sylt"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 497 „Gewitter über der Marsch“ (28.9.2024)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/109555-hans-peter-feddersen-gewitter-ueber-der-marsch"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite „Hans Peter Feddersen (zugeschr.)“",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/4043-hans-peter-feddersen-zugeschr"
+  },
+  {
+   "t": "lot-tissimo, Stahl-Katalog 27.9.2025 (Technik und Maße Los 491)",
+   "u": "https://www.lot-tissimo.com/de-de/auction-catalogues/stahl/catalogue-id-stahl10076/search-filter?categorycode=OAP&page=2"
+  },
+  {
+   "t": "veryimportantlot.com, Stahl September 2025 (Datum)",
+   "u": "https://veryimportantlot.com/de/auction/auktionshaus-stahl/cat-4960/overview"
+  },
+  {
+   "t": "Ketterer Kunst, verkaufte Werke Hans Peter Feddersen d. J.",
+   "u": "https://www.kettererkunst.de/result.php?kuenstlernr=9745&auswahl=vk&shw=1"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham 17.5.2018, Los 1138 (vor dem Zeitraum)",
+   "u": "https://veryimportantlot.com/en/lot/view/feddersen-hans-peter-1848-westerschnatebull-19-68431"
+  },
+  {
+   "t": "Bassenge, Auktion 113, Los 6933 (31.5.2019, vor dem Zeitraum)",
+   "u": "https://bassenge.com/lots/113/69330"
+  },
+  {
+   "t": "Wendl, Los 3149 „Sonnige Felsenlandschaft“ (2022, nicht aufgenommen)",
+   "u": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/34735/sonnige-felsenlandschaft"
+  },
+  {
+   "t": "Schloss Ahlden, Auktion 192, Los 2680 (Feddersen d. Ä.)",
+   "u": "https://www.schloss-ahlden.de/de/bidding/192-internationale-kunstauktion-teil-iii-185/2680-drei-portraetminiaturen-69024"
+  },
+  {
+   "t": "Gregor v. Bochmann u. a.: Online-Werkverzeichnis Hans Peter Feddersen",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/home"
+  },
+  {
+   "t": "Online-Werkverzeichnis: Biographische Daten (nach Stubbe)",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/html/BiographischeDaten/index.html"
+  },
+  {
+   "t": "Online-Werkverzeichnis: Vorwort (Nummern, Zweifelsfälle)",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/html/Vorwort.html"
+  },
+  {
+   "t": "Bärbel Manitz: Essay im Online-Werkverzeichnis",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/html/Essay-Manitz/index.html"
+  },
+  {
+   "t": "Online-Werkverzeichnis: Sammlung Kunsthalle zu Kiel",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/collection/Kiel/"
+  },
+  {
+   "t": "Online-Werkverzeichnis: Sammlung Museumsberg Flensburg",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/collection/Flensburg/"
+  },
+  {
+   "t": "Online-Werkverzeichnis: Sammlung Nissenhaus Husum",
+   "u": "https://gregor.bochmann.ca/malerfeddersen/collection/Husum/"
+  },
+  {
+   "t": "Wikipedia: Hans Peter Feddersen (Maler)",
+   "u": "https://de.wikipedia.org/wiki/Hans_Peter_Feddersen_(Maler)"
+  },
+  {
+   "t": "Wikipedia: Hans Peter Feddersen (Begriffsklärung)",
+   "u": "https://de.wikipedia.org/wiki/Hans_Peter_Feddersen"
+  },
+  {
+   "t": "Museum Kunst der Westküste: Ausstellung „Von Luft und Licht. Von Wind und Wolken“ (2015)",
+   "u": "https://www.mkdw.de/en/exhibition/hans-peter-feddersen-light-and-air-wind-and-clouds"
+  },
+  {
+   "t": "Museum Kunst der Westküste, Sammlung: „Fanø-Landschaft“",
+   "u": "https://mkdw.zetcom.net/en/collection/item/100000495"
+  },
+  {
+   "t": "Museum Kunst der Westküste, Sammlung: „Pusteblumen“ (1880)",
+   "u": "https://mkdw.zetcom.net/en/collection/item/100001785"
+  },
+  {
+   "t": "Staatliche Museen zu Berlin (museum-digital): „Lister Dünen“, 1872",
+   "u": "https://smb.museum-digital.de/pdf/object/143106.pdf?lang=de"
+  },
+  {
+   "t": "museen-sh.de: „Honjens“, 1884 (Museumsberg Flensburg)",
+   "u": "https://www.museen-sh.de/objekte/DE-MUS-045414/lido/6314"
+  }
+ ],
+ "euro_ok": [
+  "50"
+ ],
+ "lots": [
+  {
+   "house": "Stahl",
+   "date": "2021-09-25",
+   "sale": "352 Kunst und Antiquitäten",
+   "lot": "520",
+   "title": "Ballade",
+   "year": "um 1919",
+   "tech": "Öl auf Papier auf Karton",
+   "medium": "karton",
+   "h": 37,
+   "w": 55,
+   "hammer": 13000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/101922-hans-peter-feddersen-ballade",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 16.400 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 16400 ÷ 1,2618 = 12997 → 13000 €; Gegenprobe 13000 × 1,2618 = 16403,4 → 16400 €. Datum: Katalog 153 auf der Losseite mit 25.9.2021 (Auktion 24./25.9.2021). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Verso betitelt. Provenienz: Pastor A. Lensch, Itzehoe/Plön vor 1966; zuletzt Familie des Künstlers. WVZ Bochmann F0964, Martius/Stubbe 964."
+  },
+  {
+   "house": "Stahl",
+   "date": "2021-09-25",
+   "sale": "352 Kunst und Antiquitäten",
+   "lot": "521",
+   "title": "Atelier von Süden im Herbst",
+   "year": "1894",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 40,
+   "w": 50,
+   "hammer": 7000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://auktionshaus-stahl.de/en/article/101921-hans-peter-feddersen-the-artist-s-studio",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 8.800 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 8800 ÷ 1,2618 = 6974 → 7000 € (bei 50-€-Schritten wäre auch 6950 € möglich); Gegenprobe 7000 × 1,2618 = 8832,6 → 8800 €. Datum: Katalog 153 auf der Losseite mit 25.9.2021 (Auktion 24./25.9.2021). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Englischer Katalogtitel „The Artist's Studio“; deutscher Titel aus Stahl-URL (atelier-von-sueden-im-herbst). L. u. sign. und dat. „HP Feddersen Kleiseerkoog 94“ (Jahr daraus). Provenienz: aus der Familie des Künstlers. WVZ Bochmann F0491, Martius/Stubbe 491. Leinwand auf Karton als Ölstudie (karton) gezählt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "417",
+   "title": "Alter Mann",
+   "year": "1874",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 28.5,
+   "w": 23.5,
+   "hammer": 1900,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/artist/4949-hans-peter-feddersen",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 2.400 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 2400 ÷ 1,2618 = 1902 → 1900 €; Gegenprobe 1900 × 1,2618 = 2397,4 → 2400 €. Datum: Katalogseite 183 „Am 26. November 2022 fand die Auktion Kunst und Antiquitäten statt“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Ergebnis 2.400 € nur auf der Stahl-Künstlerseite (Liste „From past auctions“, Katalog „Art and Antiques (11/2022)“); die Losseite https://www.auktionshaus-stahl.de/en/article/105039-hans-peter-feddersen-old-man zeigt Los-Nr., Technik, Maße, aber keinen Ergebnisbetrag. O. r. sign. und dat. „HP Fed Weimar 15/1 74“. Provenienz: Christiane Feddersen, Tochter des Künstlers; durch Erbgang an den Einlieferer (Urenkel). WVZ Bochmann 115, Martius/Stubbe 115. Zustand: min. besch."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "418",
+   "title": "Blick von meiner Werft",
+   "year": "1911",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 115,
+   "w": 76,
+   "hammer": 20000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/105043-hans-peter-feddersen-blick-von-meiner-werft",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 25.200 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 25200 ÷ 1,2618 = 19971 → 20000 € (bei 50-€-Schritten wäre auch 19950 € möglich); Gegenprobe 20000 × 1,2618 = 25236,0 → 25200 €. Datum: Katalogseite 183 „Am 26. November 2022 fand die Auktion Kunst und Antiquitäten statt“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. R. u. sign. und dat. „HP Feddersen Kleis.koog 1911“, der Tochter Christiane gewidmet. Provenienz: Geschenk an Christiane Feddersen 10.3.1911, durch Erbgang an den Einlieferer (Urenkel). WVZ Bochmann 790, Martius/Stubbe 790. Zustand: min. rest. (engl. Titel „The Artist's Garden“)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "419",
+   "title": "Herbst",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 42,
+   "w": 34.5,
+   "hammer": 10000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/105044-hans-peter-feddersen-autumn",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 12.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 12600 ÷ 1,2618 = 9986 → 10000 € (bei 50-€-Schritten wäre auch 9950 € möglich); Gegenprobe 10000 × 1,2618 = 12618,0 → 12600 €. Datum: Katalogseite 183 „Am 26. November 2022 fand die Auktion Kunst und Antiquitäten statt“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Autumn“; deutscher Titel aus Stahl-URL (herbst). L. u. sign. „HP Feddersen Kl. Koog“. Provenienz: Christiane Feddersen; durch Erbgang an den Einlieferer (Urenkel). Kein WVZ-Nr. genannt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "422",
+   "title": "Luft über der Marsch",
+   "year": "um 1912",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 35.5,
+   "w": 29.5,
+   "hammer": 9500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/105042-hans-peter-feddersen-landscape-with-trees",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 12.000 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 12000 ÷ 1,2618 = 9510 → 9500 €; Gegenprobe 9500 × 1,2618 = 11987,1 → 12000 €. Datum: Katalogseite 183 „Am 26. November 2022 fand die Auktion Kunst und Antiquitäten statt“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Landscape with Trees“; deutscher Titel aus Stahl-URL (luft-ueber-der-marsch). R. u. monogr. „HPF“. Provenienz: Christiane Feddersen; durch Erbgang an den Einlieferer (Urenkel). WVZ Bochmann 853, Martius/Stubbe 853."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "423",
+   "title": "Ziegelei mit Göpelplatz",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 38,
+   "w": 71,
+   "hammer": 2500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/105004-hans-peter-feddersen-ziegelei-mit-goepelplatz",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 3.200 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 3200 ÷ 1,2618 = 2536 → 2500 € (bei 50-€-Schritten wäre auch 2550 € möglich); Gegenprobe 2500 × 1,2618 = 3154,5 → 3200 €. Datum: Katalogseite 183 „Am 26. November 2022 fand die Auktion Kunst und Antiquitäten statt“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Brick manufacture with horse-capstan“. Losseite nennt Los-Nr. 423, aber keine Auktion; Auktion/Datum über die Stahl-Künstlerseite (Katalog „Art and Antiques (11/2022)“) und die Losnummernfolge 417–423 im Katalog 183. R. u. monogr. „HPF“. WVZ Bochmann F0465, Martius/Stubbe 465. Zustand: min. Farbverluste."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-02-25",
+   "sale": "358 Kunstsammlung eines norddeutschen Finanzunternehmens",
+   "lot": "229",
+   "title": "Mühle im Walde",
+   "year": "1870",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 85.5,
+   "hammer": 4500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/105807-hans-peter-feddersen-muehle-im-walde",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 5.700 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 5700 ÷ 1,2618 = 4517 → 4500 € (bei 50-€-Schritten wäre auch 4550 € möglich); Gegenprobe 4500 × 1,2618 = 5678,1 → 5700 €. Datum: Auktionsname „25. Februar 2023: Kunstsammlung eines norddeutschen Finanzunternehmens“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. L. u. sign. und dat. „H. P. Feddersen Dsf 1870“ (Düsseldorfer Zeit). WVZ Bochmann F 30, Martius/Stubbe 30. Zustand: min. Ret."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-02-25",
+   "sale": "358 Kunstsammlung eines norddeutschen Finanzunternehmens",
+   "lot": "230",
+   "title": "Mühle in den Dünen",
+   "year": "1873",
+   "tech": "Bleistiftzeichnung",
+   "medium": "papier",
+   "h": 10,
+   "w": 25,
+   "hammer": 600,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/105830-hans-peter-feddersen-mill-in-the-dunes",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 800 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 800 ÷ 1,2618 = 634 → 600 € (bei 50-€-Schritten wäre auch 650 € möglich); Gegenprobe 600 × 1,2618 = 757,1 → 800 €. Datum: Auktionsname „25. Februar 2023: Kunstsammlung eines norddeutschen Finanzunternehmens“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Mill in the Dunes“; deutscher Titel aus Stahl-URL. Dat. 1873, l. u. bez. Passepartout, unter Glas gerahmt, ungeöffnet. Kein WVZ-Nr. genannt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "361 Kunst-Auktion",
+   "lot": "369",
+   "title": "Linden vor meinem Haus",
+   "year": "1896",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 49.5,
+   "w": 34.5,
+   "hammer": 3600,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/105041-hans-peter-feddersen-linden-vor-meinem-haus",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 4.500 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 4500 ÷ 1,2618 = 3566 → 3600 € (bei 50-€-Schritten wäre auch 3550 € möglich); Gegenprobe 3600 × 1,2618 = 4542,5 → 4500 €. Datum: Katalog 193 „Kunst-Auktion“ 23.9.2023 laut Losseite (Auktion 22./23.9.2023). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. R. u. sign. und dat. 26. Okt. 96. Provenienz: Christiane Feddersen; durch Erbgang an den Einlieferer (Urenkel). WVZ Bochmann 517, Martius/Stubbe 517."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "361 Kunst-Auktion",
+   "lot": "370",
+   "title": "Im Park der Villa Borghese",
+   "year": "1890?",
+   "tech": "Öl auf Papier auf Holz",
+   "medium": "karton",
+   "h": 38.5,
+   "w": 22.5,
+   "hammer": 2000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/105045-hans-peter-feddersen-im-park-der-villa-borghese",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 2.500 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 2500 ÷ 1,2618 = 1981 → 2000 € (bei 50-€-Schritten wäre auch 1950 € möglich); Gegenprobe 2000 × 1,2618 = 2523,6 → 2500 €. Datum: Katalog 193 „Kunst-Auktion“ 23.9.2023 laut Losseite (Auktion 22./23.9.2023). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. R. u. monogr. „F“, l. u. „dat. probably 28. Mai 90“ (Jahr daher unsicher), verso bez. „Villa Borghese“. Provenienz: Christiane Feddersen; durch Erbgang an den Einlieferer (Urenkel). Zustand: etwas besch. Kein WVZ-Nr. genannt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-05-25",
+   "sale": "364 Kunst-Auktion",
+   "lot": "575",
+   "title": "Birkenwald",
+   "year": "1900",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 66,
+   "w": 48,
+   "hammer": 6500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/109126-hans-peter-feddersen-birch-wood",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 8.200 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 8200 ÷ 1,2618 = 6499 → 6500 €; Gegenprobe 6500 × 1,2618 = 8201,7 → 8200 €. Datum: Katalogname „25. Mai 2024: Kunst-Auktion“; Stahl-Auktionsliste: 364, Kunst 25.05.2024. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Birch Wood“; deutscher Titel laut Katalog-Ergebnisseite 199. R. u. sign. und dat. „HP Feddersen 1900“. Zustand: kl. Rest. Kein WVZ-Nr. genannt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "497",
+   "title": "Gewitter über der Marsch",
+   "year": "1917",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 31.5,
+   "w": 38.5,
+   "hammer": 22000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/109555-hans-peter-feddersen-gewitter-ueber-der-marsch",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 27.800 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 27800 ÷ 1,2618 = 22032 → 22000 € (bei 50-€-Schritten wäre auch 22050 € möglich); Gegenprobe 22000 × 1,2618 = 27759,6 → 27800 €. Datum: Stahl-Auktionsliste /de/auktionen: „Kunst des 20. und 21. Jahrhunderts 28.09.2024“ (Auktion 27./28.9.2024). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Thunderstorm over the Marsh“; deutscher Titel aus Stahl-URL. R. u. sign. und dat. „H. P. Feddersen 1917“. WVZ Bochmann F 0923, Martius/Stubbe 923. Bestätigt durch Katalog-Ergebnisseite 210, S. 5/7 (Los 497, 27.800 €)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-03-01",
+   "sale": "367 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "540",
+   "title": "Scheunentor",
+   "tech": "Gouache",
+   "medium": "papier",
+   "h": 29,
+   "w": 22.5,
+   "hammer": 2400,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/110546-hans-peter-feddersen-barn",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 3.000 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 3000 ÷ 1,2618 = 2378 → 2400 € (bei 50-€-Schritten wäre auch 2350 € möglich); Gegenprobe 2400 × 1,2618 = 3028,3 → 3000 €. Datum: Stahl-Auktionsliste: 367, Kunst 01.03.2025 (Auktion 28.2./1.3.2025). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Barn“; deutscher Titel aus Stahl-URL (scheunentor). R. u. monogr. „HPF“. WVZ Bochmann F1571. Passepartout, unter Glas, ungeöffnet."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "482",
+   "title": "Kleiseerkoog mit Wolkenhimmel",
+   "year": "1913",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 35,
+   "w": 44,
+   "hammer": 9500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/110543-hans-peter-feddersen-kleiseerkoog",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 12.000 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 12000 ÷ 1,2618 = 9510 → 9500 €; Gegenprobe 9500 × 1,2618 = 11987,1 → 12000 €. Datum: Stahl-Auktionsliste: 368, Kunst 24.05.2025 (Auktion 23./24.5.2025). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Kleiseerkoog“; deutscher Titel aus Stahl-URL auf der Künstlerseite (kleiseerkoog-mit-wolkenhimmel). L. u. monogr. und dat. „HPF 1913“. WVZ Bochmann F0874. Zustand: winzige Retuschen. Bestätigt durch Katalog-Ergebnisseite 236, S. 5/8."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "484",
+   "title": "Viehweide",
+   "year": "1870",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 22,
+   "w": 41,
+   "hammer": 4400,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://auktionshaus-stahl.de/en/article/110544-hans-peter-feddersen-cattle",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 5.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 5600 ÷ 1,2618 = 4438 → 4400 € (bei 50-€-Schritten wäre auch 4450 € möglich); Gegenprobe 4400 × 1,2618 = 5551,9 → 5600 €. Datum: Stahl-Auktionsliste: 368, Kunst 24.05.2025 (Auktion 23./24.5.2025). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Cattle“; deutscher Titel aus Stahl-URL (viehweide). L. u. bez. und dat. „Kleiseerkoog September 70 F.“. WVZ Bochmann F0053."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "485",
+   "title": "Birken",
+   "year": "1930",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 35.5,
+   "w": 25.5,
+   "hammer": 6000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://auktionshaus-stahl.de/en/article/111528-hans-peter-feddersen-birken",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 7.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 7600 ÷ 1,2618 = 6023 → 6000 € (bei 50-€-Schritten wäre auch 6050 € möglich); Gegenprobe 6000 × 1,2618 = 7570,8 → 7600 €. Datum: Stahl-Auktionsliste: 368, Kunst 24.05.2025 (Auktion 23./24.5.2025). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Birch Trees“. L. u. monogr. „HPF“, r. u. dat. 1930. WVZ Bochmann F1251. Zustand: altersbedingte Spannungsrisse."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-05-24",
+   "sale": "368 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "487",
+   "title": "Wald im Nebel im Taunus",
+   "year": "1911",
+   "tech": "Gouache",
+   "medium": "papier",
+   "h": 32,
+   "w": 23.5,
+   "hammer": 1300,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111527-hans-peter-feddersen-wald-im-nebel-im-taunus",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 1.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 1600 ÷ 1,2618 = 1268 → 1300 € (bei 50-€-Schritten wäre auch 1250 € möglich); Gegenprobe 1300 × 1,2618 = 1640,3 → 1600 €. Datum: Stahl-Auktionsliste: 368, Kunst 24.05.2025 (Auktion 23./24.5.2025). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Misty forest in the Taunus“. R. u. monogr. und dat. „HPF. 1911“, l. u. bez. „Taunus“. WVZ Bochmann F0825. Passepartout, gerahmt, ungeöffnet."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "485",
+   "title": "Klintumer Heide",
+   "year": "1894",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 49.5,
+   "w": 70.5,
+   "hammer": 15000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112152-hans-peter-feddersen-klintumer-heide",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 18.900 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 18900 ÷ 1,2618 = 14979 → 15000 € (bei 50-€-Schritten wäre auch 14950 € möglich); Gegenprobe 15000 × 1,2618 = 18927,0 → 18900 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Klintum Heath“; deutscher Titel laut lot-tissimo-Katalog. R. u. sign. und dat. „HP Feddersen 1894“, betitelt. Zustand: unauffällig rest. Kein WVZ-Nr. genannt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "486",
+   "title": "Herbststurm",
+   "year": "um 1885",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 48,
+   "w": 69,
+   "hammer": 8000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112151-hans-peter-feddersen-herbststurm",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 10.100 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 10100 ÷ 1,2618 = 8004 → 8000 €; Gegenprobe 8000 × 1,2618 = 10094,4 → 10100 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Autumn Storm“. R. u. sign. und dat. „H. P. Feddersen Sept. 8.“. WVZ Bochmann 403. Zustand: kl. Farbverluste."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "487",
+   "title": "Landschaft mit Mühle",
+   "year": "1911",
+   "tech": "Pastell",
+   "medium": "papier",
+   "h": 26,
+   "w": 35,
+   "hammer": 2600,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/de/artikel/110545-hans-peter-feddersen-landschaft-mit-muehle",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 3.300 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 3300 ÷ 1,2618 = 2615 → 2600 € (bei 50-€-Schritten wäre auch 2650 € möglich); Gegenprobe 2600 × 1,2618 = 3280,7 → 3300 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. R. u. sign. und dat. „HP Feddersen 1911“. WVZ Bochmann 808. Unter Glas gerahmt, ungeöffnet."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "488",
+   "title": "Mittagsstille",
+   "year": "1911",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 45,
+   "w": 55.5,
+   "hammer": 4400,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111435-hans-peter-feddersen-mittagsstille",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 5.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 5600 ÷ 1,2618 = 4438 → 4400 € (bei 50-€-Schritten wäre auch 4450 € möglich); Gegenprobe 4400 × 1,2618 = 5551,9 → 5600 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Midday Silence“. L. u. sign. „H. P. Feddersen“, verso betitelt. WVZ Bochmann 800. Zustand: kl. Retusche."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "489",
+   "title": "Luftstudie",
+   "year": "1869",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 31.5,
+   "w": 17.5,
+   "hammer": 2000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://auktionshaus-stahl.de/en/article/110548-hans-peter-feddersen-luftstudie",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 2.500 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 2500 ÷ 1,2618 = 1981 → 2000 € (bei 50-€-Schritten wäre auch 1950 € möglich); Gegenprobe 2000 × 1,2618 = 2523,6 → 2500 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Study of Sky“. L. u. monogr. und dat. „HPF 1869“, unter Glas gerahmt, ungeöffnet. WVZ Bochmann 11."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "490",
+   "title": "Mühle im Kleiseerkoog, Luftstimmung II",
+   "year": "1911",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 43.5,
+   "w": 52,
+   "hammer": 15000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111433-hans-peter-feddersen-mill-in-kleiseerkoog-aerial-view-ii",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 18.900 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 18900 ÷ 1,2618 = 14979 → 15000 € (bei 50-€-Schritten wäre auch 14950 € möglich); Gegenprobe 15000 × 1,2618 = 18927,0 → 18900 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Mill in Kleiseerkoog, aerial view II“; deutscher Titel aus Stahl-URL (muehle-im-kleiseerkoog-luftstimmung-ii). R. u. monogr. „HPF“. WVZ Bochmann 809."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "369 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "491",
+   "title": "Weg in Deezbüll",
+   "year": "1898",
+   "tech": "Öl auf Leinwand auf Karton",
+   "medium": "karton",
+   "h": 38,
+   "w": 51,
+   "hammer": 12000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/artist/4949-hans-peter-feddersen",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 15.100 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 15100 ÷ 1,2618 = 11967 → 12000 € (bei 50-€-Schritten wäre auch 11950 € möglich); Gegenprobe 12000 × 1,2618 = 15141,6 → 15100 €. Datum: Stahl-Auktionsliste: 369, Kunst 27.09.2025; lot-tissimo: „Beendet am 27. Sep 2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Ergebnis 15.100 € von der Stahl-Künstlerseite (Katalog „Art of the 20th and 21st Century (09/2025)“). Los-Nr. 491, Technik „Öl/Leinwand/Karton“, Maße 38 x 51 cm und Datierung 1898 aus dem lot-tissimo-Katalog der Auktion (https://www.lot-tissimo.com/de-de/auction-catalogues/stahl/catalogue-id-stahl10076/search-filter?categorycode=OAP&page=2, Losseite dort: https://www.lot-tissimo.com/de-de/auction-catalogues/stahl/catalogue-id-stahl10076/lot-2846d63f-5f9d-4707-8334-b34f00ce0b56). Stahl-Losseite (…/111525-hans-peter-feddersen-weg-in-deezbuell) wurde vom Abrufwerkzeug abgelehnt (PROVENANCE_REQUIRED)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-11-29",
+   "sale": "370 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "451",
+   "title": "Landschaft mit zwei großen Kühen",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 83.5,
+   "w": 111.5,
+   "hammer": 3500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112493-hans-peter-feddersen-landscape-with-two-cows",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 4.400 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 4400 ÷ 1,2618 = 3487 → 3500 € (bei 50-€-Schritten wäre auch 3450 € möglich); Gegenprobe 3500 × 1,2618 = 4416,3 → 4400 €. Datum: Stahl-Auktionsseite 370: „Kunst des 20. und 21. Jahrhunderts 29.11.2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Landscape with two Cows“; deutscher Titel aus Stahl-URL. R. u. monogr. „HPF“, Monogramm übermalt. Echtheit von Gregor Bochmann bestätigt; Aufnahme ins WVZ angekündigt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-11-29",
+   "sale": "370 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "452",
+   "title": "Melmasälisches Haus",
+   "year": "um 1874",
+   "tech": "Öl auf Papier auf Holz",
+   "medium": "karton",
+   "h": 47,
+   "w": 68,
+   "hammer": 2800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112494-hans-peter-feddersen-thatched-houses",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 3.500 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 3500 ÷ 1,2618 = 2774 → 2800 € (bei 50-€-Schritten wäre auch 2750 € möglich); Gegenprobe 2800 × 1,2618 = 3533,0 → 3500 €. Datum: Stahl-Auktionsseite 370: „Kunst des 20. und 21. Jahrhunderts 29.11.2025“. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Thatched Houses“; deutscher Titel aus Stahl-URL der Künstlerseite (melmasaelisches-haus), Umlaut rekonstruiert. R. u. monogr. „HPF“. Echtheit von Gregor Bochmann bestätigt; WVZ Bochmann F0118. Zustand: kl. Retuschen. Titel aus der Adresse der Stahl-Seite („melmasaelisches-haus“), Schreibweise mit Umlaut rekonstruiert."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "371 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "440",
+   "title": "Waldecke",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 69,
+   "w": 51.5,
+   "hammer": 8500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113552-hans-peter-feddersen-waldecke",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 10.700 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 10700 ÷ 1,2618 = 8480 → 8500 € (bei 50-€-Schritten wäre auch 8450 € möglich); Gegenprobe 8500 × 1,2618 = 10725,3 → 10700 €. Datum: Stahl-Auktionsliste: „Kunst des 20. und 21. Jahrhunderts 07.03.2026“ (Auktion 6./7.3.2026). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Landscape“; deutscher Titel aus Stahl-URL (waldecke). L. u. sign. „H. P. Feddersen Kleiseerkoog“. WVZ Bochmann F1314."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "371 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "442",
+   "title": "Abendluft",
+   "year": "1926",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "karton",
+   "h": 29,
+   "w": 48,
+   "hammer": 4500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113143-hans-peter-feddersen-evening",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 5.700 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 5700 ÷ 1,2618 = 4517 → 4500 € (bei 50-€-Schritten wäre auch 4550 € möglich); Gegenprobe 4500 × 1,2618 = 5678,1 → 5700 €. Datum: Stahl-Auktionsliste: „Kunst des 20. und 21. Jahrhunderts 07.03.2026“ (Auktion 6./7.3.2026). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Evening“; deutscher Titel aus Stahl-URL (abendluft). L. u. monogr. „HPF“, verso betitelt und nummeriert 99. WVZ Bochmann F1170. Zustand: kl. Retuschen."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "371 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "443",
+   "title": "Felsen im Taunus",
+   "year": "1911",
+   "tech": "Gouache",
+   "medium": "papier",
+   "h": 34,
+   "w": 23,
+   "hammer": 900,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111526-hans-peter-feddersen-felsen-im-taunus",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 1.100 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 1100 ÷ 1,2618 = 872 → 900 € (bei 50-€-Schritten wäre auch 850 € möglich); Gegenprobe 900 × 1,2618 = 1135,6 → 1100 €. Datum: Stahl-Auktionsliste: „Kunst des 20. und 21. Jahrhunderts 07.03.2026“ (Auktion 6./7.3.2026). Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Rocks in the Taunus“. L. u. monogr. und dat. „HPFeddersen Nov. 11.“, r. u. bez. „Taunus“. WVZ Bochmann F0828. Ungeöffnet."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-06-05",
+   "sale": "372 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "165",
+   "title": "Portefees Haus in Niebüll",
+   "year": "1888",
+   "tech": "Öl auf Leinwand auf Sperrholz",
+   "medium": "karton",
+   "h": 39,
+   "w": 54,
+   "hammer": 4400,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113993-hans-peter-feddersen-portefees-house",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 5.600 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 5600 ÷ 1,2618 = 4438 → 4400 € (bei 50-€-Schritten wäre auch 4450 € möglich); Gegenprobe 4400 × 1,2618 = 5551,9 → 5600 €. Datum: Stahl-Auktionsseite 372: Kunst des 20. und 21. Jahrhunderts am 5. Juni 2026. Losseite heute unter „Aftersale 5 and 6 June 2026“ geführt; ob im Saal oder im Nachverkauf verkauft, zeigt die Seite nicht. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Portefees House“, Technik „Oil/canvas/Pwood“; deutscher Titel aus Stahl-URL (portefees-haus-in-niebuell). R. u. monogr. „HPF“. WVZ Bochmann F 438. Zustand: kl. Retusche."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-06-05",
+   "sale": "372 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "166",
+   "title": "Priel auf Sylt",
+   "year": "1926",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 84,
+   "w": 113,
+   "hammer": 26000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113955-hans-peter-feddersen-priel-auf-sylt",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 32.800 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 32800 ÷ 1,2618 = 25995 → 26000 €; Gegenprobe 26000 × 1,2618 = 32806,8 → 32800 €. Datum: Stahl-Auktionsseite 372: Kunst des 20. und 21. Jahrhunderts am 5. Juni 2026. Losseite heute unter „Aftersale 5 and 6 June 2026“ geführt; ob im Saal oder im Nachverkauf verkauft, zeigt die Seite nicht. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Sylt“; deutscher Titel aus Stahl-URL (priel-auf-sylt). L. u. monogr. und dat. „HPF 1926“. Provenienz: Privatsammlung Schleswig-Holstein. WVZ Bochmann F 1173. Ungerahmt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-06-05",
+   "sale": "372 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "167",
+   "title": "Blühende Wiese",
+   "year": "1872",
+   "tech": "Öl auf Leinwand auf Holz",
+   "medium": "karton",
+   "h": 19,
+   "w": 30.5,
+   "hammer": 5500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113956-hans-peter-feddersen-meadow-in-bloom",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 6.900 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 6900 ÷ 1,2618 = 5468 → 5500 € (bei 50-€-Schritten wäre auch 5450 € möglich); Gegenprobe 5500 × 1,2618 = 6939,9 → 6900 €. Datum: Stahl-Auktionsseite 372: Kunst des 20. und 21. Jahrhunderts am 5. Juni 2026. Losseite heute unter „Aftersale 5 and 6 June 2026“ geführt; ob im Saal oder im Nachverkauf verkauft, zeigt die Seite nicht. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Meadow in Bloom“. O. r. monogr. „F Weimar Mai 1872“. WVZ Bochmann F 61. Ungerahmt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-06-05",
+   "sale": "372 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "168",
+   "title": "Friesische Bauernhäuser",
+   "year": "um 1919",
+   "tech": "Öl auf Papier auf Holz",
+   "medium": "karton",
+   "h": 24.5,
+   "w": 29.5,
+   "hammer": 2000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113994-hans-peter-feddersen-frisian-houses",
+   "note": "Stahl zeigt „Ergebnis/Proceeds : 2.500 €“ (Erlös inkl. 22 % Aufgeld + USt.). Zuschlag = 2500 ÷ 1,2618 = 1981 → 2000 € (bei 50-€-Schritten wäre auch 1950 € möglich); Gegenprobe 2000 × 1,2618 = 2523,6 → 2500 €. Datum: Stahl-Auktionsseite 372: Kunst des 20. und 21. Jahrhunderts am 5. Juni 2026. Losseite heute unter „Aftersale 5 and 6 June 2026“ geführt; ob im Saal oder im Nachverkauf verkauft, zeigt die Seite nicht. Startpreis (Aufrufpreis) auf der Losseite nach Verkauf nicht angezeigt. Engl. Titel „Frisian Houses“; deutscher Titel aus Stahl-URL. R. u. monogr. „HPF“. WVZ Bochmann F 956. Zustand: unauffällige Randeinrisse."
+  }
+ ]
+}
