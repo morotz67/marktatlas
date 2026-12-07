@@ -399,7 +399,8 @@
    "slug": "otto-niemeyer-holstein",
    "name": "Otto Niemeyer-Holstein",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-07T23:11:49Z"
   },
   {
    "slug": "arthur-illies",
