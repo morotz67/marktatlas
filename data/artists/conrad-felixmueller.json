@@ -1,0 +1,780 @@
+{
+ "slug": "conrad-felixmueller",
+ "name": "Conrad Felixmüller",
+ "status": "published",
+ "region": "mitte",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1897-05-21",
+  "place": "Dresden",
+  "text": "21. Mai 1897 Dresden"
+ },
+ "death": {
+  "date": "1977-03-24",
+  "place": "Berlin",
+  "text": "24. März 1977 Berlin-Zehlendorf"
+ },
+ "same_as": [
+  "https://en.wikipedia.org/wiki/Conrad_Felixm%C3%BCller",
+  "https://d-nb.info/gnd/118532391",
+  "https://www.deutsche-biographie.de/sfz108840.html"
+ ],
+ "sort_name": "Felixmüller",
+ "split_year": 2024,
+ "ort": "Dresden",
+ "list_line": "Dresdner Expressionist · frühe Gemälde 45.000–{max_hammer} €",
+ "lead": "Maler und Grafiker aus Dresden, Mitgründer der Dresdner Sezession Gruppe 1919. Er malte Bildnisse, Arbeiter und Landschaften und lehrte nach dem Krieg in Halle. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Zeichenkurse an der Kunstgewerbeschule Dresden 1911–1912; ab 1912 Privatschule Ferdinand Dorsch und Kunstakademie Dresden bei Carl Bantzer, bis 1915"
+  ],
+  [
+   "Kreis",
+   "1917 Mitgründer der Zeitschrift „Menschen“; Mitgründer der Dresdner Sezession Gruppe 1919, Mitglied der Novembergruppe"
+  ],
+  [
+   "Lehrtätigkeit",
+   "ab 1949 Professor für Zeichnen und Malen an der Universität Halle"
+  ],
+  [
+   "Hauptmotive",
+   "Bildnisse von Familie, Freunden und Zeitgenossen, Arbeiter und Bergleute, Landschaften um Klotzsche bei Dresden; später Landschaften und Stillleben"
+  ],
+  [
+   "Werkverzeichnis",
+   "Gemälde: Monographie und Werkverzeichnis der Gemälde, Köln 1996 (zitiert als „Spielmann“ oder „Felixmüller“ mit Nummer); Druckgrafik: Söhn, 1975, 2. Auflage 1987"
+  ]
+ ],
+ "marktwert": "Frühe Gemälde (1914–1921) 45.000–{max_hammer} € Zuschlag, spätere Bilder 2.700–22.000 €, Druckgrafik 550–10.000 €",
+ "absatzmarkt": "München für frühe Gemälde, Köln, Hamburg und Berlin für späte Bilder und Grafik",
+ "headline": "Frühe Gemälde 45.000 bis {max_hammer} €, späte Bilder 2.700 bis 22.000 €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. Der Markt ist zweigeteilt. Fünf expressionistische Gemälde aus den Jahren 1914 bis 1921 brachten bei Ketterer 45.000 bis {max_hammer} €; den höchsten Zuschlag erzielte „{max_title}“ im Dezember {max_year}. Drei spätere Bilder von 1937 bis 1974 lagen bei 2.700 bis 22.000 €, Aquarelle und Zeichnungen bei 3.000 bis 4.800 €, Druckgrafik bei 550 bis 10.000 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_house2} €",
+   "Median-Zuschlag der frühen Gemälde (1914–1921) bei {house2}"
+  ],
+  [
+   "2.700–22.000 €",
+   "Zuschläge für drei späte Bilder von 1937 bis 1974"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend ist die Entstehungszeit. Die gesuchten Bilder stammen aus der expressionistischen Zeit bis etwa 1921: Bildnisse wie das „Bildnis der Mutter“ (1915) oder das „Portrait Oskar Elsner“ (1921) und Landschaften wie „Herbst in Klotzsche“ (1920). Sie brachten bei Ketterer 45.000 bis {max_hammer} € Zuschlag. Spätere Bilder lagen deutlich niedriger: „Die Handarbeit“ (1937) bei Van Ham 22.000 €, eine Ostsee-Landschaft von 1953 5.500 €, ein kleines Stillleben von 1974 bei Stahl rund 2.700 €.",
+   "Auch frühe Bilder finden nicht immer einen Käufer. „Kornpuppen in trüber Landschaft (Klotzsche)“ von 1925 bot Lempertz im Dezember 2021 für 80.000–90.000 € an; die Losseite zeigt kein Ergebnis. Christie's in London verkaufte das Bild im März 2023 für 35.280 £ mit Aufgeld. Grisebach bot im Juni 2025 das „Selbstbildnis, Pfeife rauchend“ von 1921 für 150.000–200.000 € an, ebenfalls ohne Ergebnis auf der Losseite.",
+   "Druckgrafik ist ein eigener Markt. Belegt sind Zuschläge von 550 € für die Radierung „Kind am Fenster“ bis 10.000 € für einen Probedruck des Farbholzschnitts „Versammlungsredner“. Die meisten Blätter wurden mit 600 bis 1.500 € geschätzt."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses. Bei Van Ham sind es 32 % (laut Losseiten), bei Ketterer seit Oktober 2025 bei Regelbesteuerung 29 % zuzüglich Umsatzsteuer und bei Differenzbesteuerung 34 % (laut Versteigerungsbedingungen), bei Stahl 22 % zuzüglich Umsatzsteuer. Weil Felixmüllers Werke bis Ende 2047 urheberrechtlich geschützt sind, fällt zusätzlich die Folgerechtsabgabe an, bei Van Ham 1,5 % laut Losseite.",
+  "spitzen": "„Herbst in Klotzsche“ hatte Ketterer schon im Dezember 2011 verkauft, damals für 610.000 € mit Aufgeld. Im Dezember 2026 brachte dasselbe Bild 361.200 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "610.000",
+  "361.200"
+ ],
+ "absatz": {
+  "text": [
+   "Die hohen Preise kommen aus München. {house2} verkaufte seit 2022 fünf frühe Gemälde, im Median für {med_house2} €, dazu den Farbholzschnitt „Versammlungsredner“. Ketterers Liste der verkauften Felixmüller-Werke zeigt nur die zwölf höchsten Ergebnisse; ob dort seit 2021 auch Bilder unverkauft blieben, ist nicht belegt.",
+   "Späte Bilder, Aquarelle, Zeichnungen und Grafik gehen über Van Ham in Köln, Stahl in Hamburg und Grisebach in Berlin. {house1} bot seit Juni 2025 die meisten Lose an ({n_house1}), vom Holzschnitt bis zum Selbstbildnis von 1921. Nur das Aquarell „Helgoland“ zeigt auf der Losseite einen Zuschlag; für die übrigen Lose nennt Grisebach kein Ergebnis."
+  ],
+  "liquiditaet": "Schwer zu beurteilen. Insgesamt haben {sold_rate} belegten Losen einen Zuschlag. Ketterer und Stahl zeigen aber nur verkaufte Lose, bei Grisebach blieben fast alle Angebote ohne Ergebnis auf der Losseite. Frühe Gemälde verkauften sich bei Ketterer, zwei frühe Bilder mit Schätzungen ab 80.000 € blieben bei Lempertz und Grisebach ohne Ergebnis."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Die frühesten Bilder sind „Felix Müller“ oder „Felix-Müller“ signiert, etwa „Meine Schwester Hanna“ (1914) und das „Bildnis der Mutter“ (1915). Später signierte er „Felixmüller“ oder „C. Felixmüller“, meist mit Jahreszahl, etwa „Felixmüller 25“ auf „Kornpuppen in trüber Landschaft“ oder „C. Felixmüller Berlin 35“ auf der „Havellandschaft“."
+   ],
+   [
+    "Werknummer auf der Rückseite",
+    "Felixmüller führte ein handschriftliches Werkverzeichnis. Auf Rückseite oder Keilrahmen steht oft „No“ oder „WN“ mit einer Nummer, die der Nummer im Werkverzeichnis der Gemälde entspricht: „No 355“ auf den „Kornpuppen“ (Werkverzeichnis 355), „No 233“ auf dem „Selbstbildnis, Pfeife rauchend“ (233), „WN: 1391“ auf „Bahnhof Tautenhain“ (1391)."
+   ],
+   [
+    "Beidseitig bemalte Leinwände",
+    "Mehrere Bilder tragen auf der Rückseite ein zweites Gemälde mit eigener Werkverzeichnisnummer, etwa „Herbst in Klotzsche“ mit „Das eingeschlafene Modell II“ oder „Meine Schwester Hanna“ mit dem „Bildnis Frau Minni Steinhardt“. Beide Seiten gehören zur Beschreibung."
+   ],
+   [
+    "Druckgrafik: früher oder später Abzug",
+    "Das Werkverzeichnis von Söhn unterscheidet frühe Abzüge und spätere Auflagen mit Buchstaben, etwa Söhn 172 c. Es gibt Abzüge nach 1945 aus den Staatlichen Graphischen Werkstätten und fotomechanische Nachdrucke von 1972; die Häuser weisen sie als solche aus. Frühe Probedrucke wie beim „Versammlungsredner“ sind selten."
+   ],
+   [
+    "Expertisen",
+    "Titus Felixmüller, der Sohn des Künstlers, stellte Fotozertifikate aus, etwa 1987 für „Herbstblumen mit Katze II“ (Dorotheum 2016)."
+   ]
+  ],
+  "preis_drueckt": "Spätere Abzüge und Nachdrucke bei der Grafik, Werke nach 1933 statt Frühwerk, Restaurierungen und Lücken in der Provenienz.",
+  "werkverzeichnis": "Gemälde: Conrad Felixmüller. Monographie und Werkverzeichnis der Gemälde, herausgegeben von Titus Felixmüller, Köln 1996; die Häuser zitieren es als „Spielmann“ oder „Felixmüller“ mit Nummer. Druckgrafik: Werkverzeichnis von Söhn (Düsseldorf 1975, 2. Auflage 1987), zitiert als „Söhn“ mit Nummer.",
+  "provenienz": "1937 wurden 151 Werke Felixmüllers aus öffentlichen Sammlungen beschlagnahmt. „Herbst in Klotzsche“ gehörte von 1929 bis 1939 der Sammlung Robert Graetz in Berlin; vor dem Verkauf 2026 einigten sich Einlieferer und Erben gütlich. Bei Werken, die zwischen 1933 und 1945 den Besitzer wechselten, gehört die Provenienz geprüft."
+ },
+ "leben": {
+  "text": [
+   "Conrad Felixmüller wurde am 21. Mai 1897 in Dresden als Conrad Felix Müller geboren. 1911/12 besuchte er Zeichenkurse an der Dresdner Kunstgewerbeschule. 1912 ging er an die Privatschule von Ferdinand Dorsch und in die Klasse von Carl Bantzer an der Dresdner Akademie, die er 1915 verließ. 1917 gründete er mit dem Buchhändler Felix Stiemer die Zeitschrift „Menschen“ und gestaltete sie grafisch.",
+   "Felixmüller war Mitgründer und Vorstand der Dresdner Sezession Gruppe 1919 und Mitglied der Novembergruppe. Von 1918 bis 1922 gehörte er der KPD an und veröffentlichte Holzschnitte und Zeichnungen in linken Zeitschriften. Er malte Arbeiter und Bergleute, Freunde und immer wieder seine Familie, seine Frau Londa und den Sohn Titus. In den 1920er Jahren entstanden Landschaften um Klotzsche bei Dresden.",
+   "1933 zeigte die Dresdner Ausstellung „Entartete Kunst“ 40 seiner Werke, 1937 wurden 151 Arbeiten aus öffentlichen Sammlungen beschlagnahmt. 1934 zog er nach Berlin-Charlottenburg. Nachdem Bomben die Wohnung zerstört hatten, wich er nach Damsdorf in der Mark und nach Tautenhain aus. 1944 wurde er eingezogen und war 1945 kurz in sowjetischer Kriegsgefangenschaft. Ab 1949 lehrte er als Professor Zeichnen und Malen an der Universität Halle. Nach dem Ruhestand kehrte er nach Berlin zurück und starb am 24. März 1977 in Zehlendorf."
+  ],
+  "museen": "Werke unter anderem im Städel Museum Frankfurt, im Museum of Modern Art New York, in der National Gallery of Art Washington und im Museo Thyssen-Bornemisza Madrid.",
+  "timeline": [
+   [
+    "1897",
+    "geboren in Dresden"
+   ],
+   [
+    "1912",
+    "Akademie Dresden, Klasse Carl Bantzer"
+   ],
+   [
+    "1917",
+    "Zeitschrift „Menschen“"
+   ],
+   [
+    "1919",
+    "Dresdner Sezession Gruppe 1919"
+   ],
+   [
+    "1934",
+    "Umzug nach Berlin"
+   ],
+   [
+    "1937",
+    "151 Werke beschlagnahmt"
+   ],
+   [
+    "1949",
+    "Professor in Halle"
+   ],
+   [
+    "1977",
+    "gestorben in Berlin-Zehlendorf"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Expressionistische Gemälde bis 1925",
+   "d": "Bildnisse, Paare und Landschaften in kräftigen Farben, teils beidseitig bemalt. Die gesuchteste und teuerste Gruppe.",
+   "bsp": "Ketterer 2022–2026: 45.000–{max_hammer} €"
+  },
+  {
+   "t": "Bilder nach 1933",
+   "d": "Bildnisse, Landschaften um Berlin, Tautenhain und an der Ostsee, Stillleben.",
+   "bsp": "2.700–22.000 €"
+  },
+  {
+   "t": "Aquarelle und Zeichnungen",
+   "d": "Landschaften, auch von Reisen nach Helgoland und Le Lavandou, und Bildnisse; oft signiert, datiert und mit Ortsangabe.",
+   "bsp": "3.000–4.800 €"
+  },
+  {
+   "t": "Druckgrafik",
+   "d": "Holzschnitte, Radierungen und Lithografien, viele Bildnisse von Zeitgenossen; Werkverzeichnis Söhn.",
+   "bsp": "550–10.000 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Conrad Felixmüller wert?",
+   "a": "Das hängt vor allem von der Entstehungszeit ab. Expressionistische Bilder von 1914 bis 1921 brachten bei Ketterer seit 2022 45.000 bis {max_hammer} € Zuschlag. Spätere Bilder von 1937 bis 1974 lagen bei 2.700 bis 22.000 €. Dazu kommt das Aufgeld des Hauses."
+  },
+  {
+   "q": "Was ist eine Grafik von Felixmüller wert?",
+   "a": "Belegt sind Zuschläge von 550 € für die Radierung „Kind am Fenster“ bis 10.000 € für einen Probedruck des Farbholzschnitts „Versammlungsredner“. Viele Blätter wurden mit 600 bis 1.500 € geschätzt. Wichtig ist, ob es ein früher Abzug oder ein späterer Druck ist; das Werkverzeichnis von Söhn hilft bei der Bestimmung."
+  },
+  {
+   "q": "Wo verkauft man einen Felixmüller?",
+   "a": "Die höchsten Zuschläge für frühe Gemälde erzielte seit 2021 Ketterer in München. Späte Bilder, Aquarelle und Grafik wurden bei Van Ham in Köln, Stahl in Hamburg und Grisebach in Berlin angeboten."
+  },
+  {
+   "q": "Wie erkenne ich ein echtes Gemälde?",
+   "a": "Felixmüller signierte und datierte seine Bilder und schrieb oft eine Werknummer auf die Rückseite, die im Werkverzeichnis der Gemälde (Köln 1996) wiederkehrt. Der Abgleich mit dem Werkverzeichnis ist der erste Schritt."
+  },
+  {
+   "q": "Warum gibt es so große Preisunterschiede?",
+   "a": "Gesucht sind die expressionistischen Bilder bis etwa 1921. Für spätere Landschaften, Stillleben und Bildnisse lagen die Zuschläge bei einem Bruchteil, zwischen 2.700 und 22.000 €. Auch frühe Bilder sind nicht sicher verkäuflich: Zwei Angebote von 2021 und 2025 mit Schätzungen ab 80.000 € zeigen auf den Losseiten kein Ergebnis."
+  }
+ ],
+ "methodik_extra": "Ketterer zeigt nur Ergebnisse mit Aufgeld (laut Pressemitteilung Zuschlag plus Aufgeld ohne Umsatzsteuer). Zurückgerechnet ist mit dem Regelsatz der Versteigerungsbedingungen: 25 % (Juni 2022), 27 % (Dezember 2023 und Juni 2025) und 29 % (ab Oktober 2025); alle Ergebnisse sind so glatte Beträge. Drei Ketterer-Lose („Balkon am Abend“, „Meine Schwester Hanna“, „Portrait Oskar Elsner“) sind nur über die Liste der verkauften Felixmüller-Objekte auf Ketterers Losseiten belegt; Technik, Maße, Schätzung und Datum stammen aus den Katalogen 530, 552 und 605. Ketterer listet nur die zwölf höchsten Verkäufe, kleinere Lose seit 2021 fehlen. Van Ham: 32 % laut Losseiten; „Windmühle bei Gebersdorf/Teltow“ ist regelbesteuert (27 % zzgl. Umsatzsteuer), der Zuschlag von 3.750 € stammt von veryimportantlot.com und ist geschätzt. Die Lose 154 und 155 der Van-Ham-Auktion 500 sind über den Auktionsplan datiert (Moderne Kunst am 6. Juni 2023). Das Ergebnis von „Kind am Fenster“ steht auf der Van-Ham-Künstlerseite. Stahl nennt einen auf volle hundert Euro gerundeten Preis mit 22 % Aufgeld und Umsatzsteuer (26,18 %); die Zuschläge sind geschätzt. Grisebach nennt Preise mit Aufgeld ohne Satz; „Helgoland“ ist mit 27 % zurückgerechnet (geschätzt). Für zehn Grisebach-Lose, ein Lempertz-Los und ein Los bei Kunstauktionen Düsseldorf zeigen die Losseiten kein Ergebnis. Nicht aufgenommen: Christie's-Ergebnisse in Pfund (London 2023 und 2024), Sotheby's-Lose (Ergebnis nur nach Anmeldung), Van-Ham-Lose ohne prüfbares Datum oder mit widersprüchlichem Ergebnis sowie Lose bei Neumeister, Hargesheimer, Nagel und Wettmann, die nur über eine nicht abrufbare Ergebnisliste belegt wären.",
+ "quellen": [
+  {
+   "t": "Ketterer Kunst, Auktion 612, Los 50 „Herbst in Klotzsche“ (4.12.2026), mit Liste der verkauften Felixmüller-Objekte",
+   "u": "https://www.kettererkunst.com/details-e.php?obnr=126000750&anummer=612"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 590, Los 37 „Bildnis der Mutter“ (6.6.2025)",
+   "u": "https://www.kettererkunst.com/details-e.php?obnr=125000223&anummer=590"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 601, Los 201 „Versammlungsredner“ (6.12.2025)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125001005&anummer=601"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 530 Evening Sale (10.6.2022), Los 55 und Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-530-ES.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 552 Sammlung Bunte (9.12.2023), Los 534 und Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-552-Sammlung-Bunte.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 605 Day Sale (13.6.2026), Los 237 und Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-605-Daysale-DE.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 601 Day Sales (6.12.2025), Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-601-DaySales-EN.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Nachbericht Juni-Auktion 2026 (Erlös = Zuschlag plus Aufgeld ohne Umsatzsteuer)",
+   "u": "https://kettererkunst.de/downloads/press/PM_KK_JUN_2026_Nachbericht.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Künstlerseite Conrad Felixmüller (Biografie)",
+   "u": "https://kettererkunst.com/bio/ConradFelixmuller-1897-1977.php"
+  },
+  {
+   "t": "Van Ham, Künstlerseite Conrad Felixmüller",
+   "u": "https://www.van-ham.com/en/artist/conrad-felixmueller.html"
+  },
+  {
+   "t": "Van Ham, Auktion 500 Modern (Auktionsplan 5./6.6.2023)",
+   "u": "https://www.van-ham.com/en/auctioncatalogue/a500-modern.html"
+  },
+  {
+   "t": "Van Ham, Losseite „Kind am Fenster“ (Online, Ende 4.9.2025)",
+   "u": "https://auction.van-ham.com/en/conrad-felixmueller-kind-am-fenster--id-78478-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A483 Los 92 „Die Handarbeit“ (1.6.2022)",
+   "u": "https://veryimportantlot.com/en/lot/view/conrad-felixmuller-768520"
+  },
+  {
+   "t": "veryimportantlot.com, Christie's London 3.3.2023, Los 551 „Kornpuppen in trüber Landschaft (Klotzsche)“",
+   "u": "https://veryimportantlot.com/en/lot/view/conrad-felixm220ller-1897-1977-908378"
+  },
+  {
+   "t": "veryimportantlot.com, Suchliste Conrad Felixmüller (Van Ham A500_2, Lose 154 und 155)",
+   "u": "https://veryimportantlot.com/en/search/key/conrad felixmüller"
+  },
+  {
+   "t": "Grisebach, Auktion 758, Los 1027 (Raoul Hausmann, Bildnis Conrad Felixmüller; Ergebnis mit Aufgeld)",
+   "u": "https://www.grisebach.com/en/lot/4072231"
+  },
+  {
+   "t": "Dorotheum, Moderne 23.11.2016, Los 519 „Herbstblumen mit Katze II“ (Fotozertifikat Titus Felixmüller)",
+   "u": "https://dorotheum.com/cz/l/1292359"
+  },
+  {
+   "t": "Van Ham, Losseite „Kohlenbergarbeiter“ (fotomechanischer Nachdruck 1972)",
+   "u": "https://auction.van-ham.com/en/conrad-felixmueller-kohlenbergarbeiter--id-45574-item.html"
+  },
+  {
+   "t": "Wikipedia (englisch): Conrad Felixmüller",
+   "u": "https://en.wikipedia.org/wiki/Conrad_Felixm%C3%BCller"
+  },
+  {
+   "t": "Deutsche Biographie: Felixmüller, Conrad",
+   "u": "https://www.deutsche-biographie.de/sfz108840.html"
+  },
+  {
+   "t": "Städel Museum, Sammlung: Conrad Felixmüller",
+   "u": "https://sammlung.staedelmuseum.de/en/person/felixmueller-conrad"
+  },
+  {
+   "t": "Museum of Modern Art, Conrad Felixmüller",
+   "u": "https://www.moma.org/collection/works/9030"
+  },
+  {
+   "t": "National Gallery of Art, Conrad Felixmüller",
+   "u": "https://www.nga.gov/artists/4685-conrad-felixmuller"
+  },
+  {
+   "t": "Museo Thyssen-Bornemisza, Conrad Felixmüller",
+   "u": "https://www.museothyssen.org/en/node/14531"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Ketterer",
+   "date": "2022-06-10",
+   "sale": "530 Evening Sale",
+   "lot": "55",
+   "title": "Balkon am Abend",
+   "year": "1918",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 78.2,
+   "w": 70.2,
+   "lo": 180000,
+   "hi": 240000,
+   "hammer": 250000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=126000750&anummer=612",
+   "note": "Ergebnis 312.500 € inkl. Aufgeld aus der Liste „Conrad Felixmüller – von Ketterer Kunst verkaufte Objekte“ (Auktion 530, Los 55) auf der Ketterer-Losseite 612/50; Losseite selbst nicht gefunden. Mit 25 % (Regelbesteuerung bis 500.000 €, Versteigerungsbedingungen Stand April 2022 im Katalog 530) zurückgerechnet = 250.000 €. Technik, Maße, Schätzung, Datum (10.6.2022) aus dem Katalog 530 (kettererkunst.de/downloads/KettererKunst-530-ES.pdf); unten mittig signiert, auf dem Keilrahmen „138“ = Felixmüller 138; Rückseite unvollendete Hügellandschaft; Prov. Sammlung Dr. Hans Koch, Düsseldorf, seitdem Familienbesitz"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2023-12-09",
+   "sale": "552 Sammlung Bunte",
+   "lot": "534",
+   "title": "Meine Schwester Hanna (Mädchenbildnis) / Bildnis Frau Minni Steinhardt",
+   "year": "1914/1929",
+   "tech": "Öl auf Leinwand, beidseitig bemalt",
+   "medium": "lw",
+   "h": 69,
+   "w": 64.5,
+   "lo": 60000,
+   "hi": 80000,
+   "hammer": 60000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=126000750&anummer=612",
+   "note": "Ergebnis 76.200 € inkl. Aufgeld aus der Liste der von Ketterer verkauften Felixmüller-Objekte (Auktion 552, Los 534) auf der Losseite 612/50. Mit 27 % (Regelbesteuerung bis 800.000 €, Bedingungen Stand Juni 2023 im Katalog 552) = 60.000 €. Technik, Maße, Schätzung, Datum (9.12.2023) aus dem Katalog 552 (kettererkunst.de/downloads/KettererKunst-552-Sammlung-Bunte.pdf); Vorderseite „Felix Müller 1914“, Rückseite „C. Felixmüller 1929“; WVZ 20 und 436 (Werkverzeichnis der Gemälde, Köln 1996); Prov. Nachlass des Künstlers, Sammlung Hermann-Josef Bunte"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-06-06",
+   "sale": "590 Evening Sale",
+   "lot": "37",
+   "title": "Bildnis der Mutter",
+   "year": "1915",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 70.5,
+   "w": 55.5,
+   "lo": 120000,
+   "hammer": 110000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=125000223&anummer=590",
+   "note": "Losseite: „Sold: € 139,700 (incl. surcharge)“; Schätzung 120.000 € (Einzelwert). Mit 27 % zurückgerechnet = 110.000 € (glatt; Satz der Bedingungen für diese Auktion nicht eingesehen). Unten mittig signiert „Felix-Müller“ und datiert; WVZ 67; Prov. Titus Felixmüller, Hamburg; Grisebach 29.11.2018; Privatbesitz"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-12-06",
+   "sale": "601 Day Sale",
+   "lot": "201",
+   "title": "Versammlungsredner",
+   "year": "1920/21",
+   "tech": "Farbholzschnitt auf Bütten, Probedruck",
+   "medium": "druck",
+   "h": 54.5,
+   "w": 34.5,
+   "lo": 7000,
+   "hi": 9000,
+   "hammer": 10000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=125001005&anummer=601",
+   "note": "Losseite: „€ 12.900 (inklusive Aufgeld)“. Mit 29 % (Regelbesteuerung bis 1.000.000 €, Versteigerungsbedingungen Stand 10/2025 im Katalog 601) = 10.000 €. Schätzung 7.000–9.000 € laut Katalog 601 (Losseite nennt 7.000 €). Einer von etwa 10 Probedrucken neben der Auflage von 20; Söhn 230; Prov. Privatsammlung Berlin (seit Christie's London 1984)"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-06-13",
+   "sale": "605 Day Sale",
+   "lot": "237",
+   "title": "Portrait Oskar Elsner",
+   "year": "1921",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 55,
+   "w": 60,
+   "lo": 50000,
+   "hi": 70000,
+   "hammer": 45000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=126000750&anummer=612",
+   "note": "Ergebnis 58.050 € inkl. Aufgeld aus der Liste der von Ketterer verkauften Felixmüller-Objekte (Auktion 605, Los 237) auf der Losseite 612/50. Mit 29 % (Regelbesteuerung bis 2.000.000 €, Bedingungen Stand Oktober 2025 im Katalog 605) = 45.000 €. Technik, Maße, Schätzung und Datum (13.6.2026) aus dem Katalog 605 (kettererkunst.de/downloads/KettererKunst-605-Daysale-DE.pdf); Einlieferung „Eine Berliner Privatsammlung“"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-12-04",
+   "sale": "612 Evening Sale",
+   "lot": "50",
+   "title": "Herbst in Klotzsche / Das eingeschlafene Modell II",
+   "year": "1920/1940",
+   "tech": "Öl auf Leinwand, beidseitig bemalt",
+   "medium": "lw",
+   "h": 95,
+   "w": 95,
+   "lo": 250000,
+   "hammer": 280000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=126000750&anummer=612",
+   "note": "Losseite: „Sold: € 361,200 (incl. surcharge)“; Schätzung 250.000 € (Einzelwert). Mit 29 % (Regelbesteuerung, Bedingungen Stand Oktober 2025) = 280.000 €. Vorder- und Rückseite signiert; WVZ 223 und 847 (Werkverzeichnis der Gemälde, Köln 1996). Prov. Sammlung Robert Graetz, Berlin (1929–1939); Atelier; Sammlung von der Gabelentz, Altenburg; Schweizer Firmensammlung (2011 bei Ketterer erworben); gütliche Einigung mit den Graetz-Erben 2026. Dasselbe Bild verkaufte Ketterer am 10.12.2011 (Auktion 386, Los 79) für 610.000 € inkl. Aufgeld"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern, Post War & Contemporary",
+   "lot": "92",
+   "title": "Die Handarbeit (Nähende: Frau von Katte)",
+   "year": "1937",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 45.5,
+   "lo": 20000,
+   "hi": 30000,
+   "hammer": 22000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/conrad-felixmueller-die-handarbeit-naehende-frau-von-katte--id-45747-item.html",
+   "note": "Losseite: verkauft, 29.040 € inkl. 32 % Aufgeld ÷ 1,32 = 22.000 € (veryimportantlot.com nennt 22.000 €). Datum 1.6.2022 laut veryimportantlot.com (A483) und der Losseite von „Sommertag über der Ostsee“ derselben Auktion; oben rechts signiert und datiert „C. Felixmüller 37“; Spielmann 716; Auftragswerk für Mo von Haugk, Leipzig"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern, Post War & Contemporary",
+   "lot": "105",
+   "title": "Sommertag über der Ostsee",
+   "year": "1953",
+   "tech": "Öl auf Hartfaser",
+   "medium": "karton",
+   "h": 33,
+   "w": 61.5,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 5500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/conrad-felixmueller-sommertag-ueber-der-ostsee--id-45760-item.html",
+   "note": "Losseite: Auktion 01.06.2022, verkauft, 7.260 € inkl. 32 % Aufgeld ÷ 1,32 = 5.500 € (veryimportantlot.com: 5.500 €); unten links signiert und datiert „c. felixmüller 53“; Spielmann 1286"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-06",
+   "sale": "500 Modern",
+   "lot": "154",
+   "title": "Windmühle bei Gebersdorf/Teltow",
+   "year": "1940",
+   "tech": "Aquarell auf Fabriano-Bütten",
+   "medium": "papier",
+   "h": 40,
+   "w": 50.5,
+   "lo": 3000,
+   "hi": 5000,
+   "hammer": 3750,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/conrad-felixmueller-windmuehle-bei-gebersdorf-teltow--id-56613-item.html",
+   "note": "Losseite: verkauft, 4.463 € „inkl. Aufgeld“, Aufgeld 27 % (Regelbesteuerung) zzgl. 19 % USt; daraus ergibt sich kein glatter Zuschlag. veryimportantlot.com (Suchliste, A500_2 Los 154) nennt 3.750 € (= 4.463 ÷ 1,19); Zuschlag daher geschätzt. Datum: Van Ham A500, Moderne Kunst Nr. 100–186 am 6.6.2023 (van-ham.com/en/auctioncatalogue/a500-modern.html); signiert, betitelt, datiert „Gebersdorf Mai 1940“; Prov. Galerie David, Bielefeld"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-06",
+   "sale": "500 Modern",
+   "lot": "155",
+   "title": "Ohne Titel (Lager Küstrin)",
+   "year": "1945",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 15,
+   "w": 15,
+   "lo": 3000,
+   "hi": 5000,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/conrad-felixmueller-untitled-lager-kuestrin--id-56614-item.html",
+   "note": "Losseite: verkauft, 3.960 € inkl. 32 % Aufgeld ÷ 1,32 = 3.000 €. Datum wie Los 154 (A500, Moderne Kunst am 6.6.2023; veryimportantlot.com: A500_2 Los 155); bezeichnet „C. felixmüller 29.6.45 Lager Küstrin“, Selbstbildnis aus sowjetischer Kriegsgefangenschaft"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-04",
+   "sale": "A1268 Online Modern Art",
+   "lot": "118",
+   "title": "Kind am Fenster",
+   "year": "1920",
+   "tech": "Radierung auf Velin",
+   "medium": "druck",
+   "h": 27,
+   "w": 19.5,
+   "lo": 600,
+   "hi": 800,
+   "hammer": 550,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/conrad-felixmueller.html",
+   "note": "Ergebnis 726 € inkl. Aufgeld auf der Van-Ham-Künstlerseite (Objekt 77515-2) ÷ 1,32 = 550 € (veryimportantlot.com: A1268, Los 118, 726 €). Losseite https://auction.van-ham.com/en/conrad-felixmueller-kind-am-fenster--id-78478-item.html: Online-Los, Ende 4.9.2025, 32 % Aufgeld; signiert, datiert, Ex. 22/30; Söhn 226"
+  },
+  {
+   "house": "Stahl",
+   "date": "2021-05-08",
+   "sale": "351 Kunst und Antiquitäten",
+   "lot": "282",
+   "title": "Liebermann",
+   "tech": "Holzschnitt",
+   "medium": "druck",
+   "h": 50,
+   "w": 39.5,
+   "hammer": 700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/101096-conrad-felixmueller-liebermann",
+   "note": "Stahl nennt „Proceeds: 900 €“ (auf 100 € gerundeter Preis mit 22 % Aufgeld zzgl. USt = 26,18 %); 900 ÷ 1,2618 = 713 → ca. 700 €. Auktion 7./8. Mai 2021, Kunst am zweiten Tag; unten rechts signiert „C. Felixmüller“"
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "238",
+   "title": "Stillleben mit Blumen und Figuren",
+   "year": "1974",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 30,
+   "w": 40,
+   "hammer": 2700,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/105449-conrad-felixmueller-stilleben-mit-blumen-und-figuren",
+   "note": "Stahl nennt „Proceeds: 3.400 €“ (gerundet, mit Aufgeld 26,18 %); 3.400 ÷ 1,2618 = 2.695 → ca. 2.700 €. Auktion 25./26. November 2022, Kunst am zweiten Tag; unten links signiert und datiert „C. Felixmüller 1974“; 1986 Geschenk von Titus Felixmüller an den Einlieferer"
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-11-26",
+   "sale": "357 Kunst und Antiquitäten",
+   "lot": "240",
+   "title": "Artistin",
+   "year": "1921",
+   "tech": "Kaltnadel",
+   "medium": "druck",
+   "h": 54,
+   "w": 34.5,
+   "hammer": 4500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/105472-conrad-felixmueller-artistin",
+   "note": "Stahl nennt „Proceeds: 5.700 €“ (gerundet, mit Aufgeld 26,18 %); 5.700 ÷ 1,2618 = 4.517 → ca. 4.500 €. Auktion 25./26. November 2022; Söhn 279"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-06-05",
+   "sale": "367",
+   "lot": "55",
+   "title": "Selbstbildnis, Pfeife rauchend",
+   "year": "1921",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 48,
+   "w": 37.8,
+   "lo": 150000,
+   "hi": 200000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4070777",
+   "note": "Losseite ohne Ergebnis (am 7.12.2026 erneut geprüft); unten links signiert, rückseitig „Fm Jan 1921 No 233“; Felixmüller 233; Prov. Fritz Schulze, Mainz (1968 vom Künstler erworben), durch Erbgang"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-07-06",
+   "sale": "753 Online Only",
+   "lot": "1316",
+   "title": "Der Sohn (Meine Frau und mein Sohn)",
+   "year": "1919",
+   "tech": "Kupferstich in Rotbraun auf Bütten, Abzug nach 1945",
+   "medium": "druck",
+   "h": 24.8,
+   "w": 16,
+   "lo": 1000,
+   "hi": 1500,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4071035",
+   "note": "Losseite ohne Ergebnis; Söhn 172 c, Exemplar der kleinen Auflage nach 1945 (Staatliche Graphische Werkstätten)"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-01-11",
+   "sale": "758 Online Only",
+   "lot": "1018",
+   "title": "Helgoland",
+   "year": "1924",
+   "tech": "Aquarell und Deckweiß auf festem Papier",
+   "medium": "papier",
+   "h": 35.8,
+   "w": 49.9,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 4800,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/lot/4072233",
+   "note": "Losseite: „Sold for: 6,096 EUR (incl. premium)“, Satz nicht genannt; mit 27 % = 4.800 € (glatt; ebenso ergibt Los 1027 derselben Auktion, 2.032 €, mit 27 % genau 1.600 €); Zuschlag geschätzt"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-01-11",
+   "sale": "758 Online Only",
+   "lot": "1019",
+   "title": "Eva",
+   "year": "1926",
+   "tech": "Rötel auf dünnem Bütten",
+   "medium": "papier",
+   "h": 62.8,
+   "w": 49.4,
+   "lo": 4000,
+   "hi": 6000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4072588",
+   "note": "Losseite ohne Ergebnis (andere Lose derselben Auktion zeigen Ergebnisse); datiert „5/11/26.“, signiert; Spielmann 377"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-01-11",
+   "sale": "758 Online Only",
+   "lot": "1020",
+   "title": "Spaziergänger",
+   "year": "1914",
+   "tech": "Holzschnitt",
+   "medium": "druck",
+   "h": 50,
+   "w": 39.7,
+   "lo": 800,
+   "hi": 1000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4072232",
+   "note": "Losseite ohne Ergebnis; signiert, datiert und bezeichnet"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-03-08",
+   "sale": "759 Online Only",
+   "lot": "1293",
+   "title": "Späte Sonne am Strand von Le Lavandou",
+   "year": "1926",
+   "tech": "Aquarell auf festem Papier",
+   "medium": "papier",
+   "h": 50.7,
+   "w": 34.7,
+   "lo": 4000,
+   "hi": 6000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4072235",
+   "note": "Losseite ohne Ergebnis; unten links signiert und datiert „C Felixmüller 1926“"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-05-03",
+   "sale": "761",
+   "lot": "1628",
+   "title": "Havellandschaft (Lieperbucht, Insel Lindwerder)",
+   "year": "1935",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 47,
+   "w": 75,
+   "lo": 5000,
+   "hi": 7000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4073016",
+   "note": "Losseite ohne Ergebnis; unten links „C.Felixmüller Berlin 35.“; laut Keilrahmen-Aufschrift in den Trümmern der ausgebombten Charlottenburger Wohnung gefunden und vom Künstler restauriert; Felixmüller 645"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-06-04",
+   "sale": "375",
+   "lot": "33",
+   "title": "Liebespaar (Conrad und Londa Felixmüller)",
+   "year": "1923",
+   "tech": "Eichenholz",
+   "medium": "skulptur",
+   "h": 87,
+   "w": 25,
+   "lo": 90000,
+   "hi": 120000,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4073669",
+   "note": "Losseite ohne Ergebnis; 87 × 25 × 3 cm; Nr. 7 im handschriftlichen Werkverzeichnis des Künstlers für 1923; Nachlassstempel auf der Rückseite"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-09-13",
+   "sale": "764 Online Only",
+   "lot": "2224",
+   "title": "Selbstbildnis",
+   "year": "1919/20",
+   "tech": "Holzschnitt",
+   "medium": "druck",
+   "h": 24,
+   "w": 17,
+   "lo": 600,
+   "hi": 800,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4073831",
+   "note": "Losseite ohne Ergebnis"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-09-13",
+   "sale": "764 Online Only",
+   "lot": "2225",
+   "title": "Bildnis Maximilian Harden",
+   "year": "1921",
+   "tech": "Radierung und Kaltnadel auf Bütten",
+   "medium": "druck",
+   "h": 29.6,
+   "w": 21.8,
+   "lo": 1000,
+   "hi": 1500,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4074275",
+   "note": "Losseite ohne Ergebnis"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-09-13",
+   "sale": "764 Online Only",
+   "lot": "2226",
+   "title": "Porträt Justizrat James Broh",
+   "year": "1922",
+   "tech": "Radierung und Kaltnadel",
+   "medium": "druck",
+   "h": 36.5,
+   "w": 27.7,
+   "lo": 1000,
+   "hi": 1500,
+   "status": "n",
+   "url": "https://www.grisebach.com/en/lot/4074276",
+   "note": "Losseite ohne Ergebnis; laut Katalog hier abweichend 1921 datiert"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-12-03",
+   "sale": "1187 Evening Sale",
+   "lot": "62",
+   "title": "Kornpuppen in trüber Landschaft (Klotzsche)",
+   "year": "1925",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 75,
+   "w": 60.5,
+   "lo": 80000,
+   "hi": 90000,
+   "status": "n",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1187-1/62-conrad-felixmueller.html",
+   "note": "Losseite ohne Ergebnis; unten rechts „Felixmüller 25“, rückseitig „C. Felixmüller/1925/No 355“; T. Felixmüller 355. Dasselbe Bild verkaufte Christie's London am 3.3.2023 (Los 551) für 35.280 £ inkl. Aufgeld (laut veryimportantlot.com)"
+  },
+  {
+   "house": "Kunstauktionen Düsseldorf",
+   "date": "2024-06-01",
+   "sale": "140 Modern & Contemporary Art",
+   "lot": "110",
+   "title": "Bahnhof Tautenhain, Fräulein Krasselt mit Postkarre",
+   "year": "1958",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 90,
+   "w": 95,
+   "lo": 50000,
+   "status": "n",
+   "url": "https://www.kunstauktionen-duesseldorf.auction/en/moderne-gemaelde/bahnhof-tautenhain-fraeulein-krasselt-mit-postkarre-1958--id-25825-item.html",
+   "note": "Losseite: „Auction ended“, kein Ergebnis; Schätzung „from 50000“ (Währung nicht genannt); Online-Auktion, erstes Los endete 1.6.2024; rückseitig „WN: 1391, 1958“; Spielmann 1391"
+  }
+ ]
+}
