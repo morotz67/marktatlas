@@ -1,8 +1,15 @@
 # Marktatlas – Arbeitsanweisung für automatische Läufe
 
-Marktatlas (https://marktatlas.netlify.app) ist eine sachliche Informationsseite zu deutschen Künstlern: Auktionsergebnisse mit Quelle, Marktwert, bester Absatzmarkt, Echtheitsmerkmale, Werk und Leben. Betreiber ist Moritz, ein Kunsthändler in Köln. Jeder Push auf `main` wird von Netlify automatisch veröffentlicht (`netlify.toml`, Ordner `site/`).
+Marktatlas (https://marktatlas.netlify.app) ist eine sachliche Informationsseite zu deutschen Künstlern: Auktionsergebnisse mit Quelle, Marktwert, bester Absatzmarkt, Echtheitsmerkmale, Werk und Leben. Betreiber ist Moritz, ein Kunsthändler in Köln. Jeder Push auf `main` wird von Netlify veröffentlicht (`netlify.toml`, Ordner `site/`) und kostet Netlify-Credits.
 
-Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und veröffentlicht sie. Arbeite ohne Rückfragen; niemand schaut zu.
+Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und legt sie auf dem Zweig `sammeln` ab. Arbeite ohne Rückfragen; niemand schaut zu.
+
+## Zweige und Veröffentlichung (seit 7.12.2026)
+
+- **Stündliche Läufe arbeiten nur auf dem Zweig `sammeln`** und pushen nur dorthin (`git push origin sammeln`). Nie auf `main` committen oder pushen.
+- **Einmal pro Woche** führt die geplante Aufgabe „Marktatlas – Wochenveröffentlichung“ `sammeln` in `main` zusammen (Schritte unten). Nur dieser Push löst einen Netlify-Build aus.
+- `netlify.toml` lässt Netlify nur `main` bauen (`ignore`-Befehl), damit Pushes auf `sammeln` keine Credits kosten.
+- Wartungs-Commits, die ausnahmsweise auf `main` müssen, tragen `[skip netlify]` in der Commit-Nachricht.
 
 ## Grundsätze (nicht verhandelbar)
 
@@ -15,17 +22,26 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und v
 
 ## Ablauf eines Laufs
 
-1. `git pull --rebase`. `pip install jinja2 playwright --break-system-packages -q` falls nötig.
-2. **Künstler wählen und reservieren.** In `data/queue.json` den ersten Eintrag nehmen mit `status: "open"` oder `status: "claimed"` und `claimed_at` älter als 3 Stunden. Setze `status: "claimed"`, `claimed_at` (ISO-Zeit, UTC). Sofort committen und pushen (`claim: <slug>`). Schlägt der Push wegen eines Konflikts fehl: `git pull --rebase`, prüfen, ob ein anderer Lauf denselben Künstler genommen hat, dann den nächsten freien wählen.
+1. `git fetch origin && git checkout sammeln && git pull --rebase origin sammeln && git merge --no-edit origin/main` (holt Änderungen, die von Hand auf `main` kamen). `pip install jinja2 playwright --break-system-packages -q` falls nötig.
+2. **Künstler wählen und reservieren.** In `data/queue.json` den ersten Eintrag nehmen mit `status: "open"` oder `status: "claimed"` und `claimed_at` älter als 3 Stunden (die Reihenfolge in der Datei ist die Priorität; Karl Raupp und Heinrich Nauen stehen bewusst vorn). Setze `status: "claimed"`, `claimed_at` (ISO-Zeit, UTC). Sofort committen und pushen (`claim: <slug>`, `git push origin sammeln`). Schlägt der Push wegen eines Konflikts fehl: `git pull --rebase origin sammeln`, prüfen, ob ein anderer Lauf denselben Künstler genommen hat, dann den nächsten freien wählen.
 3. **Recherchieren** (siehe unten) und `data/artists/<slug>.json` schreiben. Vorlage mit allen Feldern: `generator/tests/beispiel.json`.
 4. **Bauen und prüfen:**
    - `python3 generator/selftest.py` (Generator intakt?)
    - `python3 generator/build.py` – bricht ab bei fehlenden Feldern, falschen Losen oder Euro-Beträgen im Text ohne Beleg.
    - `python3 generator/check_page.py site/kuenstler/<slug>/index.html /tmp/shots` und die Bilder `mobil.png`, `mobil_voll.png`, `desktop_voll.png`, `dunkel.png` mit dem Read-Werkzeug ansehen. Mobil zuerst: nichts darf überlaufen, abgeschnitten oder überlappt sein.
    - Jeden Satz mit Zahl gegen die Daten lesen.
-5. **Abschließen.** In der Queue `status: "done"`, `done_at`, `lots: <Anzahl>`. Eine Zeile in `data/log.md` anhängen (Datum, Künstler, Lose, Häuser, Auffälligkeiten). Commit `künstler: <Name>` und push. Danach ist die Seite in ein bis zwei Minuten live.
-6. Findest du **weniger als 5 belegte Lose**, keine Seite veröffentlichen: Queue `status: "zu_wenig_daten"` mit `note`, Log-Zeile, push, nächsten Künstler nehmen.
-7. Bricht etwas ab, das du nicht lösen kannst: Queue `status: "fehler"` mit `note`, Log-Zeile, push. Nie halbfertige Seiten mit `status: "published"` hinterlassen.
+5. **Abschließen.** In der Queue `status: "done"`, `done_at`, `lots: <Anzahl>`. Eine Zeile in `data/log.md` anhängen (Datum, Künstler, Lose, Häuser, Auffälligkeiten). Commit `künstler: <Name>` und `git push origin sammeln`. Live geht die Seite mit der nächsten Wochenveröffentlichung.
+6. Findest du **weniger als 5 belegte Lose**, keine Seite bauen: Queue `status: "zu_wenig_daten"` mit `note`, Log-Zeile, push auf `sammeln`, nächsten Künstler nehmen.
+7. Bricht etwas ab, das du nicht lösen kannst: Queue `status: "fehler"` mit `note`, Log-Zeile, push auf `sammeln`. Nie halbfertige Seiten mit `status: "published"` hinterlassen.
+
+## Wochenveröffentlichung (nur die wöchentliche Aufgabe)
+
+1. `git fetch origin`. Gibt es auf `origin/sammeln` keine Commits, die nicht in `origin/main` sind (`git log origin/main..origin/sammeln` leer): still beenden, nichts pushen.
+2. Ein laufender Künstler-Lauf hält die Veröffentlichung nicht auf: Es geht nur mit, was auf `sammeln` committet ist (eine Reservierung ohne fertige Seite ist harmlos).
+3. `git checkout sammeln && git pull --rebase origin sammeln`, dann `python3 generator/selftest.py` und `python3 generator/build.py`. Ändert der Build Dateien, als `build: Wochenstand` auf `sammeln` committen und pushen. Bricht der Build ab: nichts veröffentlichen, Betreiber benachrichtigen.
+4. `git checkout main && git pull --rebase origin main && git merge --ff-only origin/sammeln`. Klappt kein Fast-Forward (jemand hat auf `main` committet): `git merge --no-edit origin/sammeln`, `python3 generator/build.py`, Ergebnis committen.
+5. `git push origin main` (ohne `[skip netlify]`). Danach `sammeln` auf denselben Stand bringen: `git checkout sammeln && git merge --ff-only main && git push origin sammeln`.
+6. Keine eigene Log-Zeile schreiben (wäre ein zusätzlicher Commit). Stattdessen den Betreiber kurz benachrichtigen: welche Künstler neu online gehen.
 
 ## Recherche
 
@@ -61,5 +77,5 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und v
 - `data/queue.json` – Reihenfolge und Status aller Künstler (Welle 1 Watchlist zuerst).
 - `data/artists/<slug>.json` – eine Datei je Künstler; `status: "stub"` = Platzhalterseite (noindex, nicht auf der Startseite), `"published"` = volle Seite.
 - `generator/` – `build.py`, Templates (`artist.html.j2`, `stub.html.j2`, `legal.html.j2`), Startseite `home.html`, Illustrationen `strips/`, Prüfskripte.
-- `site/` – fertige Website, wird committet und von Netlify ausgeliefert. Nie von Hand ändern, immer über `build.py`.
+- `site/` – fertige Website, wird committet und von Netlify (nur aus `main`) ausgeliefert. Nie von Hand ändern, immer über `build.py`.
 - `data/log.md` – eine Zeile pro Lauf.

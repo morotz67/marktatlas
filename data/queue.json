@@ -252,17 +252,24 @@
    "note": "volle Seite; nur 10 belegte Lose (7 Zuschläge). Offen: Gailer (Juli 2024, 4–5 Lose), Hargesheimer (2025/2026, Website per robots.txt gesperrt), Hampel A132 Los 1134 (nur Ergebnis-PDF), Scheublein, Kiefer, Siebers – nur über Portale bekannt; WebSearch-Budget (200 pro Lauf) war aufgebraucht"
   },
   {
-   "slug": "wilhelm-velten",
-   "name": "Wilhelm Velten",
-   "wave": 1,
-   "status": "open"
-  },
-  {
    "slug": "karl-raupp",
    "name": "Karl Raupp",
    "wave": 1,
    "status": "open",
    "eigener_bestand": true
+  },
+  {
+   "slug": "heinrich-nauen",
+   "name": "Heinrich Nauen",
+   "wave": 1,
+   "status": "open",
+   "eigener_bestand": true
+  },
+  {
+   "slug": "wilhelm-velten",
+   "name": "Wilhelm Velten",
+   "wave": 1,
+   "status": "open"
   },
   {
    "slug": "carl-reiser",
@@ -347,13 +354,6 @@
    "name": "Andreas Dirks",
    "wave": 1,
    "status": "open"
-  },
-  {
-   "slug": "heinrich-nauen",
-   "name": "Heinrich Nauen",
-   "wave": 1,
-   "status": "open",
-   "eigener_bestand": true
   },
   {
    "slug": "walter-ophey",
