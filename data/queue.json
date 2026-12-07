@@ -319,8 +319,11 @@
    "slug": "fritz-winter",
    "name": "Fritz Winter",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-07T11:12:04Z"
+   "status": "done",
+   "claimed_at": "2026-12-07T11:12:04Z",
+   "done_at": "2026-12-07T11:45:36Z",
+   "lots": 31,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); Van Ham 12, Ketterer 7, Lempertz 7, Grisebach 4, Dorotheum 1. Offen: Ketterer-Ergebnisliste (result.php, Künstlernr. 160) client_error – günstigere Ketterer-Lose fehlen; drei Ketterer-Lose (520/349, 561/329, 611/316) und fünf Lempertz-Lose nur mit Ergebnis, Technik/Maße offen (tech_offen); 7 Van-Ham-Online-Lose ohne belegbares Datum (auction.van-ham.com id-66416/66436/66467/68311/70813/71740/73830); Karl & Faber und Neumeister ohne abrufbare Ergebnisse"
   },
   {
    "slug": "fritz-overbeck",

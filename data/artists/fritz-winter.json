@@ -1,0 +1,860 @@
+{
+ "slug": "fritz-winter",
+ "name": "Fritz Winter",
+ "status": "published",
+ "region": "alpen",
+ "stand": "2026-12-07",
+ "birth": {
+  "date": "1905-09-22",
+  "place": "Altenbögge (Bönen)",
+  "text": "22. September 1905 Altenbögge (Westfalen)"
+ },
+ "death": {
+  "date": "1976-10-01",
+  "place": "Herrsching am Ammersee",
+  "text": "1. Oktober 1976 Herrsching am Ammersee"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Fritz_Winter_(Maler)",
+  "https://d-nb.info/gnd/118633821",
+  "https://www.deutsche-biographie.de/sfz117692.html"
+ ],
+ "sort_name": "Winter",
+ "split_year": 2024,
+ "ort": "München",
+ "list_line": "Bauhaus-Schüler und Maler von ZEN 49 · Gemälde meist {q1_all}–{q3_all} €",
+ "lead": "Abstrakter Maler aus Westfalen, der ab 1935 in Dießen am Ammersee lebte. Er studierte am Bauhaus, gründete 1949 die Münchner Gruppe ZEN 49 mit und stellte dreimal auf der documenta aus. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Lehre als Grubenelektriker (1919–1922); Studium am Bauhaus Dessau 1927–1930, unter anderem bei Albers, Kandinsky, Schlemmer und Klee"
+  ],
+  [
+   "Kreis",
+   "1949 Mitgründer der Gruppe der Gegenstandslosen, später ZEN 49; documenta 1955, 1959 und 1964"
+  ],
+  [
+   "Lehrtätigkeit",
+   "Pädagogische Akademie Halle 1931–1933; Professor in Kassel 1955–1970"
+  ],
+  [
+   "Hauptmotive",
+   "Gegenstandslose Bilder: frühe „Zellen“ und „Sternbilder“, die Folge „Triebkräfte der Erde“ (1944), grafisch geprägte Bilder der 1950er Jahre, Farbräume der 1960er Jahre"
+  ],
+  [
+   "Werkverzeichnis",
+   "Gemälde und weitere Techniken: Gabriele Lohberg, 1986; Druckgrafik: Karlheinz Gabler, 1968, und Helga Gausling, 2004"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag, bis {max_hammer} €; Zeichnungen und Mischtechniken auf Papier meist 1.000–2.400 €",
+ "absatzmarkt": "München (Ketterer) und Köln (Lempertz, Van Ham)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Spitze {max_hammer} €; Zeichnungen meist 1.000–2.400 €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose bei {n_houses} Häusern belegen, {n_sold} davon mit Zuschlag. {n_paint} Gemälde in Öl, auf Leinwand oder auf Papier, brachten {min_all} bis {max_hammer} €, im Median {med_all} €. Die Spanne ist groß. Ölbilder auf Papier oder Karton lagen meist bei 4.000 bis 14.000 €, Leinwände der 1960er Jahre bei 30.000 € und mehr. Den höchsten Zuschlag erzielte „{max_title}“ (1966) bei {max_house} im Dezember {max_year}. Zeichnungen und Mischtechniken auf Papier brachten meist 1.000 bis 2.400 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“ (1966), {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{med_house2} €",
+   "Median der Gemälde bei {house2} ({n_house2} Lose); bei {house1} {med_house1} €"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Bei Fritz Winter entscheiden Technik, Format und Entstehungszeit. Am höchsten liegen Ölbilder auf Leinwand aus den 1960er Jahren. Belegt sind „Ein Tag“ (1963, 80,5 × 90,5 cm) bei Ketterer 2024 mit rund 45.000 €, „Stufen“ (1964, 80 × 90 cm) bei Grisebach 2026 mit rund 45.000 €, „Vor Rot“ (1961, 131 × 97 cm) bei Lempertz 2023 mit 36.000 € und „Schwarz vor Blau“ (1967, 70 × 60 cm) bei Van Ham 2024 mit 30.000 €. Ketterer verkaufte außerdem „Spätsommer“ (1960), „Zwischen Rot“ (1965) und „{max_title}“ (1966) für rund 80.000, 75.000 und {max_hammer} €. Zu diesen drei Losen ließen sich Technik und Maße nicht prüfen.",
+   "Am häufigsten kommen Ölbilder auf Papier oder Karton zur Auktion. Sie brachten meist 4.000 bis 14.000 €: zwei kleine Blätter von 1935 (rund 14 × 17 cm) bei Van Ham 2025 je 4.000 €, Arbeiten der Jahre 1949 bis 1952 bei Van Ham 7.000 bis 10.000 €. Eine Ausnahme ist „Triebkräfte der Erde“ (1944, 58,7 × 47 cm), ein Blatt aus der Folge, die als Schlüsselwerk seiner Abstraktion gilt. Es brachte bei Ketterer 2021 rund 76.000 € bei einer Schätzung von 60.000 €.",
+   "Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main}, dem Haus mit den meisten Losen, lag der Median der Gemälde {years_new} bei {med_new_main} €. Dort kamen vor allem Ölbilder auf Papier zur Auktion, die großen Leinwände liefen meist bei Ketterer, Lempertz und Grisebach.",
+   "Zeichnungen in Tusche oder Filzstift, Mischtechniken und Monotypien brachten 1.000 bis 2.400 €. Mehr erzielte „Blau vor Weiß“ (1953, Acryl, Tempera und Gouache auf Papier, 50 × 69 cm) im Dorotheum 2022 mit rund 12.000 €. Für Druckgrafik ließ sich kein Ergebnis belegen; eine Farblithografie von 1961 schätzte Van Ham 2025 auf 300 bis 500 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz 26 % (2022 bis 2025) und 27 % (2026). Grisebach berechnete 2026 34 % bei Differenzbesteuerung (Umsatzsteuer enthalten) oder 29 % zuzüglich Umsatzsteuer. Ketterer nennt nur Preise mit Aufgeld; zurückgerechnet mit 25 % (2021), 27 % (2024) und 29 % (2026) ergeben sich runde Zuschläge. Die Sätze für 2021 und 2024 sind nicht geprüft, die Ketterer-Zuschläge daher geschätzt. Van Ham nennt zusätzlich 1,5 % Folgerecht.",
+  "spitzen": "Vor dem hier erfassten Zeitraum erzielte Ketterer teils höhere Preise: „Triebkräfte der Erde“ (1944, Auktion 479) brachte 206.250 €, „Hell einfließend“ (1965) im Dezember 2020 193.750 €, jeweils mit Aufgeld. Ebenfalls im Dezember 2020 verkaufte Ketterer „Berührung mit Rot“ (1966, Öl auf Leinwand, 60 × 70 cm) für 87.500 € mit Aufgeld. Ein Bild gleichen Titels und Jahres ist das teuerste Los auf dieser Seite; ob es dasselbe Bild ist, ließ sich nicht prüfen."
+ },
+ "euro_ok": [
+  "206.250",
+  "193.750",
+  "87.500"
+ ],
+ "absatz": {
+  "text": [
+   "Winters Markt verteilt sich auf Köln und München. {house1} in Köln brachte mit {n_house1} Losen die meisten, vor allem Ölbilder auf Papier und Arbeiten auf Papier. Der Median der Gemälde lag dort bei {med_house1} €, das teuerste war „Schwarz vor Blau“ mit {max_house1} €. Lempertz in Köln verkaufte {n_house3} Bilder für 7.000 bis 50.000 €, im Median {med_house3} €.",
+   "Die höchsten Preise kommen aus München. Bei {house2} brachten {n_house2} Gemälde im Median {med_house2} €, darunter die drei höchsten Zuschläge seit 2021. Ketterers vollständige Ergebnisliste war allerdings nicht abrufbar; belegt sind vor allem Lose aus Ketterers Übersicht der teuersten Winter-Verkäufe. Günstigere Ketterer-Verkäufe fehlen daher wohl zum Teil, und der Median dort ist eher zu hoch.",
+   "Grisebach in Berlin verkaufte 2026 „Stufen“ für rund 45.000 € und ein Bild auf Karton für rund 6.000 €; „März 63“ (Schätzung 30.000–40.000 €) steht nicht in der Ergebnisliste. Das Dorotheum in Wien verkaufte 2022 eine Arbeit auf Papier. Auch Karl & Faber in München bot Werke von Winter an; Ergebnisse ließen sich dort nicht prüfen."
+  ],
+  "liquiditaet": "Gut, über mehrere Häuser verteilt. Von den belegten Losen fanden {sold_rate} einen Käufer. Ketterer und Grisebach führen unverkaufte Lose in ihren Ergebnislisten aber nicht auf, und bei Lempertz ließen sich Lose ohne Ergebnis nicht prüfen. Die Quote ist daher eher zu hoch."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur und Datierung",
+    "Gemälde und größere Papierarbeiten sind meist mit „FWinter“ oder „fwinter“ und zweistelliger Jahreszahl signiert, etwa „FWinter 61“ auf „Vor Rot“ (Lempertz 2023). Kleine Arbeiten tragen oft nur das Monogramm „FW“ mit Jahr, etwa „FW 35“ auf „Kristall“ (Van Ham 2025). Auf der Rückseite von Leinwänden stehen häufig Titel, Signatur und Datum."
+   ],
+   [
+    "Werkverzeichnis Lohberg",
+    "Das Werkverzeichnis von Gabriele Lohberg (1986) erfasst Gemälde und weitere Techniken, auch Öl auf Papier. Die Häuser zitieren es als „Lohberg“ mit Nummer, etwa Lohberg 766 für „Triebkräfte der Erde“ (Ketterer 2021) oder Lohberg 2383 für „Vor Rot“. Grisebach vermerkte 2026 bei zwei Bildern ausdrücklich, dass sie nicht im Verzeichnis stehen."
+   ],
+   [
+    "Expertisen",
+    "Für Werke ohne Verzeichnisnummer legten die Häuser zuletzt Bestätigungen von Dr. Gabriele Lohberg, Krefeld, vor, etwa bei „Ein Tag“ (Ketterer, Expertise vom 11. November 2024) und „Schwarz vor Blau“ (Van Ham, Oktober 2024). Ältere Bestätigungen stammen von Helga Gausling, Nichte und Erbin Winters, für das Fritz-Winter-Haus in Ahlen; dort sind Werke mit einer Archivnummer registriert. Helga Gausling starb 2022."
+   ],
+   [
+    "Etiketten auf der Rückseite",
+    "Werke aus der Fritz-Winter-Stiftung tragen Etiketten mit Inventarnummer: „Vor Rot“ hat auf dem Keilrahmen ein Etikett der Bayerischen Staatsgemäldesammlungen (HST:1204) und die Stiftungsnummer 121, ein Blatt aus dem Zyklus „Schöpfungen“ das Stiftungsetikett Nr. 373. Auch Etiketten des Fritz-Winter-Hauses Ahlen kommen vor."
+   ],
+   [
+    "Unikat oder Druckgrafik",
+    "Winter schuf ab 1949 auch Siebdrucke und Lithografien in Auflage. Sie sind nummeriert und im Verzeichnis von Karlheinz Gabler (1968) erfasst, etwa die Farblithografie „Im Wind“ (1961) als Gabler 50. Monotypien sind dagegen Unikate: Grisebach führte „Vor dem Tag“ (1950) als Monotypie mit Grattage."
+   ]
+  ],
+  "preis_drueckt": "Fehlender Eintrag im Werkverzeichnis ohne Expertise, kleines Format, Zeichnung statt Malerei; bei Papierarbeiten Lichtrand, Knicke und verfärbtes Papier.",
+  "werkverzeichnis": "Gabriele Lohberg: Fritz Winter. Leben und Werk. Mit Werkverzeichnis der Gemälde und weiterer Techniken, Bruckmann, München 1986 (zitiert als „Lohberg“ mit Nummer). Druckgrafik: Karlheinz Gabler, Das graphische Werk von Fritz Winter, Frankfurt am Main 1968 (zitiert als „Gabler“); Helga Gausling (Hg.), Das graphische Werk 1950–1975, 2004. Ein eigenes Verzeichnis der Zeichnungen und Arbeiten auf Papier gibt es laut Neuer Deutscher Biographie nicht.",
+  "provenienz": "Viele Werke kommen aus deutschem Privatbesitz, manche aus dem Nachlass oder aus der Fritz-Winter-Stiftung. „Vor Rot“ (Lempertz 2023) ging von Winter an die Bayerischen Staatsgemäldesammlungen, dann an die Stiftung und später in Privatbesitz; ein Blatt aus den „Schöpfungen“ (Ketterer 2021) gab die Stiftung 1983 an eine Privatsammlung ab. Ketterer führte 2020 ein Werk mit der Herkunft „Nachlass Fritz Winter (bis 2010)“."
+ },
+ "leben": {
+  "text": [
+   "Fritz Winter wurde am 22. September 1905 in Altenbögge in Westfalen geboren, heute ein Teil von Bönen. Er war das älteste von acht Kindern eines Bergmanns. Von 1919 bis 1922 lernte er Grubenelektriker auf der Zeche Westfalen in Ahlen und arbeitete danach als Bergmann. Ab 1924 malte und zeichnete er regelmäßig.",
+   "Von 1927 bis 1930 studierte er am Bauhaus in Dessau, unter anderem bei Josef Albers, Wassily Kandinsky, Oskar Schlemmer und Paul Klee. Er besuchte Ernst Ludwig Kirchner in Davos und arbeitete 1930 drei Monate im Berliner Atelier des Bildhauers Naum Gabo. Von 1931 bis 1933 lehrte er an der Pädagogischen Akademie in Halle. 1935 zog er nach Dießen am Ammersee, wo er bis zu seinem Tod lebte.",
+   "1937 wurden in der Aktion „Entartete Kunst“ Werke von ihm aus Museen beschlagnahmt. Ab 1939 war er Soldat, 1944 wurde er schwer verwundet. Im Genesungsurlaub entstand die Bildfolge „Triebkräfte der Erde“. Bis 1949 war er in sowjetischer Kriegsgefangenschaft.",
+   "Nach der Rückkehr gründete er 1949 in München mit anderen die Gruppe der Gegenstandslosen, später ZEN 49. 1950 erhielt er auf der Biennale in Venedig einen zweiten Preis. Er stellte 1955, 1959 und 1964 auf der documenta in Kassel aus und lehrte von 1955 bis 1970 als Professor in Kassel. In den 1950er Jahren wurden seine Bilder stärker grafisch, in den 1960er Jahren arbeitete er mit großen Farbflächen.",
+   "1975 wurde in Ahlen das Fritz-Winter-Haus eröffnet. Fritz Winter starb am 1. Oktober 1976 in Herrsching am Ammersee. 1981 entstand die Fritz-Winter-Stiftung mit Sitz bei den Bayerischen Staatsgemäldesammlungen in München."
+  ],
+  "museen": "Werke unter anderem in der Pinakothek der Moderne in München (Fritz-Winter-Stiftung, Kernbestand 151 Gemälde und Papierarbeiten), im Museum für Gegenwartskunst Siegen (sechs Blätter „Triebkräfte der Erde“), im Kunstmuseum Stuttgart und im Fritz-Winter-Haus in Ahlen. Ausstellungen zuletzt unter anderem auf der documenta 14 (2017) und „Durchbruch zur Farbe“ in Hagen und Erfurt (2020/21).",
+  "timeline": [
+   [
+    "1905",
+    "geboren in Altenbögge (Westfalen)"
+   ],
+   [
+    "1919",
+    "Lehre als Grubenelektriker in Ahlen"
+   ],
+   [
+    "1927",
+    "Studium am Bauhaus Dessau"
+   ],
+   [
+    "1935",
+    "Umzug nach Dießen am Ammersee"
+   ],
+   [
+    "1944",
+    "Bildfolge „Triebkräfte der Erde“"
+   ],
+   [
+    "1945",
+    "Kriegsgefangenschaft bis 1949"
+   ],
+   [
+    "1949",
+    "Mitgründer von ZEN 49"
+   ],
+   [
+    "1955",
+    "documenta 1, Professur in Kassel"
+   ],
+   [
+    "1976",
+    "gestorben in Herrsching am Ammersee"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühwerk der 1930er Jahre",
+   "d": "Kleine Ölbilder auf Papier mit abstrakten Formen, etwa „Kristall“ oder der Zyklus „Schöpfungen“; oft nur mit Monogramm „FW“ und Jahr bezeichnet.",
+   "bsp": "„Kristall“ (1935): 4.000 €; „Schöpfungen“ (1936): rund 14.000 €"
+  },
+  {
+   "t": "Triebkräfte der Erde (1944)",
+   "d": "Folge von Ölbildern auf Papier aus dem Genesungsurlaub 1944. Sechs Blätter besitzt das Museum für Gegenwartskunst Siegen.",
+   "bsp": "rund 76.000 € (Ketterer 2021)"
+  },
+  {
+   "t": "Bilder um 1950",
+   "d": "Öl auf Papier oder Karton, oft um 50 × 70 cm, mit grafisch geprägten Formen; dazu Leinwände wie „Schwingendes Blau“ (1956).",
+   "bsp": "7.000–10.000 €; „Schwingendes Blau“ rund 23.000 €"
+  },
+  {
+   "t": "Farbbilder der 1960er Jahre",
+   "d": "Öl auf Leinwand mit großen Farbflächen, Titel wie „Vor Rot“, „Ein Tag“ oder „Schwarz vor Blau“.",
+   "bsp": "30.000–45.000 € belegt; bei Ketterer bis {max_hammer} €"
+  },
+  {
+   "t": "Spätwerk und Zeichnungen",
+   "d": "Öl auf Karton oder Papier aus den 1970er Jahren, späte Filzstiftzeichnungen, dazu Tuschezeichnungen und Monotypien.",
+   "bsp": "1.000–6.000 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Fritz Winter wert?",
+   "a": "Seit 2021 brachten {n_paint} Gemälde {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Ölbilder auf Papier oder Karton lagen meist bei 4.000 bis 14.000 €, Leinwände der 1960er Jahre bei 30.000 € und mehr. Dazu kommt das Aufgeld des Hauses, je nach Haus 25 bis 34 %."
+  },
+  {
+   "q": "Was ist eine Zeichnung von Winter wert?",
+   "a": "Zeichnungen in Tusche oder Filzstift, Mischtechniken und Monotypien brachten seit 2021 meist 1.000 bis 2.400 €; eine größere Arbeit in Acryl, Tempera und Gouache 2022 rund 12.000 €. Ölbilder auf Papier zählen hier zu den Gemälden und lagen meist bei 4.000 € und mehr. Wichtig ist also, ob ein Blatt in Öl gemalt ist."
+  },
+  {
+   "q": "Wo werden Werke von Fritz Winter versteigert?",
+   "a": "Die meisten belegten Lose kamen von {house1} in Köln ({n_house1}), danach von {house2} in München ({n_house2}) und Lempertz in Köln ({n_house3}). Die höchsten Zuschläge seit 2021 erzielte {house2}. Daneben verkauften Grisebach in Berlin und das Dorotheum in Wien einzelne Werke."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Gemälde und Ölbilder auf Papier sollten im Werkverzeichnis von Gabriele Lohberg (1986) stehen. Für Werke ohne Nummer legten die Auktionshäuser zuletzt Expertisen von Gabriele Lohberg vor. Typisch sind die Signatur „FWinter“ mit Jahr oder das Monogramm „FW“; auf Leinwänden stehen Titel, Signatur und Datum oft auch auf der Rückseite."
+  },
+  {
+   "q": "Was ist die Fritz-Winter-Stiftung?",
+   "a": "Winter schenkte 1974/75 zahlreiche Bilder dem Galerieverein München. Daraus ging 1981 die Fritz-Winter-Stiftung hervor, mit Sitz bei den Bayerischen Staatsgemäldesammlungen; ihr Kernbestand umfasst 151 Gemälde und Papierarbeiten. Einzelne Werke aus der Stiftung kamen in den Handel und tragen Etiketten mit Inventarnummern."
+  }
+ ],
+ "methodik_extra": "Ketterer zeigt nur Preise mit Aufgeld; zurückgerechnet mit 25 % (2021), 27 % (Dezember 2024) und 29 % (2026, Satz laut Losseite der Auktion 611), was jeweils runde Zuschläge ergibt; die Ketterer-Zuschläge gelten als geschätzt. Drei Ketterer-Lose („Zwischen Rot“, „Spätsommer“, „Berührung mit Rot“) sind nur über die Liste der verkauften Fritz-Winter-Objekte auf Ketterers Losseiten belegt: Datum über die Auktionsnummer, Technik und Maße fehlen, sie sind als Gemälde gezählt. Ketterers vollständige Ergebnisliste war nicht abrufbar. Lempertz: Ergebnisse mit Aufgeld aus dem Künstlerverzeichnis (÷ 1,26 für 2022 bis 2025, ÷ 1,27 für 2026), Datum aus der Ergebnisübersicht; außer bei „Vor Rot“ (Losseite) und Los 1248/231 (Katalog) fehlen Technik und Maße, diese fünf Lose sind als Gemälde gezählt, und das Verzeichnis nennt nur den unteren Schätzwert. Van Ham: 32 % laut Losseiten; Daten der Online-Auktionen als Schlusstag über Katalogseiten oder veryimportantlot.com; die Ergebnisse von A1274 Los 98 und A1282 Los 166 nur über veryimportantlot.com. Grisebach: Ergebnisliste der Auktionen 375–377 mit Aufgeld ohne Umsatzsteuer (÷ 1,29); „März 63“ fehlt dort und steht als ohne Ergebnis; Los 761/1737 ÷ 1,27 (Satz nicht belegt). Dorotheum: Preis mit Aufgeld und Umsatzsteuer, ÷ 1,28 zurückgerechnet (Satz nicht geprüft). Nicht aufgenommen: sieben Van-Ham-Lose, deren Auktion und Datum sich nicht belegen ließen; Lose vor 2021; Karl & Faber und Neumeister (keine Ergebnisse abrufbar).",
+ "quellen": [
+  {
+   "t": "Ketterer Kunst, Auktion 525, Los 210 „Triebkräfte der Erde“ (10.12.2021), mit Liste der verkauften Fritz-Winter-Objekte",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000058&anummer=525"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 520 Evening Sale (18.6.2021)",
+   "u": "https://kettererkunst.com/catalog.php?a=520"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 611, Los 305 (Datum 5.12.2026 und Aufgeld)",
+   "u": "https://www.kettererkunst.com/details-e.php?obnr=126000939&anummer=611"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 513, Los 51 „Berührung mit Rot“ (11.12.2020)",
+   "u": "https://kettererkunst.de/kunst/kd/details.php?anummer=513&obnr=120002770"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 514, Los 253 (Datum der Auktion 514: 11.12.2020)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=120002367&anummer=514"
+  },
+  {
+   "t": "Ketterer Kunst, Biografie Fritz Winter",
+   "u": "https://www.kettererkunst.com/bio/FritzWinter-1905-1976.php"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Fritz Winter (Ergebnisse mit Aufgeld)",
+   "u": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html"
+  },
+  {
+   "t": "Lempertz, Übersicht der Auktionsergebnisse (Auktionsdaten)",
+   "u": "https://www.lempertz.com/en/auctions/sale-results.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1248 Day Sale Moderne Kunst, Juni 2024 (PDF)",
+   "u": "https://Lempertz.com/lempertz_api/images/Kat_1248_MK_Day_Juni_2024_DS.pdf"
+  },
+  {
+   "t": "Van Ham, A1093 The Course of Abstraction (28.4.–6.5.2021)",
+   "u": "https://van-ham.com/en/auctioncatalogue/a1093-the-course-of-abstraction.html"
+  },
+  {
+   "t": "Van Ham, A1135 Art Informel (4.–12.5.2022)",
+   "u": "https://van-ham.com/en/auctioncatalogue/a1135-art-informel.html"
+  },
+  {
+   "t": "Van Ham, Kataloge und Ergebnisse 2024",
+   "u": "https://van-ham.com/en/auctions/auctions-and-results/catalogues-and-results-2024-van-ham-kunstauktionen.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1229 Los 39 „Schwebende Formen“ (12.9.2024)",
+   "u": "https://veryimportantlot.com/en/lot/view/schwebende-formenschwebende-formen-1295423"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1274 Los 99 „Kristall“ (16.10.2025)",
+   "u": "https://veryimportantlot.com/en/lot/view/fritz-winter-kristall-1472975"
+  },
+  {
+   "t": "Grisebach, Ergebnisliste der Auktionen 375–377 (Sommer 2026)",
+   "u": "https://www.grisebach.com/assets/downloads/auktionshaus/auktionsergebnisse/gri_375-377_results_final.pdf"
+  },
+  {
+   "t": "Grisebach, Auktion 376, Los 421 „März 63“",
+   "u": "https://www.grisebach.com/en/lot/4073870"
+  },
+  {
+   "t": "Grisebach, Auktion 376, Los 424 „Stufen“",
+   "u": "https://www.grisebach.com/en/lot/4073904"
+  },
+  {
+   "t": "Grisebach, Versteigerungsbedingungen, Stand 15.5.2026 (PDF)",
+   "u": "https://www.grisebach.com/assets/downloads/grisebach_versteigerungsbedingungen_150526.pdf"
+  },
+  {
+   "t": "Karl & Faber, Auktion 279, Fritz Winter, Ohne Titel (Archiv Fritz-Winter-Haus, Bestätigungen Helga Gausling)",
+   "u": "https://www.karlundfaber.de/en/auctions/279/modern-art/2790876/"
+  },
+  {
+   "t": "Wikipedia: Fritz Winter (Maler)",
+   "u": "https://de.wikipedia.org/wiki/Fritz_Winter_(Maler)"
+  },
+  {
+   "t": "Anna Rühl: Winter, Fritz. In: Neue Deutsche Biographie 28 (2024)",
+   "u": "https://www.deutsche-biographie.de/sfz117692.html"
+  },
+  {
+   "t": "Kehrer Verlag, Presseinformation „Fritz Winter. Ausgewählt“ (Fritz-Winter-Stiftung)",
+   "u": "https://www.kehrerverlag.com/media/attachment/file/p/r/presseinformation_winter_fritz_2018_de.pdf"
+  },
+  {
+   "t": "Bayerische Staatsgemäldesammlungen: Fritz Winter, Ohne Titel, 1964 (Fritz-Winter-Stiftung)",
+   "u": "https://www.sammlung.pinakothek.de/en/artwork/k2xnOQ9LPd"
+  },
+  {
+   "t": "Museum für Gegenwartskunst Siegen, Sammlung (1940er Jahre)",
+   "u": "https://www.mgksiegen.de/en/sammlung/?y=1940"
+  },
+  {
+   "t": "museum.de: Fritz-Winter-Haus, Ahlen",
+   "u": "https://www.museum.de/en/museen/fritz-winter-haus"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2021-05-06",
+   "sale": "A1093 Online Only: The Course of Abstraction",
+   "lot": "14",
+   "title": "Ohne Titel",
+   "year": "1949",
+   "tech": "Mischtechnik auf grauem Papier",
+   "medium": "papier",
+   "h": 30.5,
+   "w": 42,
+   "lo": 1800,
+   "hammer": 2400,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/fritz-winter/fritz-winter-ohne-titel-30.html",
+   "note": "Losseite: 3.168 € inkl. Aufgeld ÷ 1,32 = 2.400 €; Schätzung 1.800 € (Einzelwert); monogrammiert und datiert u. r. 'FW 49'; Prov. Privatsammlung Baden-Württemberg. Seite nennt 28.04.2021 (Beginn); Online-Auktion lief laut van-ham.com/en/auctioncatalogue/a1093-the-course-of-abstraction.html 28.4.–6.5.2021, Datum = Schlusstag."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-06-18",
+   "sale": "520 Evening Sale",
+   "lot": "349",
+   "title": "Zwischen Rot",
+   "year": "1965",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "hammer": 75000,
+   "status": "v",
+   "est_hammer": true,
+   "tech_offen": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000058&anummer=525",
+   "note": "NEU, Losseite nicht gefunden. Ergebnis 93.750 € aus der Tabelle 'Fritz Winter – von Ketterer Kunst verkaufte Objekte' (Auktion 520 / Los 349) auf der angegebenen Losseite und anderen Ketterer-Losseiten; Ketterer-Ergebnisse sind inkl. Aufgeld; mit 25 % zurückgerechnet = 75.000 €. Datum: Katalogseite https://kettererkunst.com/catalog.php?a=520 = '520 Evening Sale, June 18, 2021, in Munich', dort genau ein Fritz-Winter-Werk. Technik, Maße, Schätzung unbekannt; medium 'lw' nur als Standard, nicht belegt."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-12-10",
+   "sale": "525 Evening Sale",
+   "lot": "210",
+   "title": "Triebkräfte der Erde",
+   "year": "1944",
+   "tech": "Öl auf Papier",
+   "medium": "karton",
+   "h": 58.7,
+   "w": 47,
+   "lo": 60000,
+   "hammer": 76000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000058&anummer=525",
+   "note": "Losseite: Ergebnis 95.000 € inkl. Aufgeld; mit 25 % zurückgerechnet = 76.000 €; Schätzung 60.000 €; blattgroß; links unten signiert und datiert; Lohberg 766; Provenienz u. a. Galerie Gunzenhauser, Sammlung Deutsche Bank; ausgestellt Kunst-Museum Ahlen 2005/06"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2021-12-10",
+   "sale": "524 Kunst nach 1945 / Zeitgenössische Kunst II",
+   "lot": "6",
+   "title": "Ohne Titel (aus dem Zyklus \"Schöpfungen\")",
+   "year": "1936",
+   "tech": "Mischtechnik. Öl und Graphit auf leichtem Karton",
+   "medium": "karton",
+   "h": 50,
+   "w": 70,
+   "lo": 15000,
+   "hammer": 14000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000275&anummer=524&detail=1",
+   "note": "Losseite: Ergebnis 17.500 € inkl. Aufgeld; mit 25 % zurückgerechnet = 14.000 €; Schätzung 15.000 €; blattgroß; unten rechts monogrammiert und datiert; Lohberg 694; Provenienz Fritz-Winter-Stiftung, München (1983 an Privatsammlung NRW); rückseitig Etikett mit Nr. 373 der Fritz-Winter-Stiftung"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-05-12",
+   "sale": "A1135 Online Only: Art Informel",
+   "lot": "49",
+   "title": "Ohne Titel",
+   "year": "1972",
+   "tech": "Öl auf Beryll Velin (Trockenstempel)",
+   "medium": "karton",
+   "h": 43,
+   "w": 61,
+   "lo": 3000,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/fritz-winter/ohne-titel-109.html",
+   "note": "KORREKTUR Datum: Künstlerseite nennt 04.05.2022 = Beginn; Online-Auktion lief laut Suchtreffer-Titel der Katalogseite van-ham.com/en/auctioncatalogue/a1135-art-informel.html 'Auction: 4 – 12 May 2022, 6 p.m.' → Schlusstag 12.05.2022. Sonst unverändert: 7.920 € inkl. Aufgeld ÷ 1,32 = 6.000 €; Schätzung 3.000 € (Einzelwert); Maß evtl. inkl. Rahmen; Expertise Dr. Gabriele Lohberg vom 8.3.2022; Prov. Galerie Schüler, Berlin; Privatsammlung NRW."
+  },
+  {
+   "house": "Dorotheum",
+   "date": "2022-11-29",
+   "sale": "Moderne Kunst",
+   "lot": "131",
+   "title": "Blau vor Weiß",
+   "year": "1953",
+   "tech": "Acryl, Tempera, Gouache auf starkem Papier",
+   "medium": "papier",
+   "h": 50,
+   "w": 69,
+   "lo": 12000,
+   "hi": 15000,
+   "hammer": 12000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://dorotheum.com/cz/l/8293385",
+   "note": "Losseite (tschechische Fassung): verkauft für 15.360 € 'inkl. Käuferaufgeld und MwSt.'; ÷ 1,28 (Differenzbesteuerung 2022 laut früherem Lauf, AGB nicht geprüft) = 12.000 € (rund, = untere Schätzung); Schätzung 12.000–15.000 €; sign. u. dat. 'fWinter 53', verso nochmals sign. u. dat.; Prov. Galerie Ostertag, Frankfurt; Privatsammlung Deutschland (1980 erworben); Lohberg-Nr. auf der Seite nicht genannt."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Moderne Kunst",
+   "lot": "252",
+   "title": "Blau-Grau",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 15000,
+   "hammer": 15000,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Ergebnis und Schätzung aus dem Lempertz-Künstlerverzeichnis: 18.900 € inkl. Aufgeld ÷ 1,26 = 15.000 €; Schätzung dort nur '15.000 €' (Verzeichnis zeigt offenbar nur den unteren Wert, vgl. 1223/49: Verzeichnis 35.000 €, Losseite 35.000–40.000 €) → hi weggelassen. Datum: Lempertz-Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html '1212 Day Sale - Modern Art, 03.12.2022 11:00, Cologne'. Losseite .../lot/1212-1/252-fritz-winter.html gesperrt (PROVENANCE_REQUIRED), Katalog-PDF Kat_1212_MK_DaySale_Dez_2022_DS.pdf Fehler. Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-06",
+   "sale": "1223 Evening Sale – Moderne und Zeitgenössische Kunst",
+   "lot": "49",
+   "title": "Vor Rot",
+   "year": "1961",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 131,
+   "w": 97,
+   "lo": 35000,
+   "hi": 40000,
+   "hammer": 36000,
+   "status": "v",
+   "url": "https://lempertz.com/en/catalogues/lot/1223-1/49-fritz-winter.html",
+   "note": "Losseite: 45.360 € inkl. Aufgeld ÷ 1,26 = 36.000 €; Schätzung 35.000–40.000 €; sign. u. dat. u. r. 'FWinter 61', verso auf Leinwand 'Vor Rot FWinter 61'; im Atelierrahmen; Prov.: Stiftung des Künstlers an die Bayerischen Staatsgemäldesammlungen (Inv. HST:1204, Etikett auf Keilrahmen), dann Fritz-Winter-Stiftung München (Inv. 121), Privatsammlung NRW; Lohberg 2383 (ganzseitig abgebildet, Nr. 126)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-12-02",
+   "sale": "1234 Day Sale – Moderne Kunst",
+   "lot": "221",
+   "title": "Warmes Rot",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 10000,
+   "hammer": 9000,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Künstlerverzeichnis: 11.340 € inkl. Aufgeld ÷ 1,26 = 9.000 €; Schätzung dort '10.000 €' (nur unterer Wert, hi weggelassen). Datum: Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html '1234 Day Sale - Modern Art, 02.12.2023 11:00, Cologne'. Losseite gesperrt (PROVENANCE_REQUIRED), Katalog-PDF Kat_1234_MKDay_Dez_2023_DS_New.pdf Fehler. Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-06-05",
+   "sale": "1248 Day Sale – Moderne Kunst",
+   "lot": "231",
+   "title": "Ohne Titel",
+   "year": "1965",
+   "tech": "Öl und Bleistift auf schwerem Papier",
+   "medium": "karton",
+   "h": 59.3,
+   "w": 38.7,
+   "lo": 5000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Ergebnis aus Künstlerverzeichnis: 8.820 € inkl. Aufgeld ÷ 1,26 = 7.000 €. Datum, Technik, Maße, Schätzung (5.000 €, Einzelwert) aus Katalog-PDF https://Lempertz.com/lempertz_api/images/Kat_1248_MK_Day_Juni_2024_DS.pdf ('Mittwoch, 5. Juni 2024, 11 Uhr, Lose 100–262'); Datum zusätzlich in der Ergebnisübersicht. Zweimal mit Bleistift sign. u. dat. u. r. 'FWinter 65'; hinter Glas gerahmt; Prov. Galerie Orangerie Reinz, Köln (1978), Privatsammlung NRW; Expertise Gabriele Lohberg, Köln, 28.8.1992 (Kopie); keine Lohberg-WVZ-Nr. PDF-Layout uneinheitlich, Zuordnung von Provenienz/Schätzung zu Los 231 laut Abruf 'beste Lesart'. Losseite gesperrt (PROVENANCE_REQUIRED)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-05",
+   "sale": "A517 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "528",
+   "title": "Ohne Titel",
+   "year": "1949",
+   "tech": "Öl auf Papier",
+   "medium": "karton",
+   "h": 50,
+   "w": 70,
+   "lo": 7000,
+   "hi": 10000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-untitled--id-67078-item.html",
+   "note": "Losseite: 9.240 € inkl. Aufgeld ÷ 1,32 = 7.000 €; Schätzung 7.000–10.000 €; Datum 05.06.2024 auf der Losseite; sign. u. dat. u. l. 'fwinter 49'; Prov. Privatsammlung München; Privatsammlung Norddeutschland; Lohberg 882. Auktionsnummer A517 aus Van-Ham-Auktionsübersicht 2024."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-09-12",
+   "sale": "A1229 Online Only: German Post War",
+   "lot": "38",
+   "title": "Ohne Titel",
+   "year": "1954",
+   "tech": "Tusche auf Velin",
+   "medium": "papier",
+   "h": 50,
+   "w": 70,
+   "lo": 1500,
+   "hi": 2000,
+   "hammer": 1300,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-untitled--id-68303-item.html",
+   "note": "Losseite: 1.716 € inkl. Aufgeld ÷ 1,32 = 1.300 €; Schätzung 1.500–2.000 €; sign. u. dat. u. r. 'FWinter 54'. Losseite ohne Datum: Datum über Nachbarlos 39 (Schwebende Formen, VIL 1295423: A1229, 12.09.2024), dessen VIL-Seite als Vorlos 'Ohne Titel' (VIL 1295422) verlinkt; Van-Ham-Item-ID 68303 direkt vor 68304 (Los 39)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-09-12",
+   "sale": "A1229 Online Only: German Post War",
+   "lot": "39",
+   "title": "Schwebende Formen",
+   "year": "1952",
+   "tech": "Öl und Pastell auf Karton",
+   "medium": "karton",
+   "h": 49.5,
+   "w": 69.5,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 7500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-schwebende-formen--id-68304-item.html",
+   "note": "Losseite: 9.900 € inkl. Aufgeld ÷ 1,32 = 7.500 €; Schätzung 6.000–8.000 €; sign. u. dat. u. r. 'FWinter 52', verso betitelt, sign. u. dat. Losseite ohne Datum: Auktion und Datum über VIL https://veryimportantlot.com/en/lot/view/schwebende-formenschwebende-formen-1295423 ('1229. Auction ONLINE ONLY | German Post War', 12.09.2024, Los 39); Van-Ham-Übersicht 2024: A1229 lief 4.–12.9.2024 → Schlusstag."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-27",
+   "sale": "A525 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "584",
+   "title": "Schwarz vor Blau",
+   "year": "1967",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 70,
+   "w": 60,
+   "lo": 30000,
+   "hi": 50000,
+   "hammer": 30000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-schwarz-vor-blau--id-71176-item.html",
+   "note": "Losseite: 39.600 € inkl. 32 % Aufgeld = 30.000 €; Schätzung 30.000–50.000 €; Datum 27.11.2024 auf der Losseite; sign. u. dat. u. r. 'FWinter 67', verso oben betitelt, sign. u. dat.; Prov. Privatsammlung Norddeutschland; Echtheitsbestätigung Dr. Gabriele Lohberg, Krefeld, 22.10.2024; Lohberg-Nr. nicht genannt. VIL (1337784) führt 30.000 € als Ergebnis."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-27",
+   "sale": "A525 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "585",
+   "title": "Spiel der Kreise",
+   "year": "1949",
+   "tech": "Öl auf Rupfen, auf Karton kaschiert",
+   "medium": "karton",
+   "h": 43,
+   "w": 32,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 10000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-spiel-der-kreise--id-71177-item.html",
+   "note": "Losseite: 13.200 € inkl. 32 % Aufgeld = 10.000 €; Schätzung 10.000–15.000 €; Datum 27.11.2024 auf der Losseite; sign. u. dat. u. l. 'FWinter 49', verso betitelt, sign. und gewidmet; Prov. Lempertz Köln 1963 (Taf. 36); Privatsammlung NRW; Ausst. Sauerland-Museum Arnsberg / Ahlen; Lohberg 826. Medium-Zuordnung (Rupfen auf Karton) Ermessenssache. VIL (1337785) führt 10.000 € als Ergebnis."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-27",
+   "sale": "A525 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "588",
+   "title": "Ohne Titel",
+   "year": "1954",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 40,
+   "w": 40,
+   "lo": 5000,
+   "hi": 8000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/fritz-winter-untitled--id-71180-item.html",
+   "note": "Losseite: 'Unsold' (Lot closed); Schätzung 5.000–8.000 €; Datum 27.11.2024 auf der Losseite; verso u. r. sign. 'Winter'; Signaturbestätigung von Helga Gausling (ehem. Leiterin Fritz-Winter-Haus Ahlen) auf der Rückpappe; Prov. Fritz-Winter-Haus Ahlen (Etikett); Ausst. Ahlen 1992, Gießen 1998, Ahlen 2005 (Etiketten); Lohberg 1842."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-12-07",
+   "sale": "561 Contemporary Day Sale",
+   "lot": "317",
+   "title": "Ein Tag",
+   "year": "1963",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80.5,
+   "w": 90.5,
+   "lo": 35000,
+   "hammer": 45000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=124000945&anummer=561",
+   "note": "Losseite: Ergebnis 57.150 € inkl. Aufgeld; mit 27 % zurückgerechnet = 45.000 €; Schätzung 35.000 €; rechts unten signiert und datiert, verso signiert, datiert, betitelt; keine Lohberg-Nummer genannt; mit Expertise von Dr. Gabriele Lohberg, Krefeld, vom 11.11.2024"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2024-12-07",
+   "sale": "561 Contemporary Day Sale",
+   "lot": "329",
+   "title": "Spätsommer",
+   "year": "1960",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "hammer": 80000,
+   "status": "v",
+   "est_hammer": true,
+   "tech_offen": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000058&anummer=525",
+   "note": "NEU, Losseite nicht gefunden (Suchtreffer https://www.kettererkunst.com/details-e.php?obnr=121000274&anummer=561 und die .de-Fassung zeigen 'keine Treffer'). Ergebnis 101.600 € aus der Tabelle 'von Ketterer Kunst verkaufte Objekte' (Auktion 561 / Los 329); mit 27 % zurückgerechnet = 80.000 €. Datum: Auktion 561 = Contemporary Day Sale 07.12.2024 laut Losseite von Los 317 (https://www.kettererkunst.de/kunst/kd/details.php?obnr=124000945&anummer=561). Technik, Maße, Schätzung unbekannt; medium 'lw' nur als Standard. Dieselbe Tabelle führt 479/881 'Später Sommer', 1960 (162.500 €) – möglicherweise dasselbe Bild, nicht belegt."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-05-31",
+   "sale": "1269 Day Sale – Moderne Kunst",
+   "lot": "256",
+   "title": "Abstrakte Komposition",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 8000,
+   "hammer": 7000,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Künstlerverzeichnis: 8.820 € inkl. Aufgeld ÷ 1,26 = 7.000 € (÷ 1,27 nicht rund); Schätzung dort '8.000 €' (nur unterer Wert, hi weggelassen). Datum: Katalogseite https://www.lempertz.com/en/catalogues/detail/1269-1-day-sale-modern-art.html '31.05.2025, 11:00' und Ergebnisübersicht. Katalog-PDF Kat_1269_MK_Day_Mai_2025_DS.pdf gesperrt (PROVENANCE_REQUIRED). Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-23",
+   "sale": "A1264 Online Only: Prints & Multiples",
+   "lot": "37",
+   "title": "Im Wind",
+   "year": "1961",
+   "tech": "Farblithographie auf Bütten",
+   "medium": "druck",
+   "h": 24.5,
+   "w": 30.5,
+   "lo": 300,
+   "hi": 500,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/fritz-winter-im-windfritz-winter-im-wind-1449369",
+   "note": "Nur VIL: 'The auction is completed', kein Ergebnis angegeben; Datum 23.06.2025; Maß = Darstellung (Blatt 39,5 x 53 cm); sign., dat., num. 26/100; Gabler 50."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-10-16",
+   "sale": "A1274 Online Only: German Post War",
+   "lot": "98",
+   "title": "Ohne Titel",
+   "year": "1935",
+   "tech": "Öl auf Papier, auf Karton kaschiert",
+   "medium": "karton",
+   "h": 14.5,
+   "w": 17,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 4000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://veryimportantlot.com/en/lot/view/fritz-winter-untitled-1472974",
+   "note": "Nur VIL: 'Sold' 5.280 €, ohne Angabe ob mit Aufgeld; 5.280 ÷ 1,32 = 4.000 € (wie beim Nachbarlos 99, wo Van Ham 5.280 € ausdrücklich inkl. Aufgeld nennt); Datum 16.10.2025 laut VIL; Schätzung 5.000–7.000 €. Van-Ham-Losseite nicht abgerufen."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-10-16",
+   "sale": "A1274 Online Only: German Post War",
+   "lot": "99",
+   "title": "Kristall",
+   "year": "1935",
+   "tech": "Öl auf Papier, auf Karton kaschiert",
+   "medium": "karton",
+   "h": 14,
+   "w": 17,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 4000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/fritz-winter-kristall--id-79437-item.html",
+   "note": "Losseite: 5.280 € inkl. Aufgeld ÷ 1,32 = 4.000 €; Schätzung 5.000–7.000 €; Losseite ohne Datum, Datum 16.10.2025 und Auktion A1274 über VIL (veryimportantlot.com/en/lot/view/fritz-winter-kristall-1472975); monogr. u. dat. u. r. 'FW 35', auf Unterlagekarton sign. u. dat. 'f Winter 35'; Prov. Privatsammlung NRW; Ausst. Städtische Galerie Paderborn 1975; Lohberg 598."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-12-05",
+   "sale": "1279 Moderne Kunst",
+   "lot": "255",
+   "title": "Etwas Rot",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 40000,
+   "hammer": 36000,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Künstlerverzeichnis: 45.360 € inkl. Aufgeld ÷ 1,26 = 36.000 €; Schätzung dort '40.000 €' (nur unterer Wert, hi weggelassen); Zuschlag unter der unteren Schätzung. Datum: Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html '1279 Modern Art, 05.12.2025 11:00, Cologne'. Ergebnisseite 1279-1 und Losseite gesperrt (PROVENANCE_REQUIRED). Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-12-08",
+   "sale": "A1282 Galerie Thomas – Teil II",
+   "lot": "166",
+   "title": "Ohne Titel",
+   "year": "1975",
+   "tech": "Filzstift auf Papier",
+   "medium": "papier",
+   "h": 20,
+   "w": 18,
+   "lo": 1000,
+   "hi": 1200,
+   "hammer": 1000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://veryimportantlot.com/en/lot/view/fritz-winter-untitled-1530040",
+   "note": "Nur VIL: 'Sold' 1.320 €, ohne Angabe ob mit Aufgeld; 1.320 ÷ 1,32 = 1.000 € (rund); Datum 08.12.2025 laut VIL; Schätzung 1.000–1.200 €; Blattmaß 20 x 18 cm (gerahmt 43,5 x 41 cm). Van-Ham-Losseite nicht abgerufen."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-05-03",
+   "sale": "761 Online Only",
+   "lot": "1737",
+   "title": "Vor dem Tag",
+   "year": "1950",
+   "tech": "Monotypie mit Grattage auf dünnem Japanpapier",
+   "medium": "papier",
+   "h": 38.1,
+   "w": 50.2,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 1800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.grisebach.com/en/lot/4072872",
+   "note": "Losseite (englisch, 'Monotype with grattage on thin Japan paper'): 'Sold for 2,286 EUR (incl. premium)'; Schätzung 2.000–3.000 €. Aufgeldsatz für diese Auktion (vor den Bedingungen vom 15.5.2026) nicht gefunden; nur 27 % ergibt eine runde Zahl (1.800 €), ÷1,29 = 1.772, ÷1,34 = 1.706 – Zuschlag daher unsicher. Monotypie = Unikat, deshalb 'papier' statt 'druck'. Unten rechts und auf dem Trägerkarton signiert und datiert; keine Lohberg-Angabe"
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-06-05",
+   "sale": "376 Moderne Kunst / 19. Jahrhundert",
+   "lot": "421",
+   "title": "März 63",
+   "year": "1963",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 70.5,
+   "lo": 30000,
+   "hi": 40000,
+   "status": "n",
+   "url": "https://www.grisebach.com/assets/downloads/auktionshaus/auktionsergebnisse/gri_375-377_results_final.pdf",
+   "note": "NEU. Los 421 fehlt in der Ergebnisliste der Auktion 376 (Stand 27.08.26; Lose 422–425 stehen mit Preis darin). Die Liste markiert Unverkauftes nicht eigens, sie lässt es aus (nur Zurückgezogenes ist als 'zurückgez.' vermerkt). Daher 'n', nicht 'u'. Werkangaben von der Losseite https://www.grisebach.com/en/lot/4073870 ('Oil on canvas', 60,5 × 70,5 cm, Schätzung 30.000–40.000 €, signiert und datiert 'FWinter 63', 'Not in the catalogue raisonné by Lohberg. [3167]'). Bitte selbst entscheiden, ob 'Los fehlt in der Liste' als 'n' reicht."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-06-05",
+   "sale": "376 Moderne Kunst / 19. Jahrhundert",
+   "lot": "422",
+   "title": "Ohne Titel",
+   "year": "1972",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 60,
+   "w": 43,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 6000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.grisebach.com/en/lot/4073473",
+   "note": "KORRIGIERT (Auktionsname, Aufgeld-Begründung). Losseite: 'Sold for: 7,740 EUR (incl. premium)'; Ergebnisliste https://www.grisebach.com/assets/downloads/auktionshaus/auktionsergebnisse/gri_375-377_results_final.pdf bestätigt '422 /376 7.740 €' mit dem Hinweis 'inkl. Aufgeld ohne Umsatzsteuer'. Versteigerungsbedingungen 15.5.2026: Aufgeld ohne Umsatzsteuer (Regelbesteuerung) 29 % → ÷1,29 = 6.000 €. Schätzung 5.000–7.000 €; signiert und datiert 'Winter 72'; 'Not in the catalogue raisonné by Lohberg. [3093]'."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2026-06-05",
+   "sale": "376 Moderne Kunst / 19. Jahrhundert",
+   "lot": "424",
+   "title": "Stufen",
+   "year": "1964",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 90,
+   "lo": 35000,
+   "hi": 45000,
+   "hammer": 45000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.grisebach.com/assets/downloads/auktionshaus/auktionsergebnisse/gri_375-377_results_final.pdf",
+   "note": "NEU. Ergebnisliste Auktionen 375–377 (Stand 27.08.26): '424 /376 58.050 €', Kopf: 'Alle Ergebnisse inkl. Aufgeld ohne Umsatzsteuer'; ÷1,29 = 45.000 €. Werkangaben von der Losseite https://www.grisebach.com/en/lot/4073904 (Auktion 376, Los 424, 05.06.2026, 'Oil on canvas', 80 × 90 cm, Schätzung 35.000–45.000 €, Lohberg 2519; Provenienz Privatsammlung NRW, 2019 bei Bailly Gallery, Genf, erworben). Die Liste nennt keine Künstlernamen; Zuordnung über Auktions- und Losnummer."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-06-05",
+   "sale": "1291 Evening Sale – Moderne und Zeitgenössische Kunst",
+   "lot": "55",
+   "title": "Nach unten",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 50000,
+   "hammer": 50000,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://lempertz.com/en/catalogues/artist-index/detail/winter-fritz.html",
+   "note": "Künstlerverzeichnis: 63.500 € inkl. Aufgeld ÷ 1,27 = 50.000 € (÷ 1,26 nicht rund; 27 % = Satz 2026, AGB nicht geprüft); Schätzung dort '50.000 €' (nur unterer Wert, hi weggelassen). Datum: Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html '1291 Evening Sale - Modern and Contemporary Art, 05.06.2026 18:00, Cologne'. Ergebnisseite 1291-1 und Losseite gesperrt (PROVENANCE_REQUIRED). Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-06-13",
+   "sale": "605 Day Sale",
+   "lot": "195",
+   "title": "Schwingendes Blau",
+   "year": "1956",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 70.5,
+   "w": 80.5,
+   "lo": 25000,
+   "hammer": 23000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=125000180&anummer=605",
+   "note": "Losseite (englisch): Ergebnis 29.670 € inkl. Aufgeld; mit 29 % zurückgerechnet = 23.000 €; Schätzung 25.000 €; rechts unten monogrammiert und datiert, verso signiert, datiert, betitelt; keine Lohberg-Nummer genannt; mit Echtheitsbestätigung von Dr. Gabriele Lohberg, Krefeld, vom 23.3.2026; rückseitig Etikett Galerie Leu, München (Archiv-Nr. 308); 1999 schon bei Ketterer (Auktion 235, Los 30)"
+  },
+  {
+   "house": "Ketterer",
+   "date": "2026-12-05",
+   "sale": "611 Day Sale",
+   "lot": "316",
+   "title": "Berührung mit Rot",
+   "year": "1966",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "hammer": 100000,
+   "status": "v",
+   "est_hammer": true,
+   "tech_offen": true,
+   "url": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=121000058&anummer=525",
+   "note": "NEU, Losseite nicht gefunden. Ergebnis 129.000 € aus der Tabelle 'von Ketterer Kunst verkaufte Objekte' (Auktion 611 / Los 316); ÷1,29 = 100.000 € (÷1,34 = 96.269, nicht rund). Datum: Auktion 611 = Day Sale, 05.12.2026, München laut Losseite 611/305 (https://www.kettererkunst.com/details-e.php?obnr=126000939&anummer=611). Ein Bild gleichen Titels und Jahres (Öl auf Leinwand, 60 × 70 cm, Lohberg 2569) wurde am 11.12.2020 bei Ketterer (513/51) für 87.500 € inkl. Aufgeld verkauft (https://kettererkunst.de/kunst/kd/details.php?anummer=513&obnr=120002770) – sehr wahrscheinlich dasselbe Werk, für dieses Los aber nicht belegt; daher Technik offen, medium 'lw' nach dieser Beleglage. Schätzung unbekannt."
+  }
+ ]
+}
