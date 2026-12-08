@@ -429,7 +429,8 @@
    "slug": "walter-ophey",
    "name": "Walter Ophey",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-08T09:11:41Z"
   },
   {
    "slug": "peter-herkenrath",
