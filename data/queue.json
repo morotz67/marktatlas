@@ -419,7 +419,8 @@
    "slug": "andreas-dirks",
    "name": "Andreas Dirks",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-08T03:11:46Z"
   },
   {
    "slug": "walter-ophey",
