@@ -409,8 +409,11 @@
    "slug": "arthur-illies",
    "name": "Arthur Illies",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-08T02:40:48Z"
+   "status": "done",
+   "claimed_at": "2026-12-08T02:40:48Z",
+   "done_at": "2026-12-08T03:03:22Z",
+   "lots": 12,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); 12 Lose (9 Zuschläge): Stahl 7 (3 ohne Zuschlag), Bassenge 5; nur 4 verkaufte Gemälde. Offen: Stahl „Roter Kaktus“ (02/2022, Los 143) und „Fischerhäuser in Gothmund“ (09/2025) – Losseiten PROVENANCE_REQUIRED, Technik fehlt; Bassenge 120/5476, 125/5430, 125/5431, 127/8044 (Datum nicht belegt); Van Ham (Künstlerseite nicht abrufbar), Lempertz/Ketterer/Grisebach/Hauswedell & Nolte/Karl & Faber nicht vollständig geprüft; Historia 167 (2 Lose ohne Ergebnis)"
   },
   {
    "slug": "andreas-dirks",

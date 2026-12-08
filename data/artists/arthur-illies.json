@@ -1,0 +1,532 @@
+{
+ "slug": "arthur-illies",
+ "name": "Arthur Illies",
+ "status": "published",
+ "region": "moor",
+ "stand": "2026-12-08",
+ "birth": {
+  "date": "1870-02-09",
+  "place": "Hamburg",
+  "text": "9. Februar 1870 Hamburg"
+ },
+ "death": {
+  "date": "1952-05-27",
+  "place": "Lüneburg",
+  "text": "27. Mai 1952 Lüneburg"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Arthur_Illies",
+  "https://www.wikidata.org/wiki/Q709984",
+  "https://d-nb.info/gnd/118555464",
+  "https://www.deutsche-biographie.de/sfz36314.html"
+ ],
+ "sort_name": "Illies",
+ "split_year": 2024,
+ "ort": "Hamburg",
+ "list_line": "Hamburger Landschaftsmaler und Farbradierer · Gemälde seit 2021 ca. {min_all}–{max_hammer} €",
+ "lead": "Hamburger Maler und Grafiker, Mitgründer des Hamburgischen Künstlerclubs von 1897, bekannt für Landschaften um Hamburg und Farbradierungen in eigener Technik. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Lehre als Dekorationsmaler in Hamburg 1886–1889; Kunstgewerbeschule München bei Ludwig Lesker und Akademie München bei Johann Caspar Herterich 1889–1892"
+  ],
+  [
+   "Wirkungsort",
+   "Hamburg; ab 1934 Ochtmissen und Lüneburg"
+  ],
+  [
+   "Lehrtätigkeit",
+   "Malschule von Valeska Röver 1895–1908, Kunstgewerbeschule (Landeskunstschule) Hamburg 1908–1933, Professorentitel 1926"
+  ],
+  [
+   "Hauptmotive",
+   "Landschaften um Hamburg, Alster, Elbe und Sylt, Blumen und Gräser in der Farbradierung; später religiöse Bilder und Stadtansichten"
+  ],
+  [
+   "Werkverzeichnis",
+   "Druckgrafik: Gustav Schiefler 1905, Neuausgabe von Gerhard Schack 1970; Gemälde: Werknummern bei Kurt Illies 1981 und Werkverzeichnis „Illies“ (IWV)"
+  ],
+  [
+   "NS-Zeit",
+   "NSDAP-Mitglied ab 1. Mai 1933; 1941–1943 auf der Großen Deutschen Kunstausstellung in München vertreten"
+  ]
+ ],
+ "marktwert": "Gemälde 2022–2026 ca. {min_all}–{max_hammer} € Zuschlag, Farbradierungen 300–400 €",
+ "absatzmarkt": "Hamburg (Stahl), für Farbradierungen auch Berlin (Bassenge)",
+ "headline": "Frühe Gemälde brachten bis rund {max_hammer} €, spätere rund 1.300 bis 1.500 €, Farbradierungen 300 bis 400 €",
+ "kurz": "Illies wird vor allem in Hamburg bei Stahl und in Berlin bei Bassenge versteigert. Belegen ließen sich für {period} {n_lots} Lose bei {n_houses} Häusern, {n_sold} davon mit Zuschlag. Nur vier Gemälde wurden verkauft: Zwei frühe Leinwandbilder von 1903 und 1908 brachten 7.500 € und rund 10.000 €, zwei spätere Bilder von 1915 und 1936 auf Karton und Holz rund 1.500 € und 1.300 €. Drei weitere Gemälde blieben 2023 bei Stahl ohne Zuschlag. Farbradierungen und Hochätzungen lagen bei 300 bis 400 €.",
+ "figs": [
+  [
+   "ca. {max_hammer} €",
+   "höchster Zuschlag (aus dem Preis mit Aufgeld geschätzt): „{max_title}“ (1908), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "7.500 €",
+   "Zuschlag für „Sommertag am Ufer der Alster“ (1903), Bassenge 2022"
+  ],
+  [
+   "300–400 €",
+   "Zuschläge für Farbradierungen und Hochätzungen bei Bassenge 2023–2026"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Die höchsten Zuschläge brachten frühe Landschaften auf Leinwand. „Sylt I“ von 1908 (59,5 × 80,5 cm) erzielte bei Stahl im Februar 2022 12.600 € mit Aufgeld, also rund 10.000 € Zuschlag. Bassenge verkaufte im Juni 2022 den „Sommertag am Ufer der Alster nahe dem Landhaus der Familie Illies“ von 1903 (60,5 × 80,5 cm) für 7.500 €.",
+   "Spätere Bilder auf Karton oder Holz brachten deutlich weniger: die „Waldwiese“ von 1915 (Öl auf Karton, 50 × 68 cm) im September 2024 rund 1.500 €, der „Herbstwald“ von 1936 (Öl auf Holz, 57,5 × 89 cm) im März 2026 rund 1.300 €, beide bei Stahl. Drei Gemälde blieben 2023 bei Stahl ohne Zuschlag, darunter eine Landschaft von 1903 (Öl auf Leinwand, 75,5 × 90 cm, mit Farbverlusten) und „Häuser in den Dünen auf Sylt“ von 1923 (Öl auf Karton).",
+   "Druckgrafik ist günstig. Farbradierungen und Hochätzungen wie „Kapuzinerkresse“ (1896), „Alpenprimeln“ (1897), „Junges Grün“ und „Blühendes Gras“ brachten bei Bassenge 2023 bis 2026 je 300 bis 400 €. Eine kleine Radierung mit Aquatinta, „Passagierdampfer in der Nacht“, kam bei Stahl 2021 auf rund 240 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Stahl 22 % zuzüglich Umsatzsteuer (laut Versteigerungsbedingungen, Stand Juni 2026), bei Bassenge ein Regelaufgeld von 25 %. Stahl veröffentlicht nur den gerundeten Endpreis mit Aufgeld und Umsatzsteuer; die Zuschläge sind daraus geschätzt. Illies' Werke sind seit 2023 gemeinfrei, eine Folgerechtsabgabe fällt nicht mehr an.",
+  "spitzen": "Vor 2021 lag das höchste Ergebnis auf der Künstlerseite von Stahl bei 17.700 € mit Aufgeld: „Regenbogen über Mellingstedt“ (1903, Öl auf Leinwand, 74,5 × 90,5 cm) im Februar 2020. „Schwertlilien im Garten“ brachte dort 2014 14.900 €. Ketterer verkaufte 2015 das große Temperabild „Jacobi Kirchhof in Hamburg“ (1893, 120 × 150 cm) für 6.240 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "12.600",
+  "17.700",
+  "14.900",
+  "6.240"
+ ],
+ "absatz": {
+  "text": [
+   "Der Markt für Gemälde liegt in Hamburg. Stahl bot seit 2021 sieben belegte Lose an, darunter sechs Gemälde, und erzielte mit „Sylt I“ den höchsten Zuschlag. Die Künstlerseite des Hauses führt Illies-Verkäufe seit 2000.",
+   "Bassenge in Berlin verkauft vor allem Illies' Farbradierungen und Hochätzungen; 2022 kam dort auch ein frühes Gemälde zur Auktion. Bei Lempertz, Ketterer und Grisebach fand die Suche seit 2021 kein Los, die Künstlerseite von Van Ham war nicht abrufbar. Historia in Hamburg bot im Januar 2024 zwei unsignierte Landschaften an, ohne angezeigtes Ergebnis."
+  ],
+  "liquiditaet": "Gering. Gemälde kommen selten in den Handel: Seit 2021 ließen sich sieben Angebote belegen, vier davon verkauft. Insgesamt fanden {sold_rate} Losen einen Käufer. Farbradierungen erscheinen regelmäßig, vor allem bei Bassenge."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Gemälde sind meist „Arthur Illies“ mit Jahreszahl signiert, etwa „Arthur Illies 1915“ auf der „Waldwiese“ oder „Arthur Illies“ mit dem Datum 20.10.36 auf dem „Herbstwald“ (Stahl). Frühe Bilder tragen auch „A. Illies 95“ oder „A. ILLIES“ in rotbraunem Pinsel (Bassenge, 1903) oder das Monogramm „AI“ mit Jahreszahl (Stahl, 1903)."
+   ],
+   [
+    "Rückseite und Werknummern",
+    "Viele Gemälde tragen rückseitig Titel und eine Werknummer. „Sylt I“ ist auf der Rückseite signiert, datiert „Sept. 1908“, betitelt und mit 744 nummeriert; unter dieser Nummer steht es in Kurt Illies' Buch von 1981. Auf dem Keilrahmen sitzt ein Künstleretikett mit der Nummer 756 (Stahl)."
+   ],
+   [
+    "Farbradierung in eigener Technik",
+    "Ab 1896 druckte Illies mehrere Farben in eigener Technik, oft Radierung mit Hochätzung auf Japanpapier. Viele Abzüge sind mit Bleistift signiert, manche rückseitig betitelt oder mit „eigene Technik“ bezeichnet und tragen den Trockenstempel des Künstlers (Bassenge). Bassenge zitiert Schiefler- und GWV-Nummern."
+   ],
+   [
+    "Nachlassstempel und späte Abzüge",
+    "Unsignierte Blätter mit dem Stempel „Arthur Illies – Nachlass“ können Abzüge nach seinem Tod sein; für „Frauenschuh“ (1897) ist ein späterer Druck um 1970 bei der Griffelkunst Hamburg belegt. Ein Blatt der „Alpenprimeln“ trägt rückseitig den Vermerk „Druck von Helga Illies Hamburg“, gedruckt von seiner Tochter (Bassenge)."
+   ],
+   [
+    "Verluste und Zuschreibungen",
+    "Viele Gemälde gingen im Bombenkrieg und 1959 beim Brand des Alten Kaufhauses in Lüneburg verloren. Unsignierte Bilder ohne Werknummer, wie zwei Landschaften bei Historia 2024, sind entsprechend vorsichtig zu prüfen."
+   ],
+   [
+    "Verwechslung",
+    "Sein Sohn Harald Illies (1911–1985) malte ebenfalls Landschaften an der Elbe und signierte „H. Illies“. Otto Illies (1881–1959), Landschaftsmaler und Schüler von Ernst Eitner, ist ein anderer Künstler."
+   ]
+  ],
+  "preis_drueckt": "Späte Arbeiten auf Karton oder Holz, Farbverluste und Restaurierungen, unsignierte Zuschreibungen ohne Werknummer, bei Grafik späte Abzüge mit Nachlassstempel statt signierter Drucke. Die höchsten Zuschläge seit 2021 erzielten frühe Leinwandbilder von 1903 und 1908.",
+  "werkverzeichnis": "Die Druckgrafik bis 1904 verzeichnete Gustav Schiefler 1905 im „Verzeichnis des graphischen Werks neuerer Hamburger Künstler bis 1904“; laut NDB gab Gerhard Schack 1970 eine Neuausgabe mit der Grafik bis 1950 heraus. Bassenge zitiert zusätzlich ein Online-Werkverzeichnis der Grafik (GWV). Für Gemälde nennen Stahl und Bassenge Nummern eines Werkverzeichnisses „Illies“ (IWV) und die Werknummern in Kurt Illies, „Arthur Illies. Aus Tagebuch und Werk“ (1981). Wer heute Expertisen ausstellt, ließ sich nicht klären.",
+  "provenienz": "Größere Grafikbestände lagen laut NDB bei der Familie Illies und den Erben des Sammlers Gustav Schiefler. Ketterer nannte 2011 und 2015 norddeutschen und Hamburger Privatbesitz, Bassenge 2022 eine Privatsammlung in Hessen."
+ },
+ "leben": {
+  "text": [
+   "Arthur Illies wurde am 9. Februar 1870 in Hamburg geboren. Auf Wunsch des Vaters machte er von 1886 bis 1889 eine Lehre als Dekorationsmaler. Danach studierte er in München an der Kunstgewerbeschule bei Ludwig Lesker und an der Akademie bei Johann Caspar Herterich. Ab 1892 malte er die norddeutsche Landschaft, gefördert von Alfred Lichtwark, dem Direktor der Hamburger Kunsthalle. 1897 gründete er mit Ernst Eitner und anderen den Hamburgischen Künstlerclub.",
+   "Seit 1896 druckte Illies Farbradierungen in eigener Technik, angeregt durch japanische Holzschnitte, die ihm Justus Brinckmann vom Museum für Kunst und Gewerbe zeigte. Der Sammler Gustav Schiefler verzeichnete seine Grafik 1905. Illies unterrichtete von 1895 bis 1908 an der Malschule von Valeska Röver und von 1908 bis 1933 an der Kunstgewerbeschule, der späteren Landeskunstschule Hamburg; 1926 erhielt er den Professorentitel. Ab 1916 malte er vermehrt religiöse Bilder, in den 1920er Jahren auch Stadtansichten.",
+   "Am 1. Mai 1933 trat Illies in die NSDAP ein und leitete einige Monate die Abteilung bildende Kunst des Kampfbunds für deutsche Kultur. Nach dem Sommersemester 1933 ging er in den Ruhestand und zog 1934 nach Ochtmissen bei Lüneburg, später nach Lüneburg. 1941 bis 1943 war er auf der Großen Deutschen Kunstausstellung in München vertreten. Er starb am 27. Mai 1952 in Lüneburg. Viele seiner Gemälde gingen im Bombenkrieg und 1959 beim Brand seines Ateliers im Alten Kaufhaus in Lüneburg verloren."
+  ],
+  "museen": "Werke unter anderem in der Hamburger Kunsthalle (Gemälde und große Bestände an Farbgrafik im Kupferstichkabinett), in Museen in Kiel, Lübeck und Lüneburg, in der National Gallery of Art in Washington und im Museum of Fine Arts Boston.",
+  "timeline": [
+   [
+    "1870",
+    "geboren in Hamburg"
+   ],
+   [
+    "1889",
+    "Studium in München bis 1892"
+   ],
+   [
+    "1896",
+    "erste Farbradierungen in eigener Technik"
+   ],
+   [
+    "1897",
+    "Mitgründer des Hamburgischen Künstlerclubs"
+   ],
+   [
+    "1908",
+    "Lehrer an der Kunstgewerbeschule Hamburg bis 1933"
+   ],
+   [
+    "1926",
+    "Professorentitel"
+   ],
+   [
+    "1933",
+    "NSDAP-Eintritt, Ruhestand"
+   ],
+   [
+    "1934",
+    "Umzug nach Ochtmissen bei Lüneburg"
+   ],
+   [
+    "1952",
+    "gestorben in Lüneburg"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühe Landschaften um 1895–1910",
+   "d": "Alstertal, Mellingstedt, Elbe und Sylt in kräftigen Farben, meist Öl auf Leinwand, gefördert von Alfred Lichtwark.",
+   "bsp": "Bassenge 2022: 7.500 €, Stahl 2022: ca. {max_hammer} €"
+  },
+  {
+   "t": "Farbradierungen und Hochätzungen",
+   "d": "Blumen, Gräser, Mond- und Heidelandschaften, ab 1896 mehrfarbig in eigener Technik gedruckt, oft auf Japanpapier.",
+   "bsp": "300–400 €"
+  },
+  {
+   "t": "Spätere Landschaften und Wälder",
+   "d": "Wälder, Wiesen, Dörfer und Fischerhäuser, häufig Öl auf Karton oder Holz.",
+   "bsp": "Stahl 2024–2026: ca. 1.300–1.500 €"
+  },
+  {
+   "t": "Religiöse Bilder und Stadtansichten",
+   "d": "Ab 1916 vermehrt religiöse Motive, in den 1920er Jahren Stadtansichten. Seit 2021 ohne belegten Zuschlag."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Arthur Illies wert?",
+   "a": "Seit 2021 wurden nur vier Gemälde verkauft: frühe Leinwandbilder von 1903 und 1908 für 7.500 € und rund {max_hammer} €, spätere Bilder auf Karton und Holz für rund 1.300 bis 1.500 €. Vor 2021 brachte ein frühes Bild bei Stahl 17.700 € mit Aufgeld."
+  },
+  {
+   "q": "Was sind seine Farbradierungen wert?",
+   "a": "Bei Bassenge brachten Farbradierungen und Hochätzungen seit 2023 je 300 bis 400 € Zuschlag. Unsignierte Blätter mit Nachlassstempel können späte Abzüge sein."
+  },
+  {
+   "q": "Wo werden seine Werke versteigert?",
+   "a": "Die meisten Gemälde kamen seit 2021 bei Stahl in Hamburg zur Auktion, Farbradierungen vor allem bei Bassenge in Berlin."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Für die Druckgrafik ja: Gustav Schiefler verzeichnete sie 1905, Gerhard Schack gab 1970 eine Neuausgabe heraus; Bassenge zitiert außerdem ein Online-Werkverzeichnis der Grafik. Gemälde tragen oft Werknummern, die Kurt Illies 1981 in „Aus Tagebuch und Werk“ veröffentlichte."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Gemälde sind meist mit „Arthur Illies“ und Jahr signiert, frühe auch mit „A. Illies“ oder dem Monogramm „AI“. Auf der Rückseite stehen oft Titel und eine Werknummer. Bei Grafik helfen Bleistiftsignatur, Trockenstempel und die Schiefler-Nummer."
+  },
+  {
+   "q": "War Illies in der NS-Zeit belastet?",
+   "a": "Er trat am 1. Mai 1933 in die NSDAP ein, leitete 1933 einige Monate die Abteilung bildende Kunst des Kampfbunds für deutsche Kultur und stellte 1941 bis 1943 auf der Großen Deutschen Kunstausstellung in München aus. Ein Hamburger Bericht zu NS-belasteten Straßennamen untersucht deshalb den Illiesweg und die Illiesbrücke."
+  }
+ ],
+ "methodik_extra": "Stahl nennt nur den Endpreis mit 22 % Aufgeld und Umsatzsteuer; die Zuschläge sind mit ÷ 1,2618 geschätzt und auf volle hundert Euro gerundet (Satz laut Versteigerungsbedingungen, Stand Juni 2026; für 2021 und 2022 nicht gesondert geprüft). Stahl-Lose ohne Ergebnis auf Los- und Künstlerseite sind als „ohne Zuschlag“ geführt; für „Häuser in den Dünen auf Sylt“ und „Landschaft“ gibt es nur englische Losseiten, die Titel sind übersetzt. Bassenge nennt Ergebnisse einschließlich 25 % Regelaufgeld; zurückgerechnet mit ÷ 1,25, alle glatt. Technik, Maße und Verzeichnisnummern der Bassenge-Lose stammen aus dem Künstlerindex des Hauses, die Auktionsdaten von den Losseiten. Nicht aufgenommen: zwei weitere Stahl-Verkäufe („Roter Kaktus“, Februar 2022; „Fischerhäuser in Gothmund“, September 2025), deren Losseiten nicht abrufbar waren, sodass Technik und Maße fehlen; Stahl „Rauschebrücke“ (Juni 2023, nur Aufrufpreis); Bassenge 120/5476, 125/5430, 125/5431 und 127/8044 (Farbradierungen, Auktionsdatum nicht sicher belegt); Historia 167 (Januar 2024, zwei unsignierte Landschaften ohne angezeigtes Ergebnis). Van Ham ließ sich nicht prüfen. Die Gemälde-Kennzahlen beruhen auf vier Losen.",
+ "quellen": [
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Arthur Illies",
+   "u": "https://www.auktionshaus-stahl.de/de/kuenstler/8543-arthur-illies"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Sylt I“ (26.2.2022, Los 104)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/103004-arthur-illies-sylt-i"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Waldwiese“ (28.9.2024, Los 480)",
+   "u": "https://auktionshaus-stahl.de/en/article/109846-arthur-illies-waldwiese"
+  },
+  {
+   "t": "Auktionshaus Stahl, 365. Auktion 27./28.9.2024 (Kunst des 20. und 21. Jahrhunderts am 28.9.)",
+   "u": "https://auktionshaus-stahl.de/en/auctions/365-27-und-28-september-2024-schmuck-und-kunst-auktionen"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Herbstwald“ (7.3.2026, Los 457)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/111178-arthur-illies-herbstwald"
+  },
+  {
+   "t": "Auktionshaus Stahl, 371. Auktion 6./7.3.2026",
+   "u": "https://www.auktionshaus-stahl.de/en/auctions/371-6-and-7-march-2026-jewellery-and-art-auctions"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Passagierdampfer in der Nacht“ (26.2.2021, Los 466)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/95907-arthur-illies-passenger-steamer-by-night"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Houses in Dunes on Sylt“ (13.5.2023, Los 562)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/105282-arthur-illies-houses-in-dunes-on-sylt"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Landscape“ (23.9.2023, Los 383)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/107038-arthur-illies-landscape"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Bäume am Ufer“ (25.11.2023, Los 558)",
+   "u": "https://auktionshaus-stahl.de/en/article/107458-arthur-illies-baeume-am-ufer"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Regenbogen über Mellingstedt“ (22.2.2020)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/98158-arthur-illies-rainbow-over-mellingstedt"
+  },
+  {
+   "t": "Auktionshaus Stahl, Versteigerungsbedingungen (Aufgeld 22 % zzgl. MwSt.)",
+   "u": "https://www.auktionshaus-stahl.de/de/agb"
+  },
+  {
+   "t": "Bassenge, Auktion 119, Los 8029 „Sommertag am Ufer der Alster …“ (4.6.2022)",
+   "u": "https://bassenge.com/lots/119/80290"
+  },
+  {
+   "t": "Bassenge, Auktion 121, Los 5397 „Kapuzinerkresse“ (7.6.2023)",
+   "u": "https://bassenge.com/lots/121/53970"
+  },
+  {
+   "t": "Bassenge, Auktion 126, Los 5434 „Junges Grün“ (26.11.2025)",
+   "u": "https://bassenge.com/lots/126/54340"
+  },
+  {
+   "t": "Bassenge, Auktion 126, Los 5435 „Blühendes Gras“ (26.11.2025)",
+   "u": "https://bassenge.com/lots/126/54350"
+  },
+  {
+   "t": "Bassenge, Auktion 127, Los 5399 „Alpenprimeln“ (3.6.2026)",
+   "u": "https://bassenge.com/lots/127/53990"
+  },
+  {
+   "t": "Bassenge, Künstlerindex Arthur Illies (Technik, Maße, Verzeichnisnummern)",
+   "u": "https://bassenge.com/extras/artistindexquery?search=Illies%2C+Arthur&page=1&limit=30&view=list&destination=onlyCurrentCatalogues&lotFilter=bestMatch"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 421, Los 1179 „Jacobi Kirchhof in Hamburg“ (2015)",
+   "u": "https://www.kettererkunst.de/kunst/kd/details.php?obnr=411500368&anummer=421"
+  },
+  {
+   "t": "Historia, 167. Auktion, Los 7321 (30.1.2024)",
+   "u": "https://historia.de/auction/167-auktion/lot-7321-arthur-illies/"
+  },
+  {
+   "t": "Neue Deutsche Biographie: Illies, Arthur (Gerhard Schack, 1974)",
+   "u": "https://www.deutsche-biographie.de/sfz36314.html"
+  },
+  {
+   "t": "Hamburg, Abschlussbericht NS-belastete Straßennamen (2020), Eintrag Illies",
+   "u": "https://epub.sub.uni-hamburg.de/epub/volltexte/2020/112621/pdf/abschlussbericht_ns_belastete_strassennamen.pdf"
+  },
+  {
+   "t": "Wikipedia (englisch): Arthur Illies",
+   "u": "https://en.wikipedia.org/wiki/Arthur_Illies"
+  },
+  {
+   "t": "National Gallery of Art, Washington: Arthur Illies",
+   "u": "https://www.nga.gov/artists/30188-karl-wilhelm-arthur-illies"
+  },
+  {
+   "t": "Museum of Fine Arts Boston: Arthur Illies",
+   "u": "https://mfaboston6.emuseum.com/people/5145/arthur-illies/objects"
+  },
+  {
+   "t": "Drouot: „Frauenschuh“, späterer Druck mit Nachlassstempel",
+   "u": "https://drouot.com/en/l/26035780-prof-illies-arthur-1870-hambur"
+  },
+  {
+   "t": "Auktionshaus Stahl, Harald Illies, „Die Elbe bei Hitzacker“",
+   "u": "https://www.auktionshaus-stahl.de/en/article/62540-harald-illies-die-elbe-bei-hitzacker"
+  },
+  {
+   "t": "Wikipedia (englisch): Otto Illies",
+   "u": "https://en.wikipedia.org/wiki/Otto_Illies"
+  },
+  {
+   "t": "Deutsche Digitale Bibliothek: „Arthur Illies: Zeichnungen, Briefe, Lüneburg“ (1985)",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/L75LEX2UYFTBUD5NNH4JYPHQFZBU3V36"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Stahl",
+   "date": "2021-02-26",
+   "sale": "350 Dekorative Kunst",
+   "lot": "466",
+   "title": "Passagierdampfer in der Nacht",
+   "tech": "Radierung und Aquatinta",
+   "medium": "druck",
+   "h": 16,
+   "w": 20.5,
+   "hammer": 240,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/95907-arthur-illies-passenger-steamer-by-night",
+   "note": "Ergebnis 300 € inkl. 22 % Aufgeld und MwSt. ÷ 1,2618 ≈ 240 € (geschätzt); unten rechts signiert „Arthur Illies“; gerahmt; deutscher Titel von der Stahl-Künstlerseite."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-02-26",
+   "sale": "354 Norddeutsche Kunst",
+   "lot": "104",
+   "title": "Sylt I",
+   "year": "1908",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 59.5,
+   "w": 80.5,
+   "hammer": 10000,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/103004-arthur-illies-sylt-i",
+   "note": "Ergebnis 12.600 € inkl. 22 % Aufgeld und MwSt. ÷ 1,2618 ≈ 10.000 € (geschätzt); rückseitig signiert und datiert „Arthur Illies Sept. 1908“, betitelt und nummeriert 744, Künstleretikett auf dem Keilrahmen mit Nr. 756; Lit. K. Illies, A. I. Aus Tagebuch und Werk, 1981, S. 183, Nr. 744."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2022-06-04",
+   "sale": "119 Moderne Kunst Teil I",
+   "lot": "8029",
+   "title": "Sommertag am Ufer der Alster nahe dem Landhaus der Familie Illies",
+   "year": "1903",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 80.5,
+   "hammer": 7500,
+   "status": "v",
+   "url": "https://bassenge.com/lots/119/80290",
+   "note": "Losseite: „Ergebnis (inkl. Aufgeld) 9.375 €“, 25 % Regelaufgeld; 9.375 ÷ 1,25 = 7.500 €. Unten rechts in rotbraunem Pinsel signiert „A. ILLIES“ und datiert; Provenienz Privatsammlung Hessen; IWV 523, Kurt Illies 1981 Nr. 520; Technik und Maße laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-05-13",
+   "sale": "359 Kunstauktion",
+   "lot": "562",
+   "title": "Häuser in den Dünen auf Sylt",
+   "year": "1923",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 50.5,
+   "w": 67.5,
+   "status": "n",
+   "url": "https://www.auktionshaus-stahl.de/en/article/105282-arthur-illies-houses-in-dunes-on-sylt",
+   "note": "Kein Ergebnis auf Los- und Künstlerseite; oben rechts signiert „Arthur Illies“, undeutlich datiert (wohl 23); WVZ Illies 1452; Titel aus dem Englischen („Houses in Dunes on Sylt“) übersetzt."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2023-06-07",
+   "sale": "121 Druckgraphik des 15. bis 19. Jahrhunderts",
+   "lot": "5397",
+   "title": "Kapuzinerkresse",
+   "year": "1896",
+   "tech": "Hochätzung in Grün und Orange",
+   "medium": "druck",
+   "h": 14.3,
+   "w": 12.5,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://bassenge.com/lots/121/53970",
+   "note": "Losseite: Ergebnis 500 € inkl. 25 % Regelaufgeld; ÷ 1,25 = 400 €; Schiefler 22; Technik und Maße laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-09-23",
+   "sale": "361 Kunstauktion",
+   "lot": "383",
+   "title": "Landschaft",
+   "year": "1903",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 75.5,
+   "w": 90,
+   "status": "n",
+   "url": "https://www.auktionshaus-stahl.de/en/article/107038-arthur-illies-landscape",
+   "note": "Kein Ergebnis auf Los- und Künstlerseite; monogrammiert und datiert „AI 1903“; Farbverluste; Titel aus dem Englischen („Landscape“) übersetzt."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-11-25",
+   "sale": "362 Kunstauktion",
+   "lot": "558",
+   "title": "Bäume am Ufer",
+   "tech": "Öl und Kohle auf Karton",
+   "medium": "karton",
+   "h": 73,
+   "w": 64.5,
+   "status": "n",
+   "url": "https://auktionshaus-stahl.de/en/article/107458-arthur-illies-baeume-am-ufer",
+   "note": "Kein Ergebnis auf Los- und Künstlerseite; restauriert; keine Signaturangabe; Titel aus der Adresse der Losseite."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "480",
+   "title": "Waldwiese",
+   "year": "1915",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 50,
+   "w": 68,
+   "hammer": 1500,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://auktionshaus-stahl.de/en/article/109846-arthur-illies-waldwiese",
+   "note": "Ergebnis 1.900 € inkl. 22 % Aufgeld und MwSt. ÷ 1,2618 ≈ 1.500 € (geschätzt); unten rechts signiert und datiert „Arthur Illies 1915“; kleiner Randeinriss; WVZ Illies 1050; Datum: Katalog 210 am 28.9.2024 laut Auktionsseite 365."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-11-26",
+   "sale": "126 Druckgraphik des 15. bis 19. Jahrhunderts",
+   "lot": "5434",
+   "title": "Junges Grün",
+   "tech": "Farbradierung und Hochätzung auf Japan",
+   "medium": "druck",
+   "h": 32,
+   "w": 19.2,
+   "hammer": 300,
+   "status": "v",
+   "url": "https://bassenge.com/lots/126/54340",
+   "note": "Losseite: Ergebnis 375 € inkl. 25 % Regelaufgeld; ÷ 1,25 = 300 €; rückseitig vom Künstler betitelt, Trockenstempel des Künstlers; Schiefler 72, GWV (online) 78; Technik und Maße laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2025-11-26",
+   "sale": "126 Druckgraphik des 15. bis 19. Jahrhunderts",
+   "lot": "5435",
+   "title": "Blühendes Gras",
+   "tech": "Farbradierung und Hochätzung auf chamoisfarbenem Kupferdruckpapier",
+   "medium": "druck",
+   "h": 24.5,
+   "w": 19.7,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://bassenge.com/lots/126/54350",
+   "note": "Losseite: Ergebnis 500 € inkl. 25 % Regelaufgeld; ÷ 1,25 = 400 €; signiert; GWV 318; Technik und Maße laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "371 Kunst des 20. und 21. Jahrhunderts",
+   "lot": "457",
+   "title": "Herbstwald",
+   "year": "1936",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 57.5,
+   "w": 89,
+   "hammer": 1300,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.auktionshaus-stahl.de/en/article/111178-arthur-illies-herbstwald",
+   "note": "Ergebnis 1.600 € inkl. 22 % Aufgeld und MwSt. ÷ 1,2618 ≈ 1.300 € (geschätzt, rechnerisch 1.250–1.300 €); oben rechts signiert „Arthur Illies“ und datiert 20.10.36; kleine Randretuschen; Datum laut Auktionsseite 371."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2026-06-03",
+   "sale": "127 Druckgraphik des 15. bis 19. Jahrhunderts",
+   "lot": "5399",
+   "title": "Alpenprimeln",
+   "year": "1897",
+   "tech": "Hochätzung in Grün, Violett und Rosa auf Japan",
+   "medium": "druck",
+   "h": 17.2,
+   "w": 12.4,
+   "hammer": 300,
+   "status": "v",
+   "url": "https://bassenge.com/lots/127/53990",
+   "note": "Losseite: Ergebnis 375 € inkl. 25 % Regelaufgeld; ÷ 1,25 = 300 €; signiert, rückseitig von der Tochter bezeichnet „Druck von / Helga Illies / Hamburg“; Schiefler 51, GWV 55; Technik und Maße laut Bassenge-Künstlerindex."
+  }
+ ]
+}
