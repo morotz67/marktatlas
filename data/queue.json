@@ -409,7 +409,8 @@
    "slug": "arthur-illies",
    "name": "Arthur Illies",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-08T02:40:48Z"
   },
   {
    "slug": "andreas-dirks",
