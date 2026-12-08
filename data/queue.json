@@ -399,8 +399,11 @@
    "slug": "otto-niemeyer-holstein",
    "name": "Otto Niemeyer-Holstein",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-08T02:12:03Z"
+   "status": "done",
+   "claimed_at": "2026-12-08T02:12:03Z",
+   "done_at": "2026-12-08T02:40:24Z",
+   "lots": 10,
+   "note": "volle Seite auf Zweig sammeln (noch nicht online); nur 10 belegte Lose (9 Zuschläge): Lehr 5, Bassenge 2, Wendl 2, Mehlis 1; 6 Gemälde 2.000–11.000 €. Offen: Schmidt Dresden (Online-Katalog 12_katalog_online.php und Ergebnis-PDFs per robots.txt gesperrt), Auktionshaus Schwerin 2022, Kloss 2026, Kunstauktionshaus Leipzig 2025, Historia 2022 (nur Portale), Lehr Los 341 („Rückenakt“ 2022, Losseite client_error), Wendl 101. Auktion „Winter an der Küste“ (Seite gesperrt) und Wendl-Lose ohne Losnummer, Schloss Ahlden 188/2051 (nur veryimportantlot), Satow „Hafen von Lohme“"
   },
   {
    "slug": "arthur-illies",

@@ -16,7 +16,7 @@ STATIC = [  # handgebaute Seiten, die der Generator nicht anfasst
 # Orte der Karte auf der Startseite: Name -> (Breite, Länge, Seite des Namens: r rechts, l links)
 PLACES = {
     "Hamburg": (53.55, 9.99, "l"), "Schwerin": (53.63, 11.42, "r"), "Bremen": (53.08, 8.80, "l"), "Worpswede": (53.22, 8.93, "r"), "Lübeck": (53.87, 10.69, "r"),
-    "Sylt": (54.91, 8.31, "r"), "Niebüll": (54.79, 8.83, "r"), "Ahrenshoop": (54.38, 12.42, "l"), "Hiddensee": (54.55, 13.10, "r"), "Berlin": (52.52, 13.40, "r"),
+    "Sylt": (54.91, 8.31, "r"), "Niebüll": (54.79, 8.83, "r"), "Ahrenshoop": (54.38, 12.42, "l"), "Hiddensee": (54.55, 13.10, "r"), "Usedom": (54.05, 14.00, "r"), "Berlin": (52.52, 13.40, "r"),
     "Hannover": (52.37, 9.73, "r"), "Düsseldorf": (51.23, 6.78, "r"), "Köln": (50.94, 6.96, "r"), "Kassel": (51.31, 9.48, "r"),
     "Willingshausen": (50.85, 9.20, "r"), "Weimar": (50.98, 11.33, "r"), "Leipzig": (51.34, 12.37, "r"), "Dresden": (51.05, 13.74, "r"),
     "Frankfurt": (50.11, 8.68, "r"), "Wiesbaden": (50.08, 8.24, "l"), "Kronberg": (50.18, 8.51, "l"), "Darmstadt": (49.87, 8.65, "r"), "Karlsruhe": (49.01, 8.40, "r"),

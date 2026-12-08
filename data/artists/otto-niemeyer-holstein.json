@@ -1,0 +1,501 @@
+{
+ "slug": "otto-niemeyer-holstein",
+ "name": "Otto Niemeyer-Holstein",
+ "status": "published",
+ "region": "kueste",
+ "stand": "2026-12-08",
+ "birth": {
+  "date": "1896-05-11",
+  "place": "Kiel",
+  "text": "11. Mai 1896 Kiel"
+ },
+ "death": {
+  "date": "1984-02-20",
+  "place": "Lüttenort (Koserow)",
+  "text": "20. Februar 1984 Lüttenort bei Koserow, Usedom"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Otto_Niemeyer-Holstein",
+  "https://www.wikidata.org/wiki/Q2040071",
+  "https://d-nb.info/gnd/118587897",
+  "https://www.deutsche-biographie.de/sfz71915.html"
+ ],
+ "sort_name": "Niemeyer-Holstein",
+ "split_year": 2024,
+ "ort": "Usedom",
+ "list_line": "Maler der Ostseeküste auf Usedom · Gemälde seit 2021 {min_all}–{max_hammer} €",
+ "lead": "Maler aus Kiel, der ab 1933 in Lüttenort auf Usedom lebte und vor allem Meer und Küste der Ostsee malte. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Autodidakt; Malkurse bei Arthur Segal in Ascona und Berlin ab 1919, einige Monate an der Kunstakademie Kassel 1920, Kurse an der Académie Ranson in Paris 1925"
+  ],
+  [
+   "Wirkungsort",
+   "Lüttenort zwischen Koserow und Zempin auf Usedom ab 1933; zuvor die Schweiz (Ascona) und Berlin"
+  ],
+  [
+   "Hauptmotive",
+   "Ostsee, Strand und Achterwasser, Haus und Garten in Lüttenort, Stillleben, Bildnisse und Selbstbildnisse, Reisebilder"
+  ],
+  [
+   "Werkverzeichnis",
+   "Online-Werkverzeichnis der Gemälde, Aquarelle und Zeichnungen (Helmut Soldner, bearbeitet von Gudrun Schmidt, Museum Atelier Otto Niemeyer-Holstein, 2016)"
+  ],
+  [
+   "Museum",
+   "Atelier Otto Niemeyer-Holstein in Lüttenort, seit 1985 Museum, heute eine Einrichtung des Landkreises Vorpommern-Greifswald"
+  ],
+  [
+   "Auszeichnungen",
+   "Professorentitel 1964, korrespondierendes Mitglied der Akademie der Künste der DDR 1969, Nationalpreis der DDR II. Klasse 1974"
+  ]
+ ],
+ "marktwert": "Gemälde 2023–2024 {min_all}–{max_hammer} € Zuschlag, Druckgrafik und Zeichnungen 120–480 €",
+ "absatzmarkt": "Berlin; Grafik vor allem bei kleineren Häusern in Ostdeutschland",
+ "headline": "Gemälde brachten {min_all} bis {max_hammer} €, Grafik und Zeichnungen 120 bis 480 €",
+ "kurz": "Niemeyer-Holstein wird vor allem bei Häusern in Berlin und Ostdeutschland angeboten. Belegen ließen sich für {period} {n_lots} Lose bei {n_houses} Häusern, {n_sold} davon mit Zuschlag. Sechs Gemälde brachten {min_all} bis {max_hammer} €, im Median {med_all} €. Den höchsten Zuschlag erzielte das kleine, beidseitig bemalte Küstenbild „{max_title}“ von 1970 im Oktober {max_year} bei {max_house} in Berlin. Druckgrafik und eine Zeichnung lagen bei 120 bis 480 €. Die Ergebnisse von Schmidt in Dresden, das laut Auktionsportalen die meisten Arbeiten anbot, ließen sich nicht prüfen und fehlen hier.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1970), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der {n_paint} belegten Gemälde seit 2021"
+  ],
+  [
+   "120–480 €",
+   "Zuschläge für eine Zeichnung, eine Radierung und eine Holzschnittmappe"
+  ],
+  [
+   "{n_lots}",
+   "belegte Lose bei {n_houses} Häusern, {period}"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Den höchsten Zuschlag brachte ein kleines Küstenbild: „Meer mit vereister Küste“ (1970, Öl auf Hartfaser, 37,5 × 50 cm) erzielte bei Lehr in Berlin im Oktober 2024 11.000 €. Auf der Rückseite trägt es ein zweites Ölbild, einen Lastkahn auf dem Achterwasser. In derselben Auktion verkaufte Lehr das frühe „Frühbeet in Lüttenort“ (um 1935, Öl auf Leinwand, 50 × 60,5 cm) für 5.600 € und das Stillleben „Dreieckiger Stuhl mit toter Ente“ (um 1965, Öl auf Hartfaser, 69,5 × 82,5 cm) für 2.500 €.",
+   "Kleine Bilder lagen deutlich darunter. Der „Waldsee“ von 1928 (27,2 × 40,8 cm) und „Orchideen in grüner Vase“ von 1980 (27,4 × 35 cm) brachten bei Lehr im April 2024 je 2.000 €. Bassenge in Berlin verkaufte im Juni 2023 die „Usedomer Landschaft“ von 1930 (Öl auf Malpappe, 42 × 48 cm) für 4.000 €.",
+   "Druckgrafik und Zeichnungen sind günstig. Die Holzschnittmappe „Das Meer“ (1982) brachte bei Bassenge 2021 480 €, die Radierung „Dank“ bei Wendl 2023 150 €, eine Faserschreiber-Zeichnung bei Mehlis 2023 120 €. Eine weitere Radierung blieb bei Wendl mit 90 € Limit ohne angezeigtes Ergebnis."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Bassenge ein Regelaufgeld von 25 % (2021 und 2023), bei Wendl 21 % zuzüglich Umsatzsteuer (2023). Lehr veröffentlicht den Zuschlag ohne Aufgeld; den Satz nennen die abgerufenen Seiten nicht. Weil Niemeyer-Holsteins Werke bis Ende 2054 urheberrechtlich geschützt sind, kann zusätzlich die Folgerechtsabgabe anfallen.",
+  "spitzen": "Ältere Ergebnisse liegen in derselben Spanne. Auf der Künstlerseite von Stahl in Hamburg sind die höchsten Erlöse je 3.000 € mit Aufgeld: „Rosen in einer Vase“ (2011) und „Zempiner Fischer“ (Öl auf Karton, monogrammiert „ONH 55“, September 2020)."
+ },
+ "euro_ok": [
+  "3.000"
+ ],
+ "absatz": {
+  "text": [
+   "Der belegte Markt für Gemälde liegt in Berlin. Lehr versteigerte 2024 fünf Gemälde, darunter mit {max_hammer} € das teuerste. Bassenge verkaufte 2023 die „Usedomer Landschaft“ und 2021 die Holzschnittmappe „Das Meer“.",
+   "Die meisten Angebote kommen laut Auktionsportalen von kleineren Häusern in Ostdeutschland: Schmidt in Dresden, das Auktionshaus Schwerin, Kloss in Berlin, Mehlis in Plauen, Wendl in Rudolstadt und das Kunstauktionshaus Leipzig. Vieles davon ist Druckgrafik und Papierarbeit. Die Ergebnisse von Schmidt, Schwerin, Kloss und Leipzig ließen sich auf den Seiten der Häuser nicht prüfen und fehlen hier. Bei Grisebach, Ketterer, Lempertz und Van Ham fand die Suche seit 2021 kein Los."
+  ],
+  "liquiditaet": "Gering. Seit 2021 ließen sich nur {n_lots} Lose belegen, davon {n_paint} verkaufte Gemälde, alle bei zwei Berliner Häusern. Von den belegten Losen fanden {sold_rate} einen Käufer. Die Quote ist wenig aussagekräftig, weil die Ergebnislisten von Lehr nur verkaufte Lose führen. Belegte Gemälde-Verkäufe sind selten; der größere Teil des Angebots ist günstige Grafik."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Monogramm",
+    "Niemeyer-Holstein signierte meist mit dem Monogramm „ONH“ oder „ON-H“, oft mit zweistelliger Jahreszahl, etwa „ON-H 52“ auf „Mein Haus“ (1952) im Atelier-Museum oder „ONH 55“ auf dem „Zempiner Fischer“ (Stahl). Daneben kommt der volle Name „Niemeyer-Holstein“ vor. Die „Usedomer Landschaft“ von 1930 trägt ein ligiertes „NH“ in Rotorange (Bassenge). Manche Gemälde sind nur auf der Rückseite signiert, etwa „Orchideen in grüner Vase“ (1980), andere gar nicht."
+   ],
+   [
+    "Zwei Nummern auf der Rückseite",
+    "Viele Gemälde tragen auf der Rückseite eine Werknummer des Künstlers. Sie ist nicht dieselbe wie die Nummer im Werkverzeichnis Soldner/Schmidt: Das „Frühbeet in Lüttenort“ hat rückseitig 0116 und im Werkverzeichnis 0125, „Meer mit vereister Küste“ rückseitig 1938 und im Werkverzeichnis 2842 (Lehr)."
+   ],
+   [
+    "Beidseitig bemalte Tafeln",
+    "Manche Tafeln sind auf beiden Seiten bemalt. „Meer mit vereister Küste“ ist vorn und hinten monogrammiert und datiert; die Rückseite zeigt einen Lastkahn auf dem Achterwasser. Beide Seiten gehören zur Beschreibung."
+   ],
+   [
+    "Druckgrafik und Mappen",
+    "Neben Gemälden, Aquarellen und Zeichnungen schuf er Holzschnitte und Radierungen. Verbreitet sind Mappenwerke aus der DDR, etwa „Das Meer“ (Holzschnitte, Reclam Leipzig 1982, 125 Exemplare) und „Strandspaziergänge“ (Farblithografien, Kulturbund der DDR 1982, Auflage 1000). Drucke sind mit Bleistift oder in der Platte monogrammiert, manche gar nicht. Auktionshäuser zitieren für Druckgrafik ein Werkverzeichnis „Schmidt/Sohler/Lau“."
+   ],
+   [
+    "Prüfung über das Werkverzeichnis",
+    "Das Museum Atelier Otto Niemeyer-Holstein führt das Werkverzeichnis online und bittet Besitzer, ihre Werke zu melden; rund 1000 Werke gelten als verschollen. Stahl nannte 2018 für eine Gouache eine Echtheitsbestätigung von Gudrun Schmidt, der Bearbeiterin des Werkverzeichnisses."
+   ],
+   [
+    "Frühe Signaturen und Namensgleichheit",
+    "Bis 1917 hieß er nur Otto Niemeyer; frühe Arbeiten können „O. Niemeyer“ signiert sein, so trägt der Holzschnitt „Ascona“ von 1918 sowohl „ON-H 1918“ als auch „O. Niemeyer 1918“. Sein Bruder Johannes Niemeyer (1889–1980) war Architekt und ebenfalls Maler."
+   ]
+  ],
+  "preis_drueckt": "Druckgrafik statt Unikat, unsignierte Blätter, kleine Formate und fehlende Aufnahme ins Werkverzeichnis. Den höchsten Zuschlag seit 2021 erzielte ein Küstenbild der 1970er Jahre mit Werkverzeichnis-Nummer und genannter Herkunft.",
+  "werkverzeichnis": "Das Online-Werkverzeichnis der Gemälde, Aquarelle und Zeichnungen gibt das Museum Atelier Otto Niemeyer-Holstein heraus (Helmut Soldner, bearbeitet von Gudrun Schmidt, 2016). Grundlage sind die „Fibel“ von Annelise Niemeyer (bis 1971) und das Archiv von Helmut und Doris Soldner (1971–2007). Es umfasst 4893 Werke, 82 % davon mit Abbildung. Auktionshäuser zitieren es als „Soldner/Schmidt“ mit vierstelliger Nummer.",
+  "provenienz": "Lüttenort mit Wohnhaus und Atelier wurde 1985 nach dem Vermächtnis des Künstlers ein Museum. Auktionshäuser nennen als Herkunft etwa die Galerie Hebecker in Erfurt und Ausstellungen wie die Gedächtnisausstellung 1985 in Dresden (Kunstausstellungen Kühl)."
+ },
+ "leben": {
+  "text": [
+   "Otto Niemeyer wurde am 11. Mai 1896 in Kiel geboren, als fünftes Kind des Völkerrechtlers Theodor Niemeyer. Im Ersten Weltkrieg meldete er sich freiwillig, wurde als Husar ausgebildet und an der Front verwundet. Zur Genesung kam er in die Schweiz und begann dort intensiv zu zeichnen und zu malen. 1917 hängte er auf Anraten des Schriftstellers Werner von der Schulenburg seine Herkunft an den Namen und nannte sich fortan Niemeyer-Holstein.",
+   "In Ascona traf er 1918 Alexej von Jawlensky und Marianne von Werefkin. Ab 1919 nahm er Malkurse bei Arthur Segal, 1920 war er einige Monate an der Kunstakademie Kassel. 1924 gehörte er zu den Gründern der Künstlergruppe „Der Große Bär“ in Ascona. 1925 zog er nach Berlin und besuchte Kurse an der Académie Ranson in Paris. 1927 heiratete er Annelise Schmidt.",
+   "1933 kaufte er ein Stück Ödland zwischen Koserow und Zempin auf Usedom: Lüttenort. Die Familie wohnte zunächst in einem ausgemusterten Wagen der Berliner S-Bahn, der später ausgebaut wurde. In der NS-Zeit hatte er keine Einzelausstellungen mehr. In der DDR erhielt er 1964 den Professorentitel, wurde 1969 korrespondierendes Mitglied der Akademie der Künste und 1974 mit dem Nationalpreis II. Klasse ausgezeichnet. Er starb am 20. Februar 1984 in Lüttenort und wurde in Benz auf Usedom begraben. Seit 1985 ist Lüttenort ein Museum."
+  ],
+  "museen": "Werke unter anderem im Atelier Otto Niemeyer-Holstein in Lüttenort, in der Galerie Neue Meister der Staatlichen Kunstsammlungen Dresden, im Pommerschen Landesmuseum Greifswald und in der Sammlung des Instituts für Auslandsbeziehungen (ifa).",
+  "timeline": [
+   [
+    "1896",
+    "geboren in Kiel"
+   ],
+   [
+    "1916",
+    "Genesung in der Schweiz, beginnt zu malen"
+   ],
+   [
+    "1917",
+    "nennt sich Niemeyer-Holstein"
+   ],
+   [
+    "1918",
+    "Ascona, Begegnung mit Jawlensky und Werefkin"
+   ],
+   [
+    "1925",
+    "Umzug nach Berlin, Académie Ranson in Paris"
+   ],
+   [
+    "1933",
+    "kauft Lüttenort auf Usedom"
+   ],
+   [
+    "1974",
+    "Nationalpreis der DDR II. Klasse"
+   ],
+   [
+    "1984",
+    "gestorben in Lüttenort"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Meer und Küste",
+   "d": "Ostsee, Strand, vereiste Küste und Achterwasser auf Usedom, im Spätwerk zunehmend abstrahiert.",
+   "bsp": "Lehr 2024: {max_hammer} €"
+  },
+  {
+   "t": "Landschaften und Lüttenort",
+   "d": "Seen und Landschaften, ab 1933 vor allem Haus, Garten und Frühbeete in Lüttenort und die Insel Usedom.",
+   "bsp": "2.000–5.600 €"
+  },
+  {
+   "t": "Stillleben und Bildnisse",
+   "d": "Blumen, tote Vögel, Atelierecken, Selbstbildnisse und Bildnisse aus der Familie.",
+   "bsp": "Lehr 2024: 2.000 und 2.500 €"
+  },
+  {
+   "t": "Druckgrafik und Zeichnungen",
+   "d": "Holzschnitte, Radierungen, Farblithografien und Mappenwerke, dazu Aquarelle und Zeichnungen, oft nur monogrammiert.",
+   "bsp": "120–480 €"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Gemälde von Otto Niemeyer-Holstein wert?",
+   "a": "Seit 2021 brachten {n_paint} belegte Gemälde {min_all} bis {max_hammer} € Zuschlag, im Median {med_all} €. Am höchsten lag ein kleines Küstenbild von 1970 bei Lehr in Berlin. Dazu kommen Aufgeld und gegebenenfalls Folgerechtsabgabe. Die Zahlen beruhen auf wenigen Losen."
+  },
+  {
+   "q": "Was sind Grafiken und Zeichnungen wert?",
+   "a": "Belegt sind 120 € für eine Faserschreiber-Zeichnung, 150 € für die Radierung „Dank“ und 480 € für die Holzschnittmappe „Das Meer“."
+  },
+  {
+   "q": "Wo werden seine Werke versteigert?",
+   "a": "Die belegten Gemälde-Zuschläge seit 2021 fielen bei Lehr und Bassenge in Berlin. Grafik und kleinere Arbeiten bieten vor allem Häuser in Sachsen, Thüringen, Berlin und Mecklenburg-Vorpommern an."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Ja. Das Museum Atelier Otto Niemeyer-Holstein in Lüttenort führt ein Online-Werkverzeichnis der Gemälde, Aquarelle und Zeichnungen mit 4893 Werken (Soldner/Schmidt). Besitzer können dem Museum ihre Werke melden."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "Typisch ist das Monogramm „ONH“ oder „ON-H“, oft mit zweistelliger Jahreszahl. Viele Gemälde tragen rückseitig eine Werknummer des Künstlers, die sich von der Werkverzeichnis-Nummer unterscheidet. Entscheidend ist der Eintrag im Werkverzeichnis."
+  },
+  {
+   "q": "Warum heißt er Niemeyer-Holstein?",
+   "a": "Geboren wurde er als Otto Niemeyer. 1917 hängte er auf Anraten des Schriftstellers Werner von der Schulenburg seine Herkunft an den Namen. Frühe Arbeiten können daher „O. Niemeyer“ signiert sein."
+  }
+ ],
+ "methodik_extra": "Lehr in Berlin nennt den Zuschlag auf den Losseiten, aber weder Auktion noch Datum. Zugeordnet wurde über die Ergebnislisten des Hauses („Zuschlagspreise in Euro ohne Aufgeld und MwSt.“): Lose 291 und 292 in Auktion 60 (27.4.2024), Lose 256–258 in Auktion 61 (26.10.2024). Losnummer und Preis stimmen jeweils überein. Das Datum von Auktion 60 stammt aus einem Auktionsportal (appraisily), das diese Lose dem 27.4.2024 zuordnet. Schätzpreise stehen auf den Lehr-Losseiten nicht. Bassenge nennt Ergebnisse einschließlich 25 % Regelaufgeld; zurückgerechnet mit ÷ 1,25, beide Ergebnisse glatt. Technik und Maße der beiden Bassenge-Lose stammen aus dem Künstlerindex des Hauses. Mehlis und Wendl nennen den Zuschlag; bei Wendl stammt das Datum aus der Ausrufzeit auf der Losseite. Nicht aufgenommen: die Lose von Schmidt Kunstauktionen Dresden (laut appraisily rund 30 Lose seit 2006, seit 2022 vor allem Grafik), weil Online-Katalog und Ergebnislisten des Hauses für Abrufe gesperrt sind (robots.txt); Auktionshaus Schwerin (2022), Kloss (2026), Kunstauktionshaus Leipzig (2025, Mappe „Das Meer“), Historia Auctionata (2022) und Mehlis (2025), die nur über Auktionsportale bekannt sind; Lehr 2022 („Rückenakt, liegend“, Losseite nicht abrufbar); Wendl 2022 und 2023 (Radierungen „Norddeutsche Landschaft“, Mappe „Strandspaziergänge“; Losseiten ohne Losnummer) und ein Gemälde „Winter an der Küste“ der 101. Wendl-Auktion (Seite gesperrt); Schloss Ahlden 2023 („Abstrakte Landschaft“, nur über ein Portal, ohne Ergebnis); Satow (Aquarell „Hafen von Lohme auf Rügen“, ohne Datum). Die Gemälde-Kennzahlen beruhen daher auf sechs Losen.",
+ "quellen": [
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 256 „Meer mit vereister Küste“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/256-niemeyer-holstein-otto/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 257 „Frühbeet in Lüttenort“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/257-niemeyer-holstein-otto/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 258 „Dreieckiger Stuhl mit toter Ente“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/258-niemeyer-holstein-otto/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 291 „Waldsee“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/291-niemeyer-holstein-otto/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Los 292 „Orchideen in grüner Vase“",
+   "u": "https://lehr-kunstauktionen.de/catalogue/292-niemeyer-holstein-otto/"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Ergebnisliste Auktion 60 (27.4.2024)",
+   "u": "https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au60.pdf"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Ergebnisliste Auktion 61 (26.10.2024)",
+   "u": "https://lehr-kunstauktionen.de/wp-content/uploads/Ergebnisse-Au61.pdf"
+  },
+  {
+   "t": "Dr. Irene Lehr Kunstauktionen, Übersicht der Ergebnislisten",
+   "u": "https://lehr-kunstauktionen.de/ergebnislisten/"
+  },
+  {
+   "t": "Bassenge, Auktion 121, Los 8097 „Usedomer Landschaft“ (10.6.2023)",
+   "u": "https://www.bassenge.com/lots/121/80970"
+  },
+  {
+   "t": "Bassenge, Auktion 118, Los 3663 „Das Meer“ (14.10.2021)",
+   "u": "https://www.bassenge.com/lots/118/36630"
+  },
+  {
+   "t": "Auktionshaus Mehlis, 109. Auktion (25.2.2023), Katalogseite mit Los 4044",
+   "u": "https://www.mehlis.eu/de/catalogs/10923/20/?page=5&sort=caption"
+  },
+  {
+   "t": "Kunst-Auktionshaus Wendl, Los 3094 „Dank“ (4.3.2023)",
+   "u": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/36364/dank"
+  },
+  {
+   "t": "Kunst-Auktionshaus Wendl, Los 3092 „Abstrakte norddeutsche Landschaft“ (4.3.2023)",
+   "u": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/36359/abstrakte-norddeutsche-landschaft"
+  },
+  {
+   "t": "Kunst-Auktionshaus Wendl, Mappe „Strandspaziergänge“ (104. Auktion, 27.10.2022, mit Aufgeldsatz)",
+   "u": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/32416/k%C3%BCnstlermappe-strandspazierg%C3%A4nge"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Otto Niemeyer-Holstein",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/8483-otto-niemeyer-holstein"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Zempiner Fischer“ (26.9.2020)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/99193-otto-niemeyer-holstein-fisherman"
+  },
+  {
+   "t": "Auktionshaus Stahl, „Ruine auf einem Berg“ (2018, Echtheitsbestätigung Gudrun Schmidt)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/87955-otto-niemeyer-holstein-ruin-on-a-montain"
+  },
+  {
+   "t": "appraisily, Auktionsprofil Otto Niemeyer-Holstein (Wegweiser zu Häusern und Daten)",
+   "u": "https://appraisily.com/api/scraper-search/artists/otto-niemeyer-holstein/llm.md"
+  },
+  {
+   "t": "Museum Atelier Otto Niemeyer-Holstein, Biografie",
+   "u": "https://www.atelier-otto-niemeyer-holstein.de/en/biography"
+  },
+  {
+   "t": "Museum Atelier Otto Niemeyer-Holstein, Werkverzeichnis",
+   "u": "https://www.atelier-otto-niemeyer-holstein.de/en/catalogue-of-works"
+  },
+  {
+   "t": "Museum Atelier Otto Niemeyer-Holstein, Impressum (Träger Landkreis Vorpommern-Greifswald)",
+   "u": "https://www.atelier-otto-niemeyer-holstein.de/impressum"
+  },
+  {
+   "t": "museum-digital: „Mein Haus“ (1952), signiert „ON-H 52“",
+   "u": "https://meckpomm.museum-digital.de/pdf/object/378.pdf?lang=de"
+  },
+  {
+   "t": "museum-digital: „Dorf am Schmollensee“ (1955), signiert „Niemeyer-Holstein“",
+   "u": "https://meckpomm.museum-digital.de/pdf/object/379.pdf?lang=de"
+  },
+  {
+   "t": "museum-digital: Holzschnitt „Ascona“ (1918)",
+   "u": "https://meckpomm.museum-digital.de/pdf/object/356.pdf?lang=en"
+  },
+  {
+   "t": "Deutsche Biographie: Niemeyer-Holstein, Otto",
+   "u": "https://www.deutsche-biographie.de/sfz71915.html"
+  },
+  {
+   "t": "Neue Deutsche Biographie: Niemeyer, Theodor (mit Familienangaben)",
+   "u": "https://www.deutsche-biographie.de/sfz71917.html"
+  },
+  {
+   "t": "ifa, Künstlerseite Otto Niemeyer-Holstein",
+   "u": "https://agora.ifa.de/en/artist/1145"
+  },
+  {
+   "t": "Bildatlas Kunst in der DDR: Otto Niemeyer-Holstein",
+   "u": "https://www.bildatlas-ddr-kunst.de/person/703"
+  },
+  {
+   "t": "Künstlermuseum Heikendorf, Ausstellungsfaltblatt „Usedom im Spiegel der Malerei und Grafik“ (2024)",
+   "u": "https://www.kuenstlermuseumheikendorf.de/Images/2024_KMH_Ausstellungsflyer_Usedom_ONH.pdf"
+  },
+  {
+   "t": "Landkreis Vorpommern-Greifswald, Faltblatt Atelier Otto Niemeyer-Holstein",
+   "u": "https://www.kreis-vg.de/media/custom/3079_6288_1.PDF"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Bassenge",
+   "date": "2021-10-14",
+   "sale": "118 Moderne Literatur und Kunstdokumentation",
+   "lot": "3663",
+   "title": "Das Meer (Mappe mit 6 Holzschnitten)",
+   "year": "1982",
+   "tech": "Mappe mit 6 signierten Original-Holzschnitten auf Japan",
+   "medium": "druck",
+   "h": 63,
+   "w": 45,
+   "hammer": 480,
+   "status": "v",
+   "url": "https://www.bassenge.com/lots/118/36630",
+   "note": "Losseite: „Zuschlag 600 €“ mit dem Hinweis „Alle Angaben inkl. 25% Regelaufgeld ohne MwSt.“; 600 ÷ 1,25 = 480 €. Eines von 25 römisch nummerierten Exemplaren (Gesamtauflage 125), Reclam Leipzig; Maße der Mappe; Technik laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Mehlis",
+   "date": "2023-02-25",
+   "sale": "109 Auktion",
+   "lot": "4044",
+   "title": "Orion am Achterwasser",
+   "tech": "Faserschreiber auf Papier",
+   "medium": "papier",
+   "h": 20.5,
+   "w": 29,
+   "lo": 120,
+   "hammer": 120,
+   "status": "v",
+   "url": "https://www.mehlis.eu/de/catalogs/10923/20/?page=5&sort=caption",
+   "note": "Katalogseite Mehlis: „Limit: 120,00 €, Zuschlag: 120,00 €“; Monogramm ONH in die Zeichnung integriert; Rahmenrückseite: vom Künstler im September 1979 erhalten; Maß = Passepartoutausschnitt ca.; Datum der 109. Auktion laut lot-tissimo."
+  },
+  {
+   "house": "Wendl",
+   "date": "2023-03-04",
+   "sale": "Auktion März 2023",
+   "lot": "3092",
+   "title": "Abstrakte norddeutsche Landschaft",
+   "tech": "Radierung auf Bütten",
+   "medium": "druck",
+   "h": 8.7,
+   "w": 12,
+   "lo": 90,
+   "status": "n",
+   "url": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/36359/abstrakte-norddeutsche-landschaft",
+   "note": "Losseite (englisch): Limit 90 €, kein Ergebnis angezeigt; im Plattenrand undeutlich bezeichnet; Maß = Platte; Datum aus der Ausrufzeit."
+  },
+  {
+   "house": "Wendl",
+   "date": "2023-03-04",
+   "sale": "Auktion März 2023",
+   "lot": "3094",
+   "title": "Dank",
+   "year": "1981",
+   "tech": "Radierung auf Bütten",
+   "medium": "druck",
+   "h": 16,
+   "w": 12,
+   "lo": 70,
+   "hammer": 150,
+   "status": "v",
+   "url": "https://auktionen.auktionshauswendl.de/en/lot/lot-details/36364/dank",
+   "note": "Losseite (englisch): Limit 70 €, „Hammer price 150 €“; Jahr vom Haus in Klammern; im Plattenrand monogrammiert, nicht signiert; Maß = Platte; Datum aus der Ausrufzeit."
+  },
+  {
+   "house": "Bassenge",
+   "date": "2023-06-10",
+   "sale": "121 Moderne und Zeitgenössische Kunst I",
+   "lot": "8097",
+   "title": "Usedomer Landschaft",
+   "year": "1930",
+   "tech": "Öl auf fester Malpappe",
+   "medium": "karton",
+   "h": 42,
+   "w": 48,
+   "hammer": 4000,
+   "status": "v",
+   "url": "https://www.bassenge.com/lots/121/80970",
+   "note": "Losseite: „Ergebnis (inkl. Aufgeld) 5.000 €“, „inkl. 25% Regelaufgeld ohne MwSt.“; 5.000 ÷ 1,25 = 4.000 €. Monogramm NH ligiert unten links in Rotorange, datiert, verso beschriftet; Technik und Maße (ca.) laut Bassenge-Künstlerindex."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-04-27",
+   "sale": "60 Auktion",
+   "lot": "291",
+   "title": "Waldsee",
+   "year": "1928",
+   "tech": "Öl auf Leinwand auf Hartfaser",
+   "medium": "lw",
+   "h": 27.2,
+   "w": 40.8,
+   "hammer": 2000,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/291-niemeyer-holstein-otto/",
+   "note": "Losseite: „Zuschlag: 2.000 €“; monogrammiert, verso Werknummer 0188, Soldner/Schmidt 0188; kleine Farbverluste, leichtes Craquelé. Ergebnisliste Auktion 60: Los 291 = 2.000,00 (ohne Aufgeld)."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-04-27",
+   "sale": "60 Auktion",
+   "lot": "292",
+   "title": "Orchideen in grüner Vase",
+   "year": "1980",
+   "tech": "Öl auf Leinwand auf Hartfaser",
+   "medium": "lw",
+   "h": 27.4,
+   "w": 35,
+   "hammer": 2000,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/292-niemeyer-holstein-otto/",
+   "note": "Losseite: „Zuschlag: 2.000 €“; verso signiert und Werknummer 2926, Soldner/Schmidt 3796; ausgestellt Gedächtnisausstellung Dresden (Kunstausstellungen Kühl) 1985, Rahmenetikett Triennale der Realistischen Malerei Sofia. Ergebnisliste Auktion 60: Los 292 = 2.000,00."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-10-26",
+   "sale": "61 Auktion",
+   "lot": "256",
+   "title": "Meer mit vereister Küste",
+   "year": "1970",
+   "tech": "Öl auf Hartfaser",
+   "medium": "karton",
+   "h": 37.5,
+   "w": 50,
+   "hammer": 11000,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/256-niemeyer-holstein-otto/",
+   "note": "Losseite: „Zuschlag: 11.000 €“; recto und verso monogrammiert und datiert, verso zweites Ölbild (Lastkahn auf dem Achterwasser), betitelt, Werknummer 1938; Soldner/Schmidt 2842; Provenienz Galerie Hebecker, Erfurt; Privatsammlung Baden-Württemberg. Ergebnisliste Auktion 61: Los 256 = 11.000,00."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-10-26",
+   "sale": "61 Auktion",
+   "lot": "257",
+   "title": "Frühbeet in Lüttenort",
+   "year": "um 1935",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50,
+   "w": 60.5,
+   "hammer": 5600,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/257-niemeyer-holstein-otto/",
+   "note": "Losseite: „Zuschlag: 5.600 €“; monogrammiert, verso Werknummer 0116, Soldner/Schmidt 0125. Ergebnisliste Auktion 61: Los 257 = 5.600,00."
+  },
+  {
+   "house": "Lehr",
+   "date": "2024-10-26",
+   "sale": "61 Auktion",
+   "lot": "258",
+   "title": "Dreieckiger Stuhl mit toter Ente",
+   "year": "um 1965",
+   "tech": "Öl auf Hartfaser",
+   "medium": "karton",
+   "h": 69.5,
+   "w": 82.5,
+   "hammer": 2500,
+   "status": "v",
+   "url": "https://lehr-kunstauktionen.de/catalogue/258-niemeyer-holstein-otto/",
+   "note": "Losseite: „Zuschlag: 2.500 €“; verso Werknummer 0599, Soldner/Schmidt 0611; vereinzelte kleine Kratzspuren. Ergebnisliste Auktion 61: Los 258 = 2.500,00."
+  }
+ ]
+}
