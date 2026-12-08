@@ -429,8 +429,10 @@
    "slug": "walter-ophey",
    "name": "Walter Ophey",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-08T09:11:41Z"
+   "status": "done",
+   "claimed_at": "2026-12-08T09:11:41Z",
+   "done_at": "2026-12-08T09:32:34Z",
+   "lots": 41
   },
   {
    "slug": "peter-herkenrath",

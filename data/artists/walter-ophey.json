@@ -1,0 +1,964 @@
+{
+ "slug": "walter-ophey",
+ "name": "Walter Ophey",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-08",
+ "birth": {
+  "date": "1882-03-25",
+  "place": "Eupen",
+  "text": "25. März 1882 Eupen"
+ },
+ "death": {
+  "date": "1930-01-11",
+  "place": "Düsseldorf",
+  "text": "11. Januar 1930 Düsseldorf"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Walter_Ophey",
+  "https://en.wikipedia.org/wiki/Walter_Ophey",
+  "https://d-nb.info/gnd/118590081"
+ ],
+ "sort_name": "Ophey",
+ "split_year": 2024,
+ "ort": "Düsseldorf",
+ "list_line": "Rheinischer Expressionist · Zuschlag meist {q1_all}–{q3_all} €",
+ "lead": "Maler des rheinischen Expressionismus. Er lernte an der Düsseldorfer Akademie bei Eugen Dücker und gründete den Sonderbund und „Das Junge Rheinland“ mit. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Kunstakademie Düsseldorf ab 1900, ab 1904 in der Landschaftsklasse von Eugen Dücker"
+  ],
+  [
+   "Wirkungsort",
+   "Düsseldorf; geboren in Eupen, das damals zu Preußen gehörte und heute in Belgien liegt"
+  ],
+  [
+   "Kreis",
+   "Mitgründer der Künstlergruppe Niederrhein (1907/08), des Sonderbunds (1909) und von „Das Junge Rheinland“ (1919); 1928 im Vorstand der Rheinischen Sezession"
+  ],
+  [
+   "Hauptmotive",
+   "Landschaften am Niederrhein und an der Erft, Orte wie Zons und Monschau, Parks und Gärten, Bilder mit Mond, Stillleben"
+  ],
+  [
+   "Werkverzeichnis",
+   "Stefan Kraus, Walter Ophey 1882–1930. Leben und Werk, Stuttgart 1993 (Gemälde und Druckgrafik)"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; einzelne Bilder bis {max_hammer} €",
+ "absatzmarkt": "Köln (Lempertz, Van Ham)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, einzelne Bilder bis {max_hammer} €",
+ "kurz": "Für {period} ließen sich {n_lots} Lose belegen, alle bei den beiden Kölner Häusern Lempertz und Van Ham. {n_sold} davon fanden einen Käufer. Die mittlere Hälfte der Gemälde-Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lagen das Bildnis seiner späteren Frau Bernhardine Bornemann (um 1909) und das Bild „Im Hofgarten“, beide bei {max_house} mit je {max_hammer} €. Am unteren Ende stehen Zuschläge ab {min_all} €. „Niederkassel bei Regen“ (1905, 35 × 54 cm) fand erst im dritten Anlauf einen Käufer, für 3.000 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_house1} + {n_house2}",
+   "Lose bei {house1} und {house2} in Köln, von {n_lots} belegten"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Das Entstehungsjahr allein sagt wenig über den Preis. Die meisten geprüften Gemälde mit Jahresangabe stammen aus den Jahren 1903 bis 1910, aus der Zeit an der Akademie und kurz danach. Sie brachten zwischen 3.000 € („Niederkassel bei Regen“, 1905) und 36.000 € (Bildnis Bernhardine Bornemann, um 1909). Über 20.000 € lagen auch „Dachauer Moos“ (um 1907, Van Ham 2025: 28.000 €) und ein Bild ohne Titel bei Van Ham 2022 (24.000 €). Das „Stillleben mit drei Vasen“ von 1918/19 brachte 5.000 €.",
+   "Viele Zuschläge lagen über der Schätzung. Eine Heidelandschaft (um 1905–06) war bei Van Ham 2021 auf 3.000–5.000 € geschätzt und brachte 20.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}.",
+   "Pastelle und Zeichnungen haben eigene Preise. Ein Pastell auf Pergamentpapier brachte bei Van Ham 2024 12.000 € bei 4.000–6.000 € Schätzung, die Farbkreidezeichnung „Monschau II“ bei Lempertz 2021 8.000 €. Kleine Kohlezeichnungen stehen mit 600–800 € im Katalog; eine davon blieb 2025 unverkauft."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 % (im Juni 2021 noch 29 %), bei Lempertz 25 % (2021), 26 % (2022 bis 2025) und 27 % (2026), jeweils aus den veröffentlichten Ergebnissen errechnet.",
+  "spitzen": "Das höchste Ergebnis im Künstlerverzeichnis von Lempertz stammt aus der Zeit vor 2021: „Dorf mit Bäumen“ brachte 111.600 € mit Aufgeld (Auktion 1043)."
+ },
+ "euro_ok": [
+  "111.600"
+ ],
+ "absatz": {
+  "text": [
+   "Ophey wird in Köln gehandelt. Alle {n_lots} belegten Lose seit 2021 kamen bei {house1} ({n_house1}) und {house2} ({n_house2}) zum Aufruf. Laut den Losseiten stammen die meisten Bilder aus Privatbesitz in Nordrhein-Westfalen, mehrere aus dem Nachlass des Künstlers.",
+   "{house1} bot Opheys Bilder meist zu dritt oder zu viert in den Auktionen Moderne Kunst an, die zweimal im Jahr stattfinden. {house2} bot die meisten Gemälde in den Auktionen „Modern, Post War & Contemporary“ an, kleinere Bilder und Zeichnungen auch online. Der Median der Gemälde lag bei {house1} bei {med_house1} €, bei {house2} bei {med_house2} €. Ergebnisse kleinerer Häuser ließen sich nicht prüfen; sie fehlen in Tabelle und Kennzahlen."
+  ],
+  "liquiditaet": "Gut, wenn die Schätzung passt: {sold_rate} Losen fanden einen Käufer. Manches Bild brauchte mehrere Anläufe. „Niederkassel bei Regen“ (1905) stand 2022 bei Van Ham mit 8.000–12.000 € im Katalog, dann mit 4.000–6.000 €, und wurde im April 2023 für 3.000 € verkauft."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Meist „WOphey“ oder „WOPHEY“ mit verbundenem W und O, oft mit Jahr, etwa „WOphey 1903.“ (Lempertz 2022) oder „WOPHEY 06“ (Van Ham 2025). Zeichnungen tragen teils nur das Monogramm „WO“."
+   ],
+   [
+    "Nachlassstempel und Nachlassnummern",
+    "Viele Bilder stammen aus dem Nachlass. Sie tragen rückseitig den Stempel „WOphey Nachlass“, eine Nachlassnummer wie „Oy 177“ oder den Namenszug der Witwe „Frau W. Ophey“. Manche Bilder tragen statt einer Signatur nur den Stempel „WOphey“, so „Niederkassel bei Regen“ (Van Ham 2023)."
+   ],
+   [
+    "Werkverzeichnis Kraus",
+    "Stefan Kraus verzeichnet Gemälde mit G-Nummern und Druckgrafik mit D-Nummern, etwa „Kraus G 173“ für „Straße in Zons“. Bilder, die dort fehlen, haben die Häuser von Kraus bestätigen lassen; sie sollen in einen Nachtrag kommen (Lempertz 2022, Van Ham 2021 und 2025)."
+   ],
+   [
+    "Nachlassverzeichnis von 1954",
+    "Ein maschinenschriftliches Verzeichnis von Fred Kocks aus dem Jahr 1954 liegt im Archiv des Kunstmuseums Düsseldorf, heute Kunstpalast. Lempertz zitiert daraus Nummern, etwa Nr. 567; Van Ham nennt bei einem Bild ein Verzeichnis von 1954 mit Nr. 140."
+   ],
+   [
+    "Gemälde oder Papierarbeit",
+    "Ophey arbeitete viel mit Pastell, Farbkreide und Kohle, oft auf Pergament oder Pergamin. Diese Blätter stehen nicht im Werkverzeichnis. Lose mit Pastell oder Zeichnung nicht mit Gemäldepreisen vergleichen."
+   ]
+  ],
+  "preis_drueckt": "Retuschen und Craquelé, auf Holz oder Karton aufgezogene Leinwände und Bilder ohne Werkverzeichnisnummer oder Bestätigung. Ein Bild, das schon einmal ohne Zuschlag blieb, kommt oft mit niedrigerer Schätzung wieder, so „Niederkassel bei Regen“ (2022 und 2023).",
+  "werkverzeichnis": "Stefan Kraus: Walter Ophey 1882–1930. Leben und Werk. Mit einem Werkverzeichnis der Gemälde und Druckgraphik, Stuttgart 1993. Die Häuser zitieren die Nummern als „Kraus G …“ für Gemälde. Kraus bestätigt auch Bilder, die nicht im Verzeichnis stehen; mehrere Losseiten seit 2021 nennen solche Bestätigungen.",
+  "provenienz": "1937 wurden Werke von Ophey als „entartet“ aus öffentlichen Sammlungen beschlagnahmt. Bei Bildern, die zwischen 1933 und 1945 den Besitzer wechselten, gehört die Herkunft geprüft. Viele Lose führen ihre Herkunft auf den Nachlass und die Witwe Bernhardine Ophey zurück."
+ },
+ "leben": {
+  "text": [
+   "Walter Hugo Ophey wurde am 25. März 1882 in Eupen geboren. Sein Vater, ein Buchhalter, starb 1888; die Mutter war Lehrerin. Nach Kursen in Aachen ging er im Oktober 1900 an die Kunstakademie Düsseldorf. Im November 1904 kam er in die Landschaftsklasse von Eugen Dücker.",
+   "Um 1905 malte er Landschaften vom Niederrhein und aus der Umgebung von Düsseldorf in kräftigen Farben. 1907/08 gründete er die Künstlergruppe Niederrhein mit, 1909 den Sonderbund. Dessen große Ausstellung 1912 in Köln zeigte drei seiner Bilder. 1910 reiste er nach Italien, im Herbst 1911 für einige Wochen nach Paris.",
+   "Ab 1915 diente er beim Landsturm, danach in einer Düsseldorfer Militärbehörde. 1917 heiratete er Bernhardine Bornemann. 1919 war er Mitgründer von „Das Junge Rheinland“, später gehörte er zur Rheingruppe und 1928 zum Vorstand der Rheinischen Sezession. Nach 1918 wurden seine Bilder ruhiger und gedämpfter in der Farbe.",
+   "1924 starb sein Sohn mit drei Jahren. Ab 1927 war Ophey schwer krank und suchte Erholung an der Ostsee, im Harz und in Garmisch-Partenkirchen. Er starb am 11. Januar 1930 in Düsseldorf. Die Rheinische Sezession zeigte im selben Jahr eine Gedächtnisausstellung. 1937 wurden Werke von ihm als „entartet“ beschlagnahmt."
+  ],
+  "museen": "Kunstpalast Düsseldorf (u. a. „Küste bei Positano“, 1910), Stadtmuseum Düsseldorf (Bildnis Bernhardine Bornemann, 1905), Städel Museum Frankfurt.",
+  "timeline": [
+   [
+    "1882",
+    "geboren in Eupen"
+   ],
+   [
+    "1900",
+    "Kunstakademie Düsseldorf"
+   ],
+   [
+    "1904",
+    "Landschaftsklasse Eugen Dücker"
+   ],
+   [
+    "1909",
+    "Mitgründer des Sonderbunds"
+   ],
+   [
+    "1912",
+    "Sonderbund-Ausstellung in Köln"
+   ],
+   [
+    "1919",
+    "Mitgründer „Das Junge Rheinland“"
+   ],
+   [
+    "1930",
+    "gestorben in Düsseldorf"
+   ],
+   [
+    "1937",
+    "Werke als „entartet“ beschlagnahmt"
+   ],
+   [
+    "1993",
+    "Werkverzeichnis von Stefan Kraus"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Frühe Landschaften 1903–1910",
+   "d": "Niederrhein, Erft, Zons, Dachauer Moos. Die größte Gruppe im Handel, mit weiter Preisspanne.",
+   "bsp": "3.000 € bis 28.000 €; Heidelandschaft 2021: 20.000 €"
+  },
+  {
+   "t": "Bildnisse",
+   "d": "Selten im Handel. Das Bildnis seiner späteren Frau ist eines der beiden teuersten belegten Lose.",
+   "bsp": "Lempertz 2021: {max_hammer} €"
+  },
+  {
+   "t": "Bilder mit Mond",
+   "d": "Ein wiederkehrendes Motiv: „Aufgehender Mond“, „Kirche mit Mondsichel“, „Landschaft mit Mond“.",
+   "bsp": "Lempertz 2024–2025: 6.000 € bis 26.000 €; Van Ham 2025 ohne Zuschlag"
+  },
+  {
+   "t": "Bilder nach 1918",
+   "d": "Stillleben und ruhigere Landschaften in gedämpften Farben.",
+   "bsp": "„Stillleben mit drei Vasen“ (1918/19): 5.000 €"
+  },
+  {
+   "t": "Pastelle und Zeichnungen",
+   "d": "Pastell, Farbkreide und Kohle, oft auf Pergament. Nicht im Werkverzeichnis.",
+   "bsp": "600–800 € Schätzung (Kohle) bis 12.000 € (Pastell)"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Walter Ophey wert?",
+   "a": "Gemälde brachten seit 2021 meist {q1_all} bis {q3_all} € Zuschlag, im Median {med_all} €. Zwei Bilder erreichten {max_hammer} €. Dazu kommt das Aufgeld des Hauses, bei Lempertz und Van Ham 25 bis 32 %."
+  },
+  {
+   "q": "Wo verkauft man einen Ophey am besten?",
+   "a": "In Köln. Alle {n_lots} belegten Lose seit 2021 kamen bei {house1} ({n_house1}) und {house2} ({n_house2}) zum Aufruf. Beide Häuser zitieren das Werkverzeichnis von Stefan Kraus."
+  },
+  {
+   "q": "Was bedeutet „WOphey Nachlass“ auf der Rückseite?",
+   "a": "Das ist der Nachlassstempel. Er findet sich auf Bildern aus dem Nachlass, oft zusammen mit einer Nachlassnummer wie „Oy 177“ oder dem Namenszug der Witwe „Frau W. Ophey“. Er belegt die Herkunft, ersetzt aber nicht den Blick ins Werkverzeichnis."
+  },
+  {
+   "q": "Mein Bild steht nicht im Werkverzeichnis. Kann es trotzdem echt sein?",
+   "a": "Ja. Stefan Kraus hat seit 1993 Bilder bestätigt, die im Verzeichnis fehlen. Lempertz und Van Ham verkauften solche Bilder mit dem Hinweis, dass sie in einen Nachtrag aufgenommen werden."
+  },
+  {
+   "q": "Sind Zeichnungen und Pastelle von Ophey gefragt?",
+   "a": "Ja, in einem eigenen Preisbereich. Ein Pastell brachte bei Van Ham 2024 12.000 €, die Farbkreidezeichnung „Monschau II“ bei Lempertz 2021 8.000 €. Kleine Kohlezeichnungen sind mit 600–800 € geschätzt."
+  }
+ ],
+ "methodik_extra": "Lempertz: Bei 23 der 25 Lose ließ sich die Losseite nicht abrufen. Ergebnis und untere Schätzung stammen dort aus dem Künstlerverzeichnis des Hauses (Ergebnisse mit Aufgeld), zurückgerechnet mit 25 % (Juni 2021), 26 % (2022 bis Dezember 2025) und 27 % (Dezember 2026), was jeweils runde Zuschläge ergibt. Die Daten stammen von den Katalogseiten der Auktionen 1178, 1257, 1269 und 1279, dem Katalog 1248, den Losseiten 1201/128 und 1212/134 sowie aus dem Auktionskalender (1303). Bei 18 Lempertz-Losen sind Technik und Maße nicht geprüft; sie zählen in den Kennzahlen als Gemälde mit, einige könnten Pastelle oder Zeichnungen sein. Technik und Maße von drei weiteren Lempertz-Losen (Bildnis Bernhardine Bornemann, „Monschau II“, „Landschaft mit Gehöft“) stammen aus Einträgen bei Drouot, die der beiden Lempertz-Lose von 2024 samt oberer Schätzung aus dem Katalog 1248. Van Ham nennt den Aufgeldsatz auf der Losseite (29 % im Juni 2021, danach 32 %). Wo die Losseite kein Datum zeigt, stammt es von veryimportantlot.com; für Los 57 vom 16.06.2021 gilt das Datum von Los 58 derselben Auktion. Nicht aufgenommen, weil Datum oder Ergebnis nicht prüfbar waren: drei Zeichnungen bei Van Ham („Stadtansicht“, „Erftmündung“, „Benrather Schloß“), Van Ham „Rheinbrücke mit Kölner Dom“ (Farbstift, Online-Auktion November 2025, Ergebnis nur bei veryimportantlot.com), Van Ham „Landschaft“ (Kohle und Farbkreide, ohne Ergebnis) sowie ältere Van-Ham-Lose mit 29 % Aufgeld ohne Datum („Pappeln in der Sonne“, „Blumenstillleben“, „Kirche über roten Dächern“).",
+ "quellen": [
+  {
+   "t": "Lempertz, Künstlerverzeichnis Walter Ophey (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/ophey-walter.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1201, Los 128 „Bachlauf am Abend“ (2.6.2022)",
+   "u": "https://www.lempertz.com/de/kataloge/lot/1201-1/128-walter-ophey.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1212, Los 134 „Straße in Zons“ (3.12.2022)",
+   "u": "https://www.lempertz.com/en/catalogues/lot/1212-1/134-walter-ophey.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1248 Moderne Kunst Day Sale (5.6.2024, PDF)",
+   "u": "https://lempertz.com/lempertz_api/images/Kat_1248_MK_Day_Juni_2024_DS.pdf"
+  },
+  {
+   "t": "Lempertz, Auktion 1178 Day Sale (18.6.2021)",
+   "u": "https://www.lempertz.com/en/catalogues/detail/1178-1-modern-contemporary-art-day-sale.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1257 Modern Art Day Sale (30.11.2024)",
+   "u": "https://www.lempertz.com/en/catalogues/detail/1257-1-modern-art-day-sale.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1269 Day Sale Moderne Kunst (31.5.2025)",
+   "u": "https://www.lempertz.com/de/kataloge/detail/1269-1-day-sale-moderne-kunst.html"
+  },
+  {
+   "t": "Lempertz, Auktion 1279 Moderne Kunst (5.12.2025)",
+   "u": "https://www.lempertz.com/de/kataloge/detail/1279-1-moderne-kunst.html"
+  },
+  {
+   "t": "Lempertz, Auktionen und Termine (1303 Day Sale Moderne Kunst, 5.12.2026)",
+   "u": "https://www.lempertz.com/en/auctions.html"
+  },
+  {
+   "t": "Drouot, Lempertz Los 184 „Portrait Bernhardine Bornemann“",
+   "u": "https://gazette-drouot.com/en/lots/15164159-walter-ophey------portrait---"
+  },
+  {
+   "t": "Drouot, „Monschau II“ (Farbkreide auf Pergamin)",
+   "u": "https://www.gazette-drouot.com/en/lots/15164161-walter-ophey"
+  },
+  {
+   "t": "Drouot, „Landschaft mit Gehöft“ (Öl auf Leinwand)",
+   "u": "https://drouot.com/en/l/18153368-walter-opheywalter-ophey-lands"
+  },
+  {
+   "t": "Van Ham, Künstlerseite: „Ohne Titel“, Auktion 525 (27.11.2024)",
+   "u": "https://www.van-ham.com/en/artist/walter-ophey/ohne-titel-1002873.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1174 Los 7 „Niederkassel bei Regen“ (20.4.2023)",
+   "u": "https://veryimportantlot.com/en/lot/view/walter-ophey-938350"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham Los 58 „Untitled (Heath Landscape)“ (16.6.2021)",
+   "u": "https://veryimportantlot.com/en/lot/view/untitled-heath-landscape-554907"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A533 Los 202 „Dachauer Moos“ (5.6.2025)",
+   "u": "https://veryimportantlot.com/en/lot/view/walter-ophey-dachauer-mooswalter-ophey-dachauer-1436041"
+  },
+  {
+   "t": "Wikipedia: Walter Ophey",
+   "u": "https://de.wikipedia.org/wiki/Walter_Ophey"
+  },
+  {
+   "t": "Ketterer Kunst, Biografie Walter Ophey",
+   "u": "https://kettererkunst.com/bio/walter-ophey-1882.php"
+  },
+  {
+   "t": "Städel Museum, Sammlung: Walter Ophey",
+   "u": "https://sammlung.staedelmuseum.de/en/person/ophey-walter"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2021-06-16",
+   "sale": "Moderne Kunst, Juni 2021",
+   "lot": "57",
+   "title": "Ohne Titel (Bauernhaus)",
+   "year": "um 1905–07",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65.5,
+   "w": 47,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 15000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled-farmhouse--id-33366-item.html",
+   "note": "Losseite: 19.350 € inkl. 29 % Aufgeld ÷ 1,29 = 15.000 €; signiert unten links „WOphey“ (ligiert); Privatsammlung Eupen; Aufnahme in das Werkverzeichnis von Dr. Stefan Kraus angekündigt. Datum wie Los 58 derselben Auktion (veryimportantlot.com, Lot 58: 16.06.2021)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-06-16",
+   "sale": "Moderne Kunst, Juni 2021",
+   "lot": "58",
+   "title": "Ohne Titel (Heidelandschaft)",
+   "year": "um 1905–06",
+   "tech": "Öl auf Leinwand, auf Karton aufgezogen",
+   "medium": "lw",
+   "h": 40,
+   "w": 61,
+   "lo": 3000,
+   "hi": 5000,
+   "hammer": 20000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled-heath-landscape--id-33367-item.html",
+   "note": "Losseite: 25.800 € inkl. 29 % Aufgeld ÷ 1,29 = 20.000 €; Schätzung 3.000–5.000 €; Privatsammlung Eupen; Aufnahme in das Werkverzeichnis Kraus angekündigt. Datum laut veryimportantlot.com (ID 554907): 16.06.2021."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne/Zeitgenössische Kunst – Day Sale",
+   "lot": "182",
+   "title": "Bach im Vorfrühling",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 12000,
+   "hammer": 26000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 32.500 € inkl. Aufgeld ÷ 1,25 = 26.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1178. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1178-1/182-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne/Zeitgenössische Kunst – Day Sale",
+   "lot": "184",
+   "title": "Portrait Bernhardine Bornemann",
+   "year": "um 1909",
+   "tech": "Öl auf Leinwand, aufgezogen",
+   "medium": "lw",
+   "h": 75,
+   "w": 75.5,
+   "lo": 20000,
+   "hammer": 36000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 45.000 € inkl. Aufgeld ÷ 1,25 = 36.000 €; Schätzung laut Verzeichnis. Technik, Maße und Kraus G 231 laut Drouot-Eintrag zu Los 184 (gazette-drouot.com); Bildnis der späteren Ehefrau des Künstlers.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1178-1/184-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne/Zeitgenössische Kunst – Day Sale",
+   "lot": "185",
+   "title": "Landschaft mit untergehender Sonne. Baumgruppe",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 4000,
+   "hammer": 6500,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 8.125 € inkl. Aufgeld ÷ 1,25 = 6.500 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1178. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1178-1/185-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne/Zeitgenössische Kunst – Day Sale",
+   "lot": "186",
+   "title": "Monschau II",
+   "year": "um 1921",
+   "tech": "Farbkreidezeichnung auf Pergamin",
+   "medium": "papier",
+   "h": 44.5,
+   "w": 55.5,
+   "lo": 4000,
+   "hammer": 8000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 10.000 € inkl. Aufgeld ÷ 1,25 = 8.000 €; Schätzung laut Verzeichnis. Technik und Maße laut Drouot-Eintrag „Monschau II“ (gazette-drouot.com); Echtheit von Stefan Kraus bestätigt.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1178-1/186-walter-ophey.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern, Post War & Contemporary",
+   "lot": "101",
+   "title": "Niederkassel bei Regen",
+   "year": "1905",
+   "tech": "Öl auf Leinwand, auf Holz aufgezogen",
+   "medium": "lw",
+   "h": 35,
+   "w": 54,
+   "lo": 8000,
+   "hi": 12000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/walter-ophey-768529",
+   "note": "Laut veryimportantlot.com (Van Ham A483, Lot 101, 01.06.2022) nur mit Startpreis 8.000 € gelistet, kein Ergebnis; dasselbe Bild kam im September 2022 und im April 2023 erneut zum Aufruf."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-06-02",
+   "sale": "1201 Moderne Kunst – Day Sale",
+   "lot": "127",
+   "title": "Badersee",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 4000,
+   "hammer": 7500,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 9.450 € inkl. Aufgeld ÷ 1,26 = 7.500 €; Schätzung laut Verzeichnis. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1201-1/127-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-06-02",
+   "sale": "1201 Moderne Kunst – Day Sale",
+   "lot": "128",
+   "title": "Bachlauf am Abend",
+   "year": "1903",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 46.5,
+   "w": 35.5,
+   "hi": 9000,
+   "lo": 7000,
+   "hammer": 6500,
+   "status": "v",
+   "note": "Ergebnis laut Losseite: 8.190 € inkl. Aufgeld ÷ 1,26 = 6.500 €. Signiert und datiert „WOphey 1903.“; nicht bei Kraus, von Stefan Kraus bestätigt und zur Aufnahme in das Werkverzeichnis vorgesehen.",
+   "url": "https://www.lempertz.com/de/kataloge/lot/1201-1/128-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-06-02",
+   "sale": "1201 Moderne Kunst – Day Sale",
+   "lot": "129",
+   "title": "Landschaft mit Gehöft",
+   "year": "um 1905/06",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65.3,
+   "w": 46.5,
+   "lo": 10000,
+   "hammer": 7500,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 9.450 € inkl. Aufgeld ÷ 1,26 = 7.500 €; Schätzung laut Verzeichnis. Technik und Maße laut Drouot-Eintrag „Landschaft mit Gehöft“ (drouot.com); nicht bei Kraus.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1201-1/129-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-06-02",
+   "sale": "1201 Moderne Kunst – Day Sale",
+   "lot": "130",
+   "title": "Frauen auf dem Felde",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 3000,
+   "hammer": 2250,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 2.835 € inkl. Aufgeld ÷ 1,26 = 2.250 €; Schätzung laut Verzeichnis. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1201-1/130-walter-ophey.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-09-07",
+   "sale": "A1144 Modern Art (online)",
+   "lot": "86",
+   "title": "Niederkassel bei Regen",
+   "year": "1905",
+   "tech": "Öl auf Leinwand, auf Holz aufgezogen",
+   "medium": "lw",
+   "h": 35,
+   "w": 54,
+   "lo": 4000,
+   "hi": 6000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/de/lot/view/walter-ophey-812007",
+   "note": "Laut veryimportantlot.com (Van Ham A1144, Los 86, 07.09.2022) nur mit Startpreis 4.000 € gelistet, kein Ergebnis."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-30",
+   "sale": "491 Modern, Post War & Contemporary",
+   "lot": "45",
+   "title": "Ohne Titel",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 61,
+   "w": 41,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 12000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled--id-49752-item.html",
+   "note": "Losseite: 15.840 € inkl. 32 % Aufgeld ÷ 1,32 = 12.000 €; signiert unten links „W. OPHEY“; Privatsammlung Nordrhein-Westfalen. Datum laut veryimportantlot.com (ID 849746)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-30",
+   "sale": "491 Modern, Post War & Contemporary",
+   "lot": "46",
+   "title": "Ohne Titel",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 70.5,
+   "w": 70.5,
+   "lo": 15000,
+   "hi": 20000,
+   "hammer": 24000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled--id-49753-item.html",
+   "note": "Losseite: 31.680 € inkl. 32 % Aufgeld ÷ 1,32 = 24.000 €; signiert unten rechts „WOphey“ (ligiert), auf dem Keilrahmen Nummer 2984. Datum laut veryimportantlot.com (ID 849747)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Moderne Kunst",
+   "lot": "134",
+   "title": "Straße in Zons",
+   "year": "um 1908",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 45.5,
+   "w": 55.2,
+   "hi": 20000,
+   "lo": 15000,
+   "hammer": 19000,
+   "status": "v",
+   "note": "Ergebnis laut Losseite: 23.940 € inkl. Aufgeld ÷ 1,26 = 19.000 €. Kraus G 173; signiert „WOphey“; Provenienz Galerie Remmert und Barth, Düsseldorf.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1212-1/134-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Moderne Kunst",
+   "lot": "135",
+   "title": "Häuser in den Bergen",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 4000,
+   "hammer": 4300,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 5.418 € inkl. Aufgeld ÷ 1,26 = 4.300 €; Schätzung laut Verzeichnis. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1212-1/135-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Moderne Kunst",
+   "lot": "136",
+   "title": "Flusslandschaft",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 3000,
+   "hammer": 4800,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 6.048 € inkl. Aufgeld ÷ 1,26 = 4.800 €; Schätzung laut Verzeichnis. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1212-1/136-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Moderne Kunst",
+   "lot": "137",
+   "title": "Im Hofgarten",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 12000,
+   "hammer": 36000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 45.360 € inkl. Aufgeld ÷ 1,26 = 36.000 €; Schätzung laut Verzeichnis. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1212-1/137-walter-ophey.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-04-20",
+   "sale": "A1174 Modern Art (online)",
+   "lot": "7",
+   "title": "Niederkassel bei Regen",
+   "year": "1905",
+   "tech": "Öl auf Leinwand, auf Holz aufgezogen",
+   "medium": "lw",
+   "h": 35,
+   "w": 54,
+   "lo": 3000,
+   "hi": 5000,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-niederkassel-bei-regen--id-54506-item.html",
+   "note": "Losseite: 3.960 € inkl. 32 % Aufgeld ÷ 1,32 = 3.000 €; Nachlassstempel „WOphey“, rückseitig von Frau W. Ophey bezeichnet „Oy177 WOphey Nachlass Niederkassel bei Regen 1905“; Kraus G 45. Datum laut veryimportantlot.com (ID 938350, A1174)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-06-05",
+   "sale": "1248 Day Sale – Moderne Kunst",
+   "lot": "116",
+   "title": "Erftlandschaft",
+   "year": "um 1906",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 78.7,
+   "w": 62.2,
+   "hi": 15000,
+   "lo": 10000,
+   "hammer": 8500,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 10.710 € inkl. Aufgeld ÷ 1,26 = 8.500 €. Technik, Maße, Kraus G 76 und Schätzung laut Katalog 1248 (PDF); Keilrahmen viermal mit Stempel „WOphey Nachlass“.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1248-1/116-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-06-05",
+   "sale": "1248 Day Sale – Moderne Kunst",
+   "lot": "117",
+   "title": "Weiße Häuser",
+   "year": "1904",
+   "tech": "Öl auf Leinwand, auf Karton aufgezogen",
+   "medium": "lw",
+   "h": 28.4,
+   "w": 40,
+   "hi": 15000,
+   "lo": 12000,
+   "hammer": 10000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 12.600 € inkl. Aufgeld ÷ 1,26 = 10.000 €. Technik, Maße und Schätzung laut Katalog 1248 (PDF); Kraus G 39 („Verbleib unbekannt“); ehemals Kunstmuseum Düsseldorf, Nr. „OY 154“.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1248-1/117-walter-ophey.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-05",
+   "sale": "A517 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "104",
+   "title": "Am Abend bei Eupen",
+   "year": "1905",
+   "tech": "Öl auf Faserplatte",
+   "medium": "karton",
+   "h": 39,
+   "w": 39,
+   "lo": 8000,
+   "hi": 12000,
+   "hammer": 9000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-am-abend-bei-eupen--id-66787-item.html",
+   "note": "Losseite: 11.880 € inkl. 32 % Aufgeld ÷ 1,32 = 9.000 €; datiert und signiert unten links „1905 WOPHEY“, rückseitig „141 Am Abend“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-05",
+   "sale": "A517 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "157",
+   "title": "Ohne Titel",
+   "tech": "Pastell auf Pergamentpapier",
+   "medium": "papier",
+   "h": 33,
+   "w": 42.5,
+   "lo": 4000,
+   "hi": 6000,
+   "hammer": 12000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled--id-66840-item.html",
+   "note": "Losseite: 15.840 € inkl. 32 % Aufgeld ÷ 1,32 = 12.000 €; signiert unten rechts „WOPHEY“; Privatsammlung NRW, direkt vom Künstler."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-05",
+   "sale": "A517 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "192",
+   "title": "Stillleben mit drei Vasen",
+   "year": "1918/19",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 76,
+   "w": 76,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 5000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-stillleben-mit-drei-vasen--id-66874-item.html",
+   "note": "Losseite: 6.600 € inkl. 32 % Aufgeld ÷ 1,32 = 5.000 €; Kraus G 436; im Nachlassverzeichnis von 1954 unter Nr. 140."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-27",
+   "sale": "A525 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "104",
+   "title": "Elegie",
+   "year": "um 1907",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50.5,
+   "w": 61,
+   "lo": 18000,
+   "hi": 24000,
+   "status": "n",
+   "url": "https://auction.van-ham.com/en/walter-ophey-elegie--id-70882-item.html",
+   "note": "Losseite ohne Ergebnis und ohne Vermerk „verkauft“; Kraus G 138; Nachlassnummer 265."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-27",
+   "sale": "A525 Modern, Post War & Contemporary – Evening Sale",
+   "lot": "105",
+   "title": "Ohne Titel",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 75.5,
+   "w": 75.5,
+   "lo": 18000,
+   "hi": 24000,
+   "hammer": 18000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-untitled--id-70883-item.html",
+   "note": "Losseite: 23.760 € inkl. 32 % Aufgeld ÷ 1,32 = 18.000 €; nur Nachlassstempel auf dem Keilrahmen; Datum und Auktion 525 laut van-ham.com (Künstlerseite)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-11-30",
+   "sale": "1257 Day Sale – Moderne Kunst",
+   "lot": "149",
+   "title": "Badersee I bei Garmisch",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 4000,
+   "hammer": 3000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 3.780 € inkl. Aufgeld ÷ 1,26 = 3.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1257. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1257-1/149-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-11-30",
+   "sale": "1257 Day Sale – Moderne Kunst",
+   "lot": "150",
+   "title": "Landschaftsskizze",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 4000,
+   "hammer": 3600,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 4.536 € inkl. Aufgeld ÷ 1,26 = 3.600 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1257. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1257-1/150-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-11-30",
+   "sale": "1257 Day Sale – Moderne Kunst",
+   "lot": "151",
+   "title": "Mond im blauen Wald",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 5000,
+   "hammer": 6000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 7.560 € inkl. Aufgeld ÷ 1,26 = 6.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1257. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1257-1/151-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-11-30",
+   "sale": "1257 Day Sale – Moderne Kunst",
+   "lot": "152",
+   "title": "Kirche mit Mondsichel",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 18000,
+   "hammer": 26000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 32.760 € inkl. Aufgeld ÷ 1,26 = 26.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1257. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1257-1/152-walter-ophey.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-04-03",
+   "sale": "A1254 Modern Art (online)",
+   "lot": "40",
+   "title": "Landschaft",
+   "tech": "Kohlestift auf Pergament",
+   "medium": "papier",
+   "h": 22.5,
+   "w": 29,
+   "lo": 600,
+   "hi": 800,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/walter-ophey-landschaft--id-74720-item.html",
+   "note": "Losseite: „Unsold“; monogrammiert „WO“. Datum laut veryimportantlot.com (ID 1400316, A1254)."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-05-31",
+   "sale": "1269 Day Sale – Moderne Kunst",
+   "lot": "127",
+   "title": "Landschaft mit Mond",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 12000,
+   "hammer": 15000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 18.900 € inkl. Aufgeld ÷ 1,26 = 15.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1269. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1269-1/127-walter-ophey-1.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-05-31",
+   "sale": "1269 Day Sale – Moderne Kunst",
+   "lot": "129",
+   "title": "Sonnenflecken im Tannenwald",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 6000,
+   "hammer": 5500,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 6.930 € inkl. Aufgeld ÷ 1,26 = 5.500 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1269. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1269-1/129-walter-ophey-1.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-05-31",
+   "sale": "1269 Day Sale – Moderne Kunst",
+   "lot": "130",
+   "title": "Pappeln im Winter",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 18000,
+   "hammer": 32000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 40.320 € inkl. Aufgeld ÷ 1,26 = 32.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1269. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1269-1/130-walter-ophey-1.html"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-05",
+   "sale": "533 Modern, Post War & Contemporary",
+   "lot": "202",
+   "title": "Dachauer Moos",
+   "year": "um 1907",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 56.5,
+   "w": 64,
+   "lo": 18000,
+   "hi": 24000,
+   "hammer": 28000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-dachauer-moos--id-76703-item.html",
+   "note": "Losseite: 36.960 € inkl. 32 % Aufgeld ÷ 1,32 = 28.000 €; Kraus G 137; rückseitig zwei Stempel. Datum laut veryimportantlot.com (ID 1436041, A533)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-05",
+   "sale": "533 Modern, Post War & Contemporary",
+   "lot": "203",
+   "title": "Aufgehender Mond",
+   "year": "1905",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50.5,
+   "w": 61,
+   "lo": 12000,
+   "hi": 18000,
+   "status": "n",
+   "url": "https://auction.van-ham.com/en/walter-ophey-aufgehender-mond--id-76704-item.html",
+   "note": "Losseite ohne Ergebnis (Aufrufzeit 05.06.2025); Kraus G 67; Nachlassnummer 557."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-06-05",
+   "sale": "533 Modern, Post War & Contemporary",
+   "lot": "204",
+   "title": "Schlossgarten",
+   "year": "1906",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 48,
+   "w": 63.4,
+   "lo": 6000,
+   "hi": 8000,
+   "hammer": 6000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/walter-ophey-schlossgarten--id-76705-item.html",
+   "note": "Losseite: 7.920 € inkl. 32 % Aufgeld ÷ 1,32 = 6.000 €; signiert und datiert „WOPHEY 06“; Aufnahme in das Werkverzeichnis Kraus angekündigt."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-12-05",
+   "sale": "1279 Moderne Kunst",
+   "lot": "126",
+   "title": "Weiden am Fluss",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 15000,
+   "hammer": 12000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 15.120 € inkl. Aufgeld ÷ 1,26 = 12.000 €; Schätzung laut Verzeichnis. Datum laut Katalogseite 1279. Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1279-1/126-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-12-05",
+   "sale": "1303 Day Sale – Moderne Kunst",
+   "lot": "114",
+   "title": "Landschaft bei Eupen",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 12000,
+   "hammer": 12000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 15.240 € inkl. Aufgeld ÷ 1,27 = 12.000 €; Schätzung laut Verzeichnis. Datum laut Lempertz-Auktionskalender (5.12.2026). Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1303-1/114-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-12-05",
+   "sale": "1303 Day Sale – Moderne Kunst",
+   "lot": "115",
+   "title": "Weiße Wolke",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 18000,
+   "status": "n",
+   "note": "Im Lempertz-Künstlerverzeichnis ohne Ergebnis (Stand 5.12.2026). Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1303-1/115-walter-ophey.html"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2026-12-05",
+   "sale": "1303 Day Sale – Moderne Kunst",
+   "lot": "118",
+   "title": "Wäsche auf der Leine vor Häusern",
+   "tech": "Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 15000,
+   "hammer": 15000,
+   "status": "v",
+   "note": "Ergebnis laut Lempertz-Künstlerverzeichnis: 19.050 € inkl. Aufgeld ÷ 1,27 = 15.000 €; Schätzung laut Verzeichnis. Datum laut Lempertz-Auktionskalender (5.12.2026). Losseite nicht abrufbar: Technik und Maße nicht geprüft.",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1303-1/118-walter-ophey.html"
+  }
+ ]
+}
