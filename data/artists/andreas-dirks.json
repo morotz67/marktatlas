@@ -1,0 +1,477 @@
+{
+ "slug": "andreas-dirks",
+ "name": "Andreas Dirks",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-08",
+ "birth": {
+  "date": "1865-06-16",
+  "place": "Tinnum auf Sylt",
+  "text": "16. Juni 1865 Tinnum auf Sylt"
+ },
+ "death": {
+  "date": "1922-06-24",
+  "place": "Düsseldorf",
+  "text": "24. Juni 1922 Düsseldorf"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Andreas_Dirks",
+  "https://www.wikidata.org/wiki/Q19967674",
+  "https://d-nb.info/gnd/1260105741"
+ ],
+ "sort_name": "Dirks",
+ "split_year": 2024,
+ "ort": "Düsseldorf",
+ "list_line": "Nordsee-Marinen, Düsseldorf und Sylt · belegte Zuschläge {min_all} bis rund {max_hammer} €",
+ "lead": "Marinemaler aus Tinnum auf Sylt. Er lebte ab den 1890er Jahren in Düsseldorf und malte jeden Sommer in seinem Atelier auf Sylt: Fischerboote und Segler auf der Nordsee, Häfen und Watt, dazu holländische Motive. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie angeboten werden, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Zuerst in Hamburg, dann Kunstakademie Düsseldorf (Mitte der 1880er Jahre, laut Stockholms Auktionsverk bei Eugen Dücker); 1887–1893 Kunstschule Weimar bei Leopold von Kalckreuth und Theodor Hagen"
+  ],
+  [
+   "Wirkungsorte",
+   "Düsseldorf ab 1893 oder 1895 (die Quellen weichen ab); jedes Jahr Atelier auf Sylt"
+  ],
+  [
+   "Hauptmotive",
+   "Fischerboote und Segler auf der Nordsee, kleine Häfen, Watt und Halligen, Sylt; holländische Städte und Häfen wie Dordrecht"
+  ],
+  [
+   "Ehrungen",
+   "Mitglied im Künstlerverein Malkasten, Professorentitel 1916"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines bekannt"
+  ]
+ ],
+ "marktwert": "belegte Zuschläge {min_all} bis rund {max_hammer} €, Median {med_all} € (nur {n_sold} Verkäufe)",
+ "absatzmarkt": "Rheinland und Ruhrgebiet; belegte Zuschläge auch bei Mehlis in Plauen",
+ "headline": "Wenige belegte Verkäufe: {n_sold} Zuschläge seit 2022, von {min_all} bis rund {max_hammer} €",
+ "kurz": "Dirks wird oft angeboten, meist von kleineren Häusern im Rheinland und im Ruhrgebiet, die ihre Ergebnisse selten veröffentlichen. Belegt sind {n_lots} Lose von {period} bei {n_houses} Häusern, {n_sold} davon mit Zuschlag: {min_all} bis rund {max_hammer} €, im Median {med_all} €. Ein Los blieb unverkauft, bei fünf ist kein Ergebnis veröffentlicht. Große Formate bringen nicht automatisch mehr: Das größte Bild, „Wintertag in Dordrecht“ (113 × 147 cm), ging 2024 bei Van Ham für 300 € weg.",
+ "figs": [
+  [
+   "rund {max_hammer} €",
+   "höchster belegter Zuschlag (aus dem Preis mit Aufgeld zurückgerechnet): „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median der {n_sold} belegten Zuschläge, {period}"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit belegtem Zuschlag; eines unverkauft, fünf ohne veröffentlichtes Ergebnis"
+  ],
+  [
+   "300 €",
+   "Zuschlag für das größte Bild, „Wintertag in Dordrecht“ (113 × 147 cm), Van Ham 2024"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Die Zahlen sind zu wenige für feste Regeln. Die vier belegten Zuschläge seit 2022 liegen zwischen {min_all} und rund {max_hammer} €. Am meisten brachte „{max_title}“ ({max_size}) im Februar 2022 bei Wettmann in Mülheim an der Ruhr: 1.600 € mit Aufgeld, zurückgerechnet rund {max_hammer} € Zuschlag. Bei Mehlis in Plauen kamen „Schiffe auf bewegter See“ (um 1910, rund 40 × 60 cm) für 1.000 € und „Segelboot im Wind“ (um 1910, 77,5 × 95,5 cm) für 800 € unter den Hammer.",
+   "Das Format erklärt die Preise nicht. „Wintertag in Dordrecht“, mit 113 × 147 cm das größte belegte Bild, ging im Januar 2024 bei Van Ham an der unteren Schätzung für 300 € weg; laut Zustandsbericht ist die Malfläche unten in der Mitte retuschiert. Ein Bild mit gleichem Titel und gleichen Maßen stand laut Invaluable im Februar 2021 bei Van Ham mit 1.600 bis 2.000 € Schätzung im Katalog.",
+   "Zwei Bilder kamen kurz nacheinander erneut zur Auktion. „Segelboot im Wind“ blieb bei Mehlis im Februar 2023 mit 900 € Limit ohne Zuschlag und ging im Mai 2023 mit 630 € Limit für 800 € weg. Zwei Bilder bei Stahl in Hamburg (September 2024) und eines bei Leo Spik in Berlin (Dezember 2024) erscheinen in keiner Ergebnisliste."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 % laut Losseite, bei Wettmann im Februar 2022 laut Auktionsseite 30 % inklusive Mehrwertsteuer. Mehlis veröffentlicht den Zuschlag selbst. Das Wettmann-Ergebnis von 1.600 € mit Aufgeld ergibt mit 30 % keine runde Zahl; der Zuschlag von rund {max_hammer} € ist deshalb geschätzt.",
+  "spitzen": "Vor 2021 lagen die Ergebnisse in ähnlicher Höhe. Bei Stahl in Hamburg brachten drei Leinwandbilder (63 × 76,5 bis 100 × 126 cm) 2019 und 2020 zwischen 1.200 und 2.500 € mit Aufgeld, am meisten „Schiffe auf See“ (80,5 × 119,5 cm) im Februar 2020. Ein höheres Ergebnis ließ sich nicht belegen."
+ },
+ "euro_ok": [
+  "1.600",
+  "2.000",
+  "630",
+  "900",
+  "2.500"
+ ],
+ "absatz": {
+  "text": [
+   "Dirks wird vor allem im Rheinland und im Ruhrgebiet angeboten. Laut Invaluable boten zwischen 2021 und 2024 unter anderem Hargesheimer, Peter Karbstein und Demessieur in Düsseldorf, Plückbaum in Bonn und Van Ham in Köln Bilder von ihm an; 2025 waren es laut appraisily Wettmann, Hargesheimer, Demessieur und Schloss Ahlden. Für diese Lose ließ sich kein Ergebnis mit Losseite belegen; die Preisportale, die einzelne Preise nennen, waren nicht abrufbar.",
+   "Belegte Zuschläge gibt es von {house1} in Plauen (zwei Verkäufe, ein Los ohne Zuschlag), Wettmann in Mülheim an der Ruhr und Van Ham in Köln. Bei Stahl, Leo Spik, Plückbaum und einem zweiten Wettmann-Los ist kein Ergebnis veröffentlicht."
+  ],
+  "liquiditaet": "Gering, soweit sichtbar. Von den {n_lots} belegten Losen erhielten {n_sold} einen Zuschlag; eines blieb unverkauft, bei fünf ist kein Ergebnis veröffentlicht. Weil so wenige Ergebnisse vorliegen, sind alle Kennzahlen hier nur Anhaltspunkte."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "In allen Losen mit zitierter Signatur steht nur der Nachname „Dirks“, meist unten rechts, manchmal unten links; Mehlis beschreibt eine Signatur als „unscheinbar“. Vorname, Ort und Jahr fehlen in der Regel, Datierungen wie „um 1910“ stammen von den Auktionshäusern."
+   ],
+   [
+    "Nachgezogene Signaturen",
+    "Hargesheimer beschrieb 2019 bei „Schiffe vor der Hallig“ die Signatur „DIRKS“ als wohl nachgezogen. Eine Signatur, die anders glänzt oder auf dem Craquelé liegt, gehört unter UV-Licht geprüft."
+   ],
+   [
+    "Kopien",
+    "Reproduktions-Händler im Internet führen eigene Künstlerseiten zu Dirks und bieten handgemalte Ölkopien nach Gemälden an, mit einem „Zertifikat“ für die Kopie. Ein solches Papier sagt nichts über ein Original."
+   ],
+   [
+    "Ähnliche Namen",
+    "Lose, die nur „Dirks“ nennen, sind nicht automatisch von Andreas Dirks. Der Niederländer Anton Dirckx (1878–1927) malte ebenfalls Fischerboote. Im Handel steht Andreas Dirks oft mit dem Geburtsjahr 1866 statt 1865."
+   ],
+   [
+    "Mehrfach angebotene Bilder",
+    "Mehrere Bilder kamen wiederholt zur Auktion, etwa „Wintertag in Dordrecht“ (laut Invaluable Van Ham 2021, dann 2024) und „Segelboot im Wind“ (Mehlis Februar und Mai 2023). Frühere Angebote lassen sich über Titel und Maße finden."
+   ]
+  ],
+  "preis_drueckt": "Verschmutzter oder vergilbter Firnis, Craquelure, Retuschen und Farbverluste, die in vielen Katalogtexten genannt werden; eine nachgezogene Signatur.",
+  "werkverzeichnis": "Für Andreas Dirks ist kein Werkverzeichnis bekannt, und es war kein Experte zu finden, der Gutachten ausstellt. Stahl nennt als Literatur das Allgemeine Künstlerlexikon (AKL) und Thieme-Becker.",
+  "provenienz": "Ein Bild bei Stockholms Auktionsverk Hamburg stammte aus einer Hamburger Privatsammlung, 1996 auf Sylt erworben. Zwei Bilder von Dirks, eines davon nur zugeschrieben, sind in den Unterlagen der Central Collecting Points Marburg und Wiesbaden (1945–1948) erfasst. Bei Bildern, die zwischen 1933 und 1945 den Besitzer wechselten, gehört die Herkunft geprüft."
+ },
+ "leben": {
+  "text": [
+   "Andreas Dirks wurde am 16. Juni 1865 in Tinnum auf Sylt geboren. So nennt es die Gemeinsame Normdatei; mehrere Auktionshäuser geben 1866 an, Mehlis den vollen Namen Andreas Carl Nicolaus Dirks. Er lernte zuerst in Hamburg und ging dann an die Kunstakademie Düsseldorf, laut Stockholms Auktionsverk zu Eugen Dücker. Von 1887 bis 1893 studierte er an der Kunstschule in Weimar bei Leopold von Kalckreuth und Theodor Hagen.",
+   "Danach ließ er sich in Düsseldorf nieder, laut Mehlis 1893, laut Stahl 1895. Er war Mitglied im Künstlerverein Malkasten, reiste viel und arbeitete jedes Jahr in einem eigenen Atelier auf Sylt. 1916 erhielt er den Professorentitel.",
+   "Er stellte unter anderem 1905 beim Deutschen Künstlerbund in Berlin aus, 1906 in Köln, 1907 in Mannheim und Düsseldorf und 1908 in der Kunsthalle Bremen. Andreas Dirks starb am 24. Juni 1922 in Düsseldorf."
+  ],
+  "museen": "Laut Auktionshaus Stahl in Sammlungen in Düsseldorf, Weimar, Kiel und Flensburg. Die städtischen Kunstsammlungen Düsseldorf führten 1936 eine „Marine“ von A. Dirks im Bestand (Stadtarchiv Düsseldorf).",
+  "timeline": [
+   [
+    "1865",
+    "geboren in Tinnum auf Sylt"
+   ],
+   [
+    "um 1885",
+    "Kunstakademie Düsseldorf"
+   ],
+   [
+    "1887",
+    "Kunstschule Weimar, bis 1893"
+   ],
+   [
+    "1893/95",
+    "Düsseldorf, Sommeratelier auf Sylt"
+   ],
+   [
+    "1905",
+    "Deutscher Künstlerbund, Berlin"
+   ],
+   [
+    "1916",
+    "Professorentitel"
+   ],
+   [
+    "1922",
+    "gestorben in Düsseldorf"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Fischerboote und Segler auf der Nordsee",
+   "d": "Das häufigste Motiv im Handel: Kutter und Segelboote auf bewegter See, oft in grauem Morgen- oder Abendlicht.",
+   "bsp": "Mehlis 2022: 1.000 €; Wettmann 2022: rund {max_hammer} €"
+  },
+  {
+   "t": "Häfen, Watt und Halligen",
+   "d": "Kleine Häfen, Boote im Watt, der Hafen von Munkmarsch auf Sylt, Schiffe vor den Halligen.",
+   "bsp": "Stahl, Leo Spik, Wettmann 2024/25: je ein Hafenbild ohne veröffentlichtes Ergebnis"
+  },
+  {
+   "t": "Holland",
+   "d": "Stadt- und Hafenansichten wie Dordrecht, teils im Winter und in großem Format.",
+   "bsp": "Van Ham 2024: 300 €"
+  },
+  {
+   "t": "Ölstudien und Papierarbeiten",
+   "d": "Im Handel selten. Kleine Ölstudien auf Karton tauchen vereinzelt auf; Aquarelle oder Zeichnungen waren für diese Seite nicht zu finden."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Andreas Dirks wert?",
+   "a": "Seit 2022 sind vier Zuschläge belegt, von {min_all} bis rund {max_hammer} €, im Median {med_all} €. Dazu kommt das Aufgeld des Hauses. Vor 2021 brachten große Bilder bei Stahl bis 2.500 € mit Aufgeld. Wegen der wenigen Ergebnisse ist das nur ein Anhaltspunkt."
+  },
+  {
+   "q": "Wo wird Dirks versteigert?",
+   "a": "Vor allem bei Häusern im Rheinland und im Ruhrgebiet, etwa in Düsseldorf, Bonn, Köln und Mülheim an der Ruhr, dazu bei Stahl in Hamburg und Leo Spik in Berlin. Belegte Zuschläge kamen von Mehlis in Plauen, Wettmann in Mülheim und Van Ham in Köln."
+  },
+  {
+   "q": "Woran erkenne ich ein Original?",
+   "a": "An der Signatur „Dirks“, meist unten rechts, manchmal unten links und unauffällig; Vorname, Ort und Jahr fehlen meist. Ein Werkverzeichnis gibt es nicht. Zu prüfen ist, ob die Signatur nachgezogen wurde und ob es sich um eine moderne, handgemalte Kopie handelt, wie sie online verkauft werden."
+  },
+  {
+   "q": "Wurde Andreas Dirks 1865 oder 1866 geboren?",
+   "a": "Die Gemeinsame Normdatei nennt den 16. Juni 1865, ebenso Stahl und Leo Spik. Van Ham, Mehlis, Plückbaum und Wettmann geben 1866 an. Gemeint ist in beiden Fällen der Maler aus Tinnum auf Sylt, der 1922 in Düsseldorf starb."
+  },
+  {
+   "q": "Bringt ein großes Format mehr?",
+   "a": "Nicht verlässlich. Das größte belegte Bild, „Wintertag in Dordrecht“ (113 × 147 cm), brachte 2024 bei Van Ham 300 €, ein Bild von rund 40 × 60 cm 2022 bei Mehlis 1.000 €. Zustand, Motiv und Haus spielen mit; für feste Regeln sind die Daten zu wenige."
+  }
+ ],
+ "methodik_extra": "Mehlis nennt den Zuschlag in seinen Ergebnislisten selbst („Zuschlag: 0,00 €“ ist hier als unverkauft gewertet). Van Ham veröffentlicht den Preis mit 32 % Aufgeld; der Zuschlag ist daraus zurückgerechnet und glatt. Wettmann nennt das „Erzielte Ergebnis“ mit Aufgeld (Februar 2022: 30 % inklusive Mehrwertsteuer); 1.600 € ÷ 1,30 ergibt keine runde Zahl, der Zuschlag ist daher als rund 1.230 € geschätzt. Tagesdaten der Mehrtagesauktionen bei Mehlis, Stahl und Plückbaum nach Invaluable, bei Van Ham nach veryimportantlot.com und Invaluable (die Van-Ham-Seite nennt den ersten Auktionstag). Fünf Lose ohne veröffentlichtes Ergebnis: Stahl zeigt unverkaufte Lose nicht, Leo Spik führt Los 39 nicht in seiner Ergebnisliste, Plückbaum und Wettmann (Mai 2025) zeigen kein Ergebnis. Nicht aufgenommen, weil Losseite oder Ergebnis nicht abrufbar oder nur über Preisportale belegt: Hargesheimer (September 2021 „Hafen von Munkmarsch auf Sylt“, März und September 2022, September 2025), Peter Karbstein (2021–2023), Demessieur (2023, 2025), Henry's (2021), Wettmann Dezember 2025 (Los 269), Schloss Ahlden Dezember 2025 (Lose 1756, 2306–2308), zwei weitere Plückbaum-Lose (Februar und Juni 2023), Stockholms Auktionsverk Hamburg („Fischer vor Sylt“, ohne Datum und Ergebnis). Lose vor Mai 2021 nur im Text. Nicht abrufbar: Invaluable- und veryimportantlot-Losseiten (bis auf eine), die Van-Ham-Künstlerseite, LotSearch, Arcadja, Wikipedia und die GND-Seite (Lebensdaten nach der Deutschen Digitalen Bibliothek, die die GND-Daten zeigt).",
+ "quellen": [
+  {
+   "t": "Wettmann, Los 58 „Fischerboote auf See“ (9.2.2022)",
+   "u": "https://wettmann.com/los/andreas-dirks-1866-sylt-1922-duesseldorf-fischerboote-auf-see/"
+  },
+  {
+   "t": "Wettmann, Alte Kunst-Auktion 2022 (Datum, Aufgeld)",
+   "u": "https://wettmann.com/auktion/alte-kunst-auktion-2022/"
+  },
+  {
+   "t": "Wettmann, Los 257 „Hafenszene“ (Mai 2025)",
+   "u": "https://wettmann.com/los/andreas-dirks-1866-sylt-1922-duesseldorf-84075/"
+  },
+  {
+   "t": "Mehlis, 105. Auktion, Gemälde, Ergebnisse Seite 5 (Los 4467)",
+   "u": "https://www.mehlis.eu/de/catalogs/10522/15/?page=5"
+  },
+  {
+   "t": "Mehlis, 109. Auktion, Gemälde, Ergebnisse Seite 8 (Los 4486)",
+   "u": "https://www.mehlis.eu/de/catalogs/10923/15/?page=8"
+  },
+  {
+   "t": "Mehlis, 110. Auktion, Gemälde, Ergebnisse Seite 14 (Los 4409)",
+   "u": "https://www.mehlis.eu/de/catalogs/11023/15/?page=14&sort=limit"
+  },
+  {
+   "t": "Mehlis, Auktionen und Termine",
+   "u": "https://www.mehlis.eu/de/catalogs/"
+  },
+  {
+   "t": "Van Ham, Los 1171 „Wintertag in Dordrecht“ (Januar 2024)",
+   "u": "https://auction.van-ham.com/en/andreas-dirks-wintertag-in-dordrecht--id-63143-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A512, Los 1171 (Datum, Zustand)",
+   "u": "https://veryimportantlot.com/en/lot/view/andreas-dirks-wintertag-in-dordrecht-1142043"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Andreas Dirks",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/1936-andreas-dirks"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 531 „Fischerboote“ (September 2024)",
+   "u": "https://auktionshaus-stahl.de/en/article/109565-andreas-dirks-fischerboote"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 532 „Small Harbour“ (September 2024)",
+   "u": "https://auktionshaus-stahl.de/en/article/109564-andreas-dirks-small-harbour"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 159 „Ships at Sea“ (22.2.2020, vor dem Zeitraum)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/98296-andreas-dirks-ships-at-sea"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 80 „Small Harbour“ (14.9.2019, vor dem Zeitraum)",
+   "u": "https://auktionshaus-stahl.de/en/article/96802-andreas-dirks-small-harbour"
+  },
+  {
+   "t": "Auktionshaus Stahl, Los 111 „Boote im Watt“ (13.4.2019, vor dem Zeitraum)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/95298-andreas-dirks-boote-im-watt"
+  },
+  {
+   "t": "Plückbaum, 353. Auktion, Los 1111 (lot-tissimo)",
+   "u": "https://www.lot-tissimo.com/de-de/auction-catalogues/plueckbaum/catalogue-id-auktio11-10026/lot-25f0c16f-600c-42b6-9d57-af8f00ceb515"
+  },
+  {
+   "t": "Leo Spik, Katalog 692 (lot-tissimo)",
+   "u": "https://www.lot-tissimo.com/de-de/auction-catalogues/leo-spik/catalogue-id-leo-sp10030"
+  },
+  {
+   "t": "Leo Spik, Ergebnisliste Auktion 692",
+   "u": "https://www.leo-spik.de/archiv/692/ergeb692.pdf"
+  },
+  {
+   "t": "Leo Spik, Archiv (Auktionstermine)",
+   "u": "https://www.leo-spik.de/archiv/archiv.html"
+  },
+  {
+   "t": "Invaluable, Andreas Dirks: Angebote 2021–2024",
+   "u": "https://www.invaluable.com/artist/dirks-andreas-gyizvwpy6e/sold-at-auction-prices/"
+  },
+  {
+   "t": "appraisily, Andreas Dirks: Lose 2019–2025",
+   "u": "https://appraisily.com/api/scraper-search/artists/andreas-dirks/llm.md"
+  },
+  {
+   "t": "veryimportantlot.com, Hargesheimer 2019 „Schiffe vor der Hallig“ (Signatur)",
+   "u": "https://veryimportantlot.com/en/lot/view/schiffe-vor-der-hallig-226284"
+  },
+  {
+   "t": "Auctionet, Stockholms Auktionsverk Hamburg: „Fischer vor Sylt“ (Biografie, Provenienz)",
+   "u": "https://auctionet.com/en/4221541-andreas-dirks-1865-1922-fishermen-off-sylt"
+  },
+  {
+   "t": "Deutsche Digitale Bibliothek: Andreas Dirks (GND 1260105741)",
+   "u": "https://www.deutsche-digitale-bibliothek.de/person/gnd/1260105741"
+  },
+  {
+   "t": "Database of Modern Exhibitions (Universität Wien): Andreas Dirks",
+   "u": "https://exhibitions.univie.ac.at/person/449"
+  },
+  {
+   "t": "Bildarchiv Foto Marburg (DDB): „Segelboote im Fischereihafen mit Häusergruppe“",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/PCUD4VMFDWSVU4XRHL22RWZPDCHRWZF4"
+  },
+  {
+   "t": "Bildarchiv Foto Marburg (DDB): „Marine“ (zugeschrieben)",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/UMAZO37U6VLXVMK5BD4LIJFMOWSHJ4VU"
+  },
+  {
+   "t": "Stadtarchiv Düsseldorf (DDB): Kunstsammlungen, „Marine“ von A. Dirks, 1936",
+   "u": "https://www.deutsche-digitale-bibliothek.de/item/HENR2XMOTUEOXHSZWWNQDG3YA5WU6WOB"
+  },
+  {
+   "t": "TopImpressionists: handgemalte Kopien nach Andreas Dirks",
+   "u": "https://topimpressionists.com/en/artists/atlas/andreas-dirks/"
+  },
+  {
+   "t": "1stdibs: Anton Dirckx (1878–1927), Fischerboote",
+   "u": "https://www.1stdibs.com/art/paintings/figurative-paintings/dirckx-anton-antonius-bernardus-dirckx-1878-1927-oil-fishing-boats-at-dawn/id-a_14864342"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Wettmann",
+   "date": "2022-02-09",
+   "sale": "Alte Kunst-Auktion 2022 (Timed Auction)",
+   "lot": "58",
+   "title": "Fischerboote auf See",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 107,
+   "hammer": 1230,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://wettmann.com/los/andreas-dirks-1866-sylt-1922-duesseldorf-fischerboote-auf-see/",
+   "note": "Losseite: „Limitpreis: € 1.000“, „Erzieltes Ergebnis: € 1.600 (inkl. Aufgeld)“; „signiert, reinigungsbedürftig“. Auktion laut Auktionsseite https://wettmann.com/auktion/alte-kunst-auktion-2022/ am 9. Februar 2022, 17 Uhr (Timed Auction, Nachverkauf bis 15.02.2022), „Das Aufgeld bei dieser Auktion beträgt 30% brutto inkl. MwSt.“ 1.600 ÷ 1,30 = 1.230,77 – keine runde Zahl; Zuschlag daher nur ungefähr bestimmbar (geschätzt, auf 10 € gerundet; möglicherweise im Nachverkauf zu einem Gesamtpreis verkauft)."
+  },
+  {
+   "house": "Mehlis",
+   "date": "2022-02-26",
+   "sale": "105. Auktion",
+   "lot": "4467",
+   "title": "Schiffe auf bewegter See",
+   "year": "um 1910",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 40,
+   "w": 60,
+   "hammer": 1000,
+   "status": "v",
+   "url": "https://www.mehlis.eu/de/catalogs/10522/15/?page=5",
+   "note": "Ergebnisliste des Hauses (Gemälde, Seite 5): „Limit: 20,00 €, Zuschlag: 1000,00 €“; Losseite https://www.mehlis.eu/de/catalogs/10522/item/4467/. „Öl auf Leinwand und Keilrahmen“, „Maße ca. 40 x 60 cm“, ungerahmt, „links unten unscheinbar signiert \"Dirks\"“, restaurierungsbedürftig. Auktion 24.–26.02.2022 laut https://www.mehlis.eu/de/catalogs/; Tag 26.02.2022 laut Invaluable-Künstlerseite."
+  },
+  {
+   "house": "Plückbaum",
+   "date": "2023-02-11",
+   "sale": "353. Kunst- und Antiquitäten-Auktion",
+   "lot": "1111",
+   "title": "Fischer auf weiter See",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 43,
+   "w": 59.5,
+   "status": "n",
+   "url": "https://www.lot-tissimo.com/de-de/auction-catalogues/plueckbaum/catalogue-id-auktio11-10026/lot-25f0c16f-600c-42b6-9d57-af8f00ceb515",
+   "note": "lot-tissimo (Katalog Plückbaum): Feld „Zuschlagspreis:“ leer, keine Schätzung. „signiert unten rechts Dirks“, „leicht vergilbt“. Auktion 10./11.02.2023; Los in der Abteilung vom Samstag, 11.02.2023 (Kunst des 19. & 20. Jahrhunderts), so auch Invaluable. Laut Invaluable bot Plückbaum am selben Tag zwei weitere Dirks-Bilder an („Fischer im ruhigen Gewässer“, „Fischer auf See“), ohne abrufbare Losseite."
+  },
+  {
+   "house": "Mehlis",
+   "date": "2023-02-25",
+   "sale": "109. Auktion",
+   "lot": "4486",
+   "title": "Segelboot im Wind",
+   "year": "um 1910",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 77.5,
+   "w": 95.5,
+   "status": "u",
+   "url": "https://www.mehlis.eu/de/catalogs/10923/15/?page=8",
+   "note": "Ergebnisliste des Hauses (Gemälde, Seite 8): „Limit: 900,00 €, Zuschlag: 0,00 €“ (kein Zuschlag, als unverkauft gewertet); Losseite https://www.mehlis.eu/de/catalogs/10923/item/4486/. Falzmaß ca. 77,5 × 95,5 cm, „unten signiert \"Dirks\"“, weiße moderne Leiste. Auktion 23.–25.02.2023; Tag 25.02.2023 laut Invaluable. Dasselbe Bild im Mai 2023 erneut (110. Auktion, Los 4409)."
+  },
+  {
+   "house": "Mehlis",
+   "date": "2023-05-27",
+   "sale": "110. Auktion",
+   "lot": "4409",
+   "title": "Segelboot im Wind",
+   "year": "um 1910",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 77.5,
+   "w": 95.5,
+   "hammer": 800,
+   "status": "v",
+   "url": "https://www.mehlis.eu/de/catalogs/11023/15/?page=14&sort=limit",
+   "note": "Ergebnisliste des Hauses: „Katalog-Nr.: 4409 Limit: 630,00 €, Zuschlag: 800,00 €“; Losseite https://www.mehlis.eu/de/catalogs/11023/item/4409/. Falzmaß ca. 77,5 × 95,5 cm, „unten signiert \"Dirks\"“, Craquelure. Auktion laut Mehlis „25. Mai 2022 bis 27. Mai 2023“ (Tippfehler, Vorbesichtigung Mai 2023); Tag 27.05.2023 laut Invaluable. Zweites Angebot nach dem unverkauften Los 4486 im Februar 2023."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-01-31",
+   "sale": "512 Art & Interior",
+   "lot": "1171",
+   "title": "Wintertag in Dordrecht",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 113,
+   "w": 147,
+   "lo": 300,
+   "hi": 500,
+   "hammer": 300,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/andreas-dirks-wintertag-in-dordrecht--id-63143-item.html",
+   "note": "Losseite: „Lot was sold“, „Result: (incl. premium) 396 €“, „32% buyer's premium on the hammer price“ → 396 ÷ 1,32 = 300 € (glatt). „Signed lower right: Dirks.“ Van-Ham-Seite nennt das Auktionsdatum 30.01.2024; veryimportantlot.com (A512 Art & Interior, 2. Tag) und Invaluable nennen den 31.01.2024. Zustand laut veryimportantlot.com: leicht verschmutzt, unten mittig retuschiert, Rahmen bestoßen."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts (Katalog 210)",
+   "lot": "531",
+   "title": "Fischerboote",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 50.5,
+   "w": 65,
+   "status": "n",
+   "url": "https://auktionshaus-stahl.de/en/article/109565-andreas-dirks-fischerboote",
+   "note": "Losseite: „Lot-No. 531“, „Oil/canvas.“, „Lo. le. sign. Dirks.“, kein Ergebnis, kein Startpreis angezeigt; nicht in der Ergebnisliste der Künstlerseite. Deutscher Titel aus der Adresse der Seite. Auktion 27./28.09.2024; Tag laut Invaluable 28.09.2024."
+  },
+  {
+   "house": "Stahl",
+   "date": "2024-09-28",
+   "sale": "365 Kunst des 20. und 21. Jahrhunderts (Katalog 210)",
+   "lot": "532",
+   "title": "Kleiner Hafen am Abend",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 72.5,
+   "w": 107.5,
+   "status": "n",
+   "url": "https://auktionshaus-stahl.de/en/article/109564-andreas-dirks-small-harbour",
+   "note": "Losseite: „Lot-No. 532“, englischer Titel „Small Harbour“, „Oil/canvas.“, „Lo. ri. sign. Dirks.“, „Small pigment losses.“; kein Ergebnis, kein Startpreis angezeigt; nicht in der Ergebnisliste der Künstlerseite. Deutscher Titel laut veryimportantlot.com und Bilddatei. Auktion 27./28.09.2024; Tag laut Invaluable 28.09.2024."
+  },
+  {
+   "house": "Leo Spik",
+   "date": "2024-12-05",
+   "sale": "692. Auktion",
+   "lot": "39",
+   "title": "Fischerboote im Hafen bei Ebbe",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65,
+   "w": 96.5,
+   "status": "n",
+   "url": "https://www.lot-tissimo.com/de-de/auction-catalogues/leo-spik/catalogue-id-leo-sp10030/lot-740fbf16-397b-47bd-8db4-b23000d81fad",
+   "note": "Katalog (lot-tissimo, https://www.lot-tissimo.com/de-de/auction-catalogues/leo-spik/catalogue-id-leo-sp10030): Lwd., 65 × 96,5 cm, „sign.“, Limit 900 €. Auktion 5.–7.12.2024, Lose 1–425 am 5.12. Die Ergebnisliste des Hauses (https://www.leo-spik.de/archiv/692/ergeb692.pdf, „Erzielte Preise (ohne Aufgeld)“) führt Los 39 nicht; vermutlich unverkauft, aber nicht ausdrücklich gemeldet."
+  },
+  {
+   "house": "Wettmann",
+   "date": "2025-05-24",
+   "sale": "Alte Kunst & Antiquitäten",
+   "lot": "257",
+   "title": "Hafenszene",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 65,
+   "w": 100,
+   "status": "n",
+   "url": "https://wettmann.com/los/andreas-dirks-1866-sylt-1922-duesseldorf-84075/",
+   "note": "Losseite: „LOS 257“, „Limitpreis: € 500“, „65 cm x 100 cm Leinwandmaß“, „signiert“, „craqueliert, reinigungsbedürftig“; kein „Erzieltes Ergebnis“. Datum 24.05.2025 laut appraisily/Invaluable; dieselbe Adress-Endung „84075“ tragen Wettmann-Lose von Gregor von Bochmann aus der Auktion vom 24.05.2025."
+  }
+ ]
+}
