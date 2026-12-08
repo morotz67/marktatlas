@@ -438,7 +438,8 @@
    "slug": "peter-herkenrath",
    "name": "Peter Herkenrath",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-08T09:32:46Z"
   },
   {
    "slug": "joseph-fassbender",
