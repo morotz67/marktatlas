@@ -1,0 +1,713 @@
+{
+ "slug": "karl-fred-dahmen",
+ "name": "Karl Fred Dahmen",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-09",
+ "birth": {
+  "date": "1917-11-04",
+  "place": "Stolberg",
+  "text": "4. November 1917 Stolberg (Rheinland)"
+ },
+ "death": {
+  "date": "1981-01-12",
+  "place": "Preinersdorf",
+  "text": "12. Januar 1981 Preinersdorf am Chiemsee"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Karl_Fred_Dahmen",
+  "https://www.wikidata.org/wiki/Q1731011"
+ ],
+ "sort_name": "Dahmen",
+ "split_year": 2024,
+ "ort": "Köln",
+ "list_line": "Informel aus Stolberg, später Objektkästen",
+ "lead": "Maler des Informel aus Stolberg bei Aachen, später bekannt für Materialbilder und Objektkästen. 1959 war er auf der documenta II vertreten, ab 1967 lehrte er als Professor in München. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Kunstgewerbeschule Aachen 1932–1933, danach Lehre als Gebrauchsgrafiker 1933–1936"
+  ],
+  [
+   "Wirkungsort",
+   "Stolberg bei Aachen; ab 1967 im Chiemgau, ab 1978 in Preinersdorf"
+  ],
+  [
+   "Werkphasen",
+   "Informel-Bilder mit Sand und anderen Materialien in den 1950er Jahren; ab Mitte der 1960er Jahre Materialbilder und Objektkästen; späte, helle Bilder wie die Furchenbilder"
+  ],
+  [
+   "Kreis",
+   "Mitgründer der Neuen Aachener Gruppe (1952), Mitglied der Gruppe 53, documenta II (1959)"
+  ],
+  [
+   "Lehre",
+   "Professor an der Akademie der Bildenden Künste München ab 1967; zu seinen Schülern zählt Günther Förg"
+  ],
+  [
+   "Werkverzeichnis",
+   "Thomas Weber: K. F. Dahmen – Werkverzeichnis, zwei Bände, Köln 2003"
+  ],
+  [
+   "Nachlass",
+   "seit 2013 bei Van Ham Art Estate, Köln"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; große Bilder der 1950er Jahre bis {max_hammer} €",
+ "absatzmarkt": "Köln (Van Ham, Lempertz)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, große Informel-Bilder bis {max_hammer} €",
+ "kurz": "Von {period} ließen sich {n_lots} Lose belegen, {n_house1} davon bei {house1} in Köln, das seit 2013 den Nachlass verwaltet. {n_sold} fanden einen Käufer. Die mittlere Hälfte der Gemälde-Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lag ein großes Bild von 1959 bei Ketterer mit rund {max_hammer} €, gefolgt vom „Objektkasten grün 3 Flaschen“ (1975) bei {house1} mit 22.000 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag (zurückgerechnet): „{max_title}“ (1959), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_house1} von {n_lots}",
+   "Losen bei {house1} in Köln, das den Nachlass verwaltet"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend ist die Werkphase. Die großen Bilder aus den 1950er Jahren bis Mitte der 1960er Jahre brachten die höchsten Zuschläge: rund 30.000 € für ein Bild von 1959 (135 × 110 cm) bei Ketterer im Dezember 2025, 16.000 € für „Composition Orange“ (1964) und je 10.000 € für „Hafenarchitektur“ (1955) und „Das Dorf“ (1953) bei Van Ham. Späte Bilder der 1970er Jahre wie „Blanchade“ (1978) und ein Furchenbild von 1979 lagen bei 3.500 bis 5.000 €.",
+   "Bei den Objektkästen zählt das Format. Der große „Objektkasten grün 3 Flaschen“ (1975, 206 × 130 cm) brachte 2023 bei Van Ham 22.000 €, ein kleiner Kasten, „Montage mit Naturobjekt II“ (1964, 38,5 × 35,5 cm), 1.200 €. Zwei weitere Kästen mit Schätzungen ab 3.000 € blieben ohne Zuschlag; der kleine Kasten war schon im November 2022 ohne Ergebnis angeboten worden.",
+   "Bei Van Ham, wo viele Lose in Online-Auktionen laufen, fiel der Zuschlag oft genau auf die untere Schätzung: bei 6 von 11 Zuschlägen. Lempertz verkaufte 2022 und 2023 drei Werke für 2.400 bis 5.600 €; Technik und Maße ließen sich dort nicht prüfen. Kleine Ölbilder auf Holz brachten bei Stahl in Hamburg 2023 rund 1.500 und 1.800 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 % (Differenzbesteuerung, laut Losseiten), bei Lempertz 26 % (2022 und 2023), bei Stahl 22 % plus Umsatzsteuer auf das Aufgeld. Ketterer nennt nur Preise mit Aufgeld; der Zuschlag von 2025 ist mit 29 % zurückgerechnet und deshalb als ungefähr markiert. Bei Van Ham kommt laut Losseiten die Folgerechtsabgabe hinzu."
+ },
+ "euro_ok": [
+  "38.700"
+ ],
+ "absatz": {
+  "text": [
+   "Dahmen wird vor allem in Köln gehandelt. Von {n_lots} belegten Losen kamen {n_house1} bei {house1} zum Aufruf, mehr als die Hälfte davon in reinen Online-Auktionen. {house1} verwaltet seit 2013 den künstlerischen und schriftlichen Nachlass. Auf den Online-Seiten des Hauses stehen zahlreiche weitere Dahmen-Lose, deren Auktionsdatum sich nicht belegen ließ; sie fehlen in Tabelle und Kennzahlen.",
+   "Lempertz in Köln verkaufte 2022 und 2023 drei Werke. Den höchsten belegten Zuschlag erzielte Ketterer in München im Dezember 2025 für ein großes Bild von 1959. Stahl in Hamburg verkaufte 2023 zwei kleine Ölbilder auf Holz.",
+   "Grisebach bot 2025 in Online-Auktionen zwei Werke an, Sotheby's ein Bild von etwa 1959 (laut Seitenadresse 2024); Ergebnisse waren dort nicht zu sehen. Diese Lose fehlen deshalb in Tabelle und Kennzahlen."
+  ],
+  "liquiditaet": "Mittel. {sold_rate} Losen fanden einen Käufer. Ohne Zuschlag blieben zwei Objektkästen und zwei weitere Werke mit Schätzungen ab 2.500 €, zwei Lose zeigen kein Ergebnis. Zwei Werke kamen später mit niedrigerer Schätzung wieder und wurden verkauft."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Van Ham beschreibt das Furchenbild von 1979 als rückseitig signiert und datiert „K.F. Dahmen 1979“. Bei Bildern ohne sichtbare Signatur vorn lohnt der Blick auf die Rückseite."
+   ],
+   [
+    "Werkverzeichnis-Nummer",
+    "Das Werkverzeichnis von Thomas Weber (2003) umfasst laut Van Ham 1.637 Werke. Auktionshäuser nennen die Nummer, etwa „Weber 067.60 – B 0932“ (Grisebach) oder „033.59 – B 0809“ (Sotheby's). Ein Werk mit Nummer ist leichter zu verkaufen."
+   ],
+   [
+    "Archiv und Nachlass",
+    "Ein Bild, das nicht im Werkverzeichnis steht, ist laut einem Grisebach-Katalogeintrag bei Thomas Weber im Archiv Karl Fred Dahmen in Köln registriert. Den Nachlass verwaltet seit 2013 Van Ham Art Estate."
+   ],
+   [
+    "Objektkästen",
+    "Die Kästen enthalten Materialien wie Pferdehaar, Schaumstoff, Kunststoffteile oder Teile eines Vergasers, so die Van-Ham-Beschreibungen. Beim Kauf prüfen, ob Kasten und eingebaute Teile vollständig und original sind."
+   ],
+   [
+    "Unikat oder Druck",
+    "Dahmen schuf auch Farbradierungen und Siebdrucke in Auflage, etwa einen Siebdruck von 1971 (Edition Baier, Mainz, Auflage 25). Solche Blätter nicht mit Gemälden oder Mischtechniken auf Papier vergleichen."
+   ]
+  ],
+  "preis_drueckt": "Zu hohe Schätzungen: Mehrere Lose blieben ohne Zuschlag und kamen später mit niedrigerer Schätzung wieder, etwa die „Komposition“ von 1959 (Februar 2025 ohne Zuschlag bei 2.500–3.000 €, Oktober 2025 für 1.250 €) und „Montage mit Naturobjekt II“ (November 2022 ohne Ergebnis bei 2.000–3.000 €, März 2023 für 1.200 €). Bei Objektkästen drückt ein schlechter Zustand der eingebauten Materialien den Preis.",
+  "werkverzeichnis": "Thomas Weber (Konzept und Bearbeitung), K. F. Dahmen – Werkverzeichnis, herausgegeben von Volker Dahmen, Verlag der Buchhandlung Walther König, Köln 2003, zwei Bände (Band I bis Mitte der 1960er Jahre, Band II 1966–1981). Laut Van Ham 1.637 Werke. Die Auktionshäuser zitieren die Nummern daraus.",
+  "provenienz": "Der Nachlass liegt seit 2013 bei Van Ham Art Estate in Köln. Das teuerste belegte Bild (Ketterer 2025) war laut Katalog 35 Jahre im Besitz derselben Familie."
+ },
+ "leben": {
+  "text": [
+   "Karl Fred Dahmen, eigentlich Karl Friedrich Dahmen, wurde am 4. November 1917 in Stolberg bei Aachen geboren. 1932 und 1933 besuchte er die Kunstgewerbeschule Aachen bis zu ihrer Schließung, danach lernte er bis 1936 den Beruf des Gebrauchsgrafikers. Von 1939 bis 1945 war er Soldat und in Kriegsgefangenschaft.",
+   "Nach dem Krieg arbeitete er in Stolberg. 1946 stellte das Suermondt-Museum in Aachen seine Bilder aus. 1951 reiste er zum ersten Mal nach Paris, 1952 gründete er mit Kollegen die Neue Aachener Gruppe. In den 1950er Jahren malte er abstrakte, informelle Bilder, oft mit Sand und anderen Stoffen in der Farbe. 1959 wurde er Mitglied der Düsseldorfer Gruppe 53 und war auf der documenta II in Kassel vertreten.",
+   "Ab Mitte der 1960er Jahre entstanden Materialbilder und Objektkästen mit Fundstücken. 1966 erhielt er laut Galerie Cyprian Brenner und Galerie Nothelfer den Karl-Ernst-Osthaus-Preis der Stadt Hagen. 1967 wurde er Professor an der Akademie der Bildenden Künste München und zog in den Chiemgau. Dort entstanden die „Telelandschaften“, Polsterbilder und Galgenbilder, zuletzt helle, stille Bilder mit Zeichen und Notationen.",
+   "Ab 1978 wohnte er in Preinersdorf, wo er am 12. Januar 1981 starb. Begraben ist er in Stolberg. Das Werkverzeichnis erschien 2003, seit 2013 verwaltet Van Ham Art Estate den Nachlass. 2017 zeigte das Museum Küppersmühle in Duisburg eine Retrospektive."
+  ],
+  "museen": "Laut Galerie Cyprian Brenner unter anderem Nationalgalerie Berlin, Museum Ludwig Köln, Kunsthalle Mannheim, Suermondt-Ludwig-Museum Aachen, Von der Heydt-Museum Wuppertal und Museum Küppersmühle Duisburg. Das Museum Reinhard Ernst in Wiesbaden besitzt die „Große Zeichenwand / Helle Komposition“ (1960).",
+  "timeline": [
+   [
+    "1917",
+    "geboren in Stolberg bei Aachen"
+   ],
+   [
+    "1932",
+    "Kunstgewerbeschule Aachen, danach Lehre als Gebrauchsgrafiker (bis 1936)"
+   ],
+   [
+    "1939",
+    "Militärdienst und Kriegsgefangenschaft (bis 1945)"
+   ],
+   [
+    "1946",
+    "Ausstellung im Suermondt-Museum Aachen"
+   ],
+   [
+    "1952",
+    "Mitgründer der Neuen Aachener Gruppe"
+   ],
+   [
+    "1959",
+    "documenta II in Kassel; Mitglied der Gruppe 53"
+   ],
+   [
+    "1966",
+    "Karl-Ernst-Osthaus-Preis der Stadt Hagen"
+   ],
+   [
+    "1967",
+    "Professor an der Akademie der Bildenden Künste München, Umzug in den Chiemgau"
+   ],
+   [
+    "1978",
+    "Wohnsitz in Preinersdorf"
+   ],
+   [
+    "1981",
+    "gestorben in Preinersdorf am Chiemsee"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Informel-Bilder bis Mitte der 1960er Jahre",
+   "d": "Abstrakte Bilder aus der Stolberger Zeit, oft mit Sand und anderen Stoffen in der Farbe. Die gefragteste Gruppe: sechs Zuschläge zwischen 6.500 und rund 30.000 €.",
+   "bsp": "Spitze: {max_hammer} € (Ketterer 2025, 135 × 110 cm)"
+  },
+  {
+   "t": "Objektkästen und Montagen",
+   "d": "Ab Mitte der 1960er Jahre Kästen mit Fundstücken, Polster- und Materialbilder. Große Kästen erzielen hohe Preise, kleine bleiben oft ohne Zuschlag.",
+   "bsp": "„Objektkasten grün 3 Flaschen“, Van Ham 2023: 22.000 €"
+  },
+  {
+   "t": "Späte Bilder",
+   "d": "Helle Bilder der 1970er Jahre mit Zeichen und Furchen. Zwei Zuschläge von 3.500 und 5.000 €, ein Bild von 1979 blieb ohne Zuschlag."
+  },
+  {
+   "t": "Arbeiten auf Papier und Holz",
+   "d": "Mischtechniken und Collagen auf Papier und Karton brachten 1.250 und 2.500 €, kleine Ölbilder auf Holz bei Stahl rund 1.500 und 1.800 €. Für Druckgrafik ließ sich kein Ergebnis belegen."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Karl Fred Dahmen wert?",
+   "a": "Gemälde brachten von {period} meist {q1_all} bis {q3_all} € Zuschlag, der Median lag bei {med_all} €. Große Bilder der 1950er Jahre lagen höher, bis rund {max_hammer} € (Ketterer 2025). Späte Bilder der 1970er Jahre brachten 3.500 bis 5.000 €, Arbeiten auf Papier 1.250 bis 2.500 €."
+  },
+  {
+   "q": "Wo verkauft man einen Dahmen?",
+   "a": "Die meisten belegten Verkäufe liefen bei {house1} in Köln, das auch den Nachlass verwaltet, viele davon in Online-Auktionen. Lempertz in Köln verkaufte 2022 und 2023 drei Werke. Das teuerste Bild ging 2025 bei Ketterer in München weg."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Ja. Thomas Weber hat 2003 ein zweibändiges Werkverzeichnis vorgelegt, laut Van Ham mit 1.637 Werken. Auktionshäuser nennen die Werkverzeichnis-Nummer. Ein Bild, das darin fehlt, ist laut Grisebach bei Thomas Weber im Archiv Karl Fred Dahmen in Köln registriert."
+  },
+  {
+   "q": "Was bringen die Objektkästen?",
+   "a": "Das hängt stark vom Format ab. Der große „Objektkasten grün 3 Flaschen“ (206 × 130 cm) brachte 2023 bei Van Ham 22.000 €, ein kleiner Kasten (38,5 × 35,5 cm) 1.200 €. Zwei weitere Kästen mit Schätzungen ab 3.000 € blieben ohne Zuschlag."
+  },
+  {
+   "q": "Mein Werk blieb unverkauft. Was nun?",
+   "a": "Bei Van Ham kamen unverkaufte Lose später mit niedrigerer Schätzung wieder und wurden verkauft, etwa eine „Komposition“ von 1959: im Februar 2025 ohne Zuschlag bei 2.500–3.000 €, im Oktober 2025 für 1.250 €. Oft fiel der Zuschlag genau auf die untere Schätzung."
+  },
+  {
+   "q": "Was zahlt der Käufer zusätzlich zum Zuschlag?",
+   "a": "Das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz 26 % (2022 und 2023), bei Stahl 22 % plus Umsatzsteuer auf das Aufgeld. Ketterer zeigt nur den Preis mit Aufgeld, für das Bild von 2025 38.700 €."
+  }
+ ],
+ "methodik_extra": "Van Ham: Ergebnisse mit Aufgeld von den Losseiten des Hauses (englische Archivseiten und Seiten der Online-Auktionen), mit 32 % zurückgerechnet; alle Zuschläge ergeben runde Beträge. Die Online-Losseiten nennen weder Auktion noch Datum. Auktion und Datum stammen deshalb von veryimportantlot.com, aus Van Hams Übersicht der Auktionen 2025 oder vom Katalog der Auktion (A1210, Los 16, über Losnummer, Künstler und untere Schätzung zugeordnet); bei Online-Auktionen mit Laufzeit gilt der letzte Tag. Zwei Van-Ham-Lose zeigen bei veryimportantlot.com nur den Startpreis und stehen als ohne Ergebnis. „Das Dorf“ ist auf den 5.6.2023 datiert wie Los 474 derselben Auktion (Van-Ham-Losseite); veryimportantlot.com nennt für beide Lose den 6.6.2023. Lempertz: Ergebnisse mit Aufgeld aus dem Künstlerverzeichnis (÷ 1,26), Datum aus der Ergebnisübersicht; Losseiten und Katalog-PDFs waren nicht abrufbar, Technik und Maße fehlen, die drei Lose sind als Gemälde gezählt, und das Verzeichnis nennt nur den unteren Schätzwert. Stahl zeigt den Erlös mit Aufgeld (22 % plus Umsatzsteuer = 26,18 %, auf volle hundert Euro gerundet); die Zuschläge sind daraus zurückgerechnet und geschätzt. Ketterer: 38.700 € mit Aufgeld aus der Liste verkaufter Werke auf der Künstlerseite, Datum, Technik und Maße aus dem Katalog der Auktion 601; zurückgerechnet mit 29 % (Regelbesteuerung, Satz seit 15.10.2025, nur aus einer Zusammenfassung der Versteigerungsbedingungen), was einen runden Betrag ergibt; geschätzt. Nicht aufgenommen: rund 25 weitere Van-Ham-Lose seit 2021, deren Auktion und Datum sich nicht belegen ließen, „Bei Tagesanbruch“ (Van Ham, Dezember 2025, Ergebnis nicht abrufbar), zwei Grisebach-Lose von 2025 und ein Sotheby's-Los von 2024 ohne sichtbares Ergebnis sowie Lose vor 2021. Die vollständige Van-Ham-Künstlerübersicht (acht Seiten) war nur zur ersten Seite abrufbar.",
+ "quellen": [
+  {
+   "t": "Van Ham, Künstlerseite Karl Fred Dahmen (Ergebnisse mit Aufgeld)",
+   "u": "https://www.van-ham.com/en/artist/karl-fred-dahmen.html"
+  },
+  {
+   "t": "Van Ham, Werkverzeichnis Karl Fred Dahmen als Los (Angaben zu Umfang und Nachlass)",
+   "u": "https://auction.van-ham.com/en/karl-fred-dahmen-karl-fred-dahmen-catalogue-raisonn--id-64256-item.html"
+  },
+  {
+   "t": "Van Ham, Kataloge und Ergebnisse 2025 (Laufzeiten A1248, A1250, A1274)",
+   "u": "https://van-ham.com/en/auctions/auctions-and-results/catalogues-and-results-2025-van-ham-art-auctions.html"
+  },
+  {
+   "t": "Van Ham, A1274 German Post War (8.–16.10.2025)",
+   "u": "https://www.van-ham.com/en/a1274-german-post-war.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1210, Katalog (Los 16, 14.3.2024)",
+   "u": "https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4136/artworks"
+  },
+  {
+   "t": "veryimportantlot.com, Suche mit Van-Ham-Losen A1250/133 und A1248/61",
+   "u": "https://veryimportantlot.com/en/search/key/rahmen (105 x 84,5cm)"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A491 „Tempelstadt“ (30.11.2022)",
+   "u": "https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-849832"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A500 „Objektkasten grün 3 Flaschen“ (Auktion A500_3)",
+   "u": "https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-964648"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Karl Fred Dahmen (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/dahmen-karl-fred.html"
+  },
+  {
+   "t": "Lempertz, Übersicht der Auktionsergebnisse (Auktionsdaten)",
+   "u": "https://www.lempertz.com/en/auctions/sale-results.html"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Karl Fred Dahmen",
+   "u": "https://www.auktionshaus-stahl.de/en/artist/9498-karl-fred-dahmen"
+  },
+  {
+   "t": "Ketterer Kunst, Künstlerseite Karl Fred Dahmen mit verkauften Werken (Auktion 601, Los 334: 38.700 €)",
+   "u": "https://www.kettererkunst.com/bio/KarlFredDahmen-1917-1981.php"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog Auktion 601 Day Sales, 6.12.2025 (PDF)",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-601-DaySales-EN.pdf"
+  },
+  {
+   "t": "Grisebach, Online-Auktion 751, Los 1182 (Werkverzeichnis-Nummer Weber 067.60 – B 0932)",
+   "u": "https://grisebach.com/en/lot/4069720"
+  },
+  {
+   "t": "Grisebach, Online-Auktion 756, Los 2061 „Montagekasten mit Seil“ (1969)",
+   "u": "https://www.grisebach.com/en/lot/4071295"
+  },
+  {
+   "t": "auction.fr, Grisebach-Los „Vertikal“ (1961): nicht im Werkverzeichnis, registriert im Archiv Karl Fred Dahmen",
+   "u": "https://www.auction.fr/en-US/lot/karl-fred-dahmen-stolberg-1917-1981-preinersdorfchiemgau-vertikal-1961-mixed-media-on-74594171"
+  },
+  {
+   "t": "Sotheby's, Modern & Contemporary Discoveries 2024, Los 204 (Werkverzeichnis Band I, Nr. 033.59 – B 0809)",
+   "u": "https://www.sothebys.com/en/buy/auction/2024/modern-contemporary-discoveries-2/ohne-titel-untitled-4"
+  },
+  {
+   "t": "Wikipedia: Karl Fred Dahmen",
+   "u": "https://de.wikipedia.org/wiki/Karl_Fred_Dahmen"
+  },
+  {
+   "t": "Galerie Cyprian Brenner, Kunstlexikon: Karl Fred Dahmen",
+   "u": "https://www.galerie-cyprian-brenner.de/kunstlexikon/kuenstler/dahmen-karl-fred-dahmen"
+  },
+  {
+   "t": "Galerie Nothelfer, Karl Fred Dahmen",
+   "u": "https://www.galerie-nothelfer.de/en/artist/32-karl-fred-dahmen"
+  },
+  {
+   "t": "Store norske leksikon: Karl Fred Dahmen",
+   "u": "https://snl.no/Karl_Fred_Dahmen"
+  },
+  {
+   "t": "Museum Reinhard Ernst, Wiesbaden: „Große Zeichenwand / Helle Komposition“ (1960)",
+   "u": "https://www.museum-re.de/en/?p=3602"
+  },
+  {
+   "t": "Städel Museum, Sammlung: Karl Fred Dahmen",
+   "u": "https://sammlung.staedelmuseum.de/en/person/dahmen-karl-fred"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2021-12-01",
+   "lot": "365",
+   "title": "Hafenarchitektur",
+   "year": "1955",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 78.5,
+   "w": 115.5,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 10000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-hafenarchitektur--id-38230-item.html",
+   "note": "Losseite: Ergebnis 13.200 € inkl. Aufgeld ÷ 1,32 = 10.000 €. Datum 01.12.2021 und Zuschlag 10.000 € laut veryimportantlot.com https://veryimportantlot.com/en/lot/view/hafenarchitektur-660062 (gespeicherte Kopie); Auktionsname nicht angegeben."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-05-12",
+   "sale": "A1135 Art Informel",
+   "lot": "12",
+   "title": "Ohne Titel",
+   "year": "1957",
+   "tech": "Tusche, Kohle und Gouache auf Pergament",
+   "medium": "papier",
+   "h": 62.5,
+   "w": 45.5,
+   "lo": 1500,
+   "hi": 2000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-763302",
+   "note": "veryimportantlot.com zeigt nur den Startpreis 1.500 €, kein Ergebnis. Dasselbe Blatt (gleiche Technik und Maße) kam später bei Van Ham mit 800–1.200 € erneut (Los 27, Losseite id-50993, 1.122 € inkl. Aufgeld); dieses Datum ließ sich nicht belegen, daher nicht aufgenommen."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "Modern, Post War & Contemporary – Galerie Michael Schultz",
+   "lot": "240",
+   "title": "Ohne Titel",
+   "year": "1961",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 56,
+   "lo": 7000,
+   "hi": 9000,
+   "hammer": 6500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-untitled--id-45896-item.html",
+   "note": "Losseite: „Auction | 01.06.2022“, Ergebnis 8.580 € inkl. Aufgeld ÷ 1,32 = 6.500 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-10",
+   "sale": "A1154 The Enduring Appeal of Abstraction",
+   "lot": "18",
+   "title": "Montage mit Naturobjekt II",
+   "year": "1964",
+   "tech": "Mischtechnik und Assemblage im Objektkasten, 38,5 × 35,5 × 4,5 cm",
+   "medium": "skulptur",
+   "h": 38.5,
+   "w": 35.5,
+   "lo": 2000,
+   "hi": 3000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/de/lot/view/karl-fred-dahmen-848271",
+   "note": "veryimportantlot.com zeigt nur den Startpreis, kein Ergebnis. Dasselbe Objekt im März 2023 erneut (A1172, Los 102)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-10",
+   "sale": "A1154 The Enduring Appeal of Abstraction",
+   "lot": "19",
+   "title": "Landschaft mit Haarspalt",
+   "year": "1971",
+   "tech": "Objektkasten, 49,5 × 57 × 7,5 cm",
+   "medium": "skulptur",
+   "h": 49.5,
+   "w": 57,
+   "lo": 4000,
+   "hi": 6000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-landschaft-mit-haarspalt--id-50197-item.html",
+   "note": "Losseite: „Unsold“. Auktion und Datum über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-848272."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-30",
+   "sale": "491 Modern | Post War | Contemporary | NFT",
+   "lot": "152",
+   "title": "Tempelstadt",
+   "year": "1955",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 61,
+   "w": 46,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 7500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-tempelstadt--id-49838-item.html",
+   "note": "Losseite: Ergebnis 9.900 € inkl. Aufgeld ÷ 1,32 = 7.500 €. Auktion A491 und Datum 30.11.2022 über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-849832."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-30",
+   "sale": "491 Modern | Post War | Contemporary | NFT",
+   "lot": "153",
+   "title": "Composition Orange",
+   "year": "1964",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 100.5,
+   "w": 80.5,
+   "lo": 7000,
+   "hammer": 16000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/karl-fred-dahmen/composition-orange.html",
+   "note": "Losseite: „on November 30, 2022“, Los 153, Ergebnis 21.120 € inkl. Aufgeld ÷ 1,32 = 16.000 €. Schätzung dort nur „€ 7.000“ (oberer Wert nicht angegeben)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-30",
+   "sale": "491 Modern | Post War | Contemporary | NFT",
+   "lot": "156",
+   "title": "Blanchade",
+   "year": "1978",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 90,
+   "w": 75,
+   "lo": 5000,
+   "hi": 7000,
+   "hammer": 5000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-blanchade--id-49842-item.html",
+   "note": "Losseite: Ergebnis 6.600 € inkl. Aufgeld ÷ 1,32 = 5.000 €. Auktion A491 und Datum über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-849836."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-03-02",
+   "sale": "A1167 German Post War",
+   "lot": "17",
+   "title": "Ohne Titel",
+   "year": "1979",
+   "tech": "Mischtechnik auf Faserplatte",
+   "medium": "karton",
+   "h": 60.5,
+   "w": 50,
+   "lo": 3000,
+   "hi": 5000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-untitled--id-53683-item.html",
+   "note": "Losseite: „Unsold“. Auktion und Datum über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-915080."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-03-30",
+   "sale": "A1172 Three-Dimensional",
+   "lot": "102",
+   "title": "Montage mit Naturobjekt II",
+   "year": "1964",
+   "tech": "Mischtechnik und Assemblage im Objektkasten, 38,5 × 35,5 × 4,5 cm",
+   "medium": "skulptur",
+   "h": 38.5,
+   "w": 35.5,
+   "lo": 1200,
+   "hi": 3000,
+   "hammer": 1200,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-montage-mit-naturobjekt-ii--id-54371-item.html",
+   "note": "Losseite: Ergebnis 1.584 € inkl. Aufgeld ÷ 1,32 = 1.200 €. Auktion und Datum über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-931773."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-05",
+   "sale": "500 Modern | Post War | Contemporary Art",
+   "lot": "474",
+   "title": "Objektkasten grün 3 Flaschen",
+   "year": "1975",
+   "tech": "Objektkasten, 206 × 130 × 11,5 cm",
+   "medium": "skulptur",
+   "h": 206,
+   "w": 130,
+   "lo": 18000,
+   "hi": 24000,
+   "hammer": 22000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/karl-fred-dahmen/objektkasten-gruen-3-flaschen.html",
+   "note": "Losseite: „on June 5, 2023, lot 474“, Ergebnis 29.040 € inkl. Aufgeld ÷ 1,32 = 22.000 €. Schätzung 18.000–24.000 € laut Online-Losseite id-56890."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-05",
+   "sale": "500 Modern | Post War | Contemporary Art",
+   "lot": "476A",
+   "title": "Das Dorf",
+   "year": "1953",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 70.5,
+   "w": 110,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 10000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-das-dorf--id-56893-item.html",
+   "note": "Losseite: Ergebnis 13.200 € inkl. Aufgeld ÷ 1,32 = 10.000 €. veryimportantlot.com (https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-964651) führt das Los mit Los 474 in derselben Auktion (A500_3) und nennt für beide den 6.6.2023; Van Ham nennt für Los 474 den 5.6.2023, dieses Datum gilt hier."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-09-07",
+   "lot": "34",
+   "title": "Tele-Landschaft mit Objektschrein III – Chiemgau-Legende",
+   "year": "1971",
+   "tech": "Objektkasten, 62 × 53 × 9 cm",
+   "medium": "skulptur",
+   "h": 62,
+   "w": 53,
+   "lo": 3000,
+   "hi": 5000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-tele-landschaft-mit-objektschrein-iii-cheimgau-legende--id-57683-item.html",
+   "note": "Losseite: „Unsold“ (Titel dort „Cheimgau-Legende“). Datum 07.09.2023 über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-1017326 (gespeicherte Kopie), Auktionsname dort nicht angegeben."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-03-14",
+   "sale": "A1210 From Beuys to Warhol",
+   "lot": "16",
+   "title": "Ohne Titel",
+   "year": "1963",
+   "tech": "Mischtechnik, collagiert auf Karton",
+   "medium": "papier",
+   "h": 45,
+   "w": 59,
+   "lo": 2500,
+   "hi": 3500,
+   "hammer": 2500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-untitled--id-64394-item.html",
+   "note": "Losseite: Los 16, Ergebnis 3.300 € inkl. Aufgeld ÷ 1,32 = 2.500 €. Auktion und Datum: Katalog A1210 bei veryimportantlot.com (https://veryimportantlot.com/en/auction/van-ham-kunstauktionen-gmbh/cat-4136/artworks) führt Los 16 „Karl Fred Dahmen. Untitled“ mit 2.500 € (14.03.2024); Zuordnung über Losnummer, Künstler und untere Schätzung."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-02-13",
+   "sale": "A1248 German Post War",
+   "lot": "61",
+   "title": "Komposition",
+   "year": "1959",
+   "tech": "Mischtechnik auf festem Papier, auf Faserplatte",
+   "medium": "papier",
+   "h": 49,
+   "w": 50,
+   "lo": 2500,
+   "hi": 3000,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-komposition--id-73818-item.html",
+   "note": "Losseite: „Unsold“. Auktion A1248 laut veryimportantlot.com (Suche, Los 61), Laufzeit 5.–13.2.2025 laut Van-Ham-Übersicht 2025. Dasselbe Blatt im Oktober 2025 erneut (A1274, Los 127)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-02-25",
+   "sale": "A1250 Now and Then. Art of the 21st / 20th Century",
+   "lot": "133",
+   "title": "Ohne Titel (Furchenbild)",
+   "year": "1979",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 80,
+   "lo": 3000,
+   "hi": 4000,
+   "hammer": 3500,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-untitled-furrow-image--id-74108-item.html",
+   "note": "Losseite: Ergebnis 4.620 € inkl. Aufgeld ÷ 1,32 = 3.500 €; rückseitig signiert und datiert „K.F. Dahmen 1979“. Auktion A1250 laut veryimportantlot.com (Los 133, 4.620 €), Laufzeit 17.–25.2.2025 laut Van Ham."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-10-16",
+   "sale": "A1274 German Post War",
+   "lot": "127",
+   "title": "Komposition",
+   "year": "1959",
+   "tech": "Mischtechnik auf festem Papier",
+   "medium": "papier",
+   "h": 49,
+   "w": 50,
+   "lo": 1250,
+   "hi": 3000,
+   "hammer": 1250,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/karl-fred-dahmen-komposition--id-79465-item.html",
+   "note": "Losseite: Ergebnis 1.650 € inkl. Aufgeld ÷ 1,32 = 1.250 €. Datum 16.10.2025 über veryimportantlot.com https://veryimportantlot.com/en/lot/view/karl-fred-dahmen-komposition-1473001; A1274 lief 8.–16.10.2025."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-12-03",
+   "sale": "1212 Day Sale – Zeitgenössische Kunst",
+   "lot": "325",
+   "title": "Komposition/Struktur mit karmin rotem Punkt",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 3000,
+   "hammer": 5600,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/dahmen-karl-fred.html",
+   "note": "Künstlerverzeichnis: 7.056 € inkl. Aufgeld ÷ 1,26 = 5.600 €; Schätzung dort nur „3.000 €“ (unterer Wert). Datum: Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html „03.12.2022“. Losseite und Katalog-PDF nicht abrufbar; Technik, Maße, Jahr offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-07",
+   "sale": "1224 Day Sale – Zeitgenössische Kunst",
+   "lot": "300",
+   "title": "Ohne Titel",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 4000,
+   "hammer": 3900,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/dahmen-karl-fred.html",
+   "note": "Künstlerverzeichnis: 4.914 € inkl. Aufgeld ÷ 1,26 = 3.900 €; Schätzung dort nur „4.000 €“. Datum laut Ergebnisübersicht „07.06.2023“. Losseite und Katalog-PDF nicht abrufbar; Technik offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-12-02",
+   "sale": "1234 Day Sale – Zeitgenössische Kunst",
+   "lot": "308",
+   "title": "Ohne Titel",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 2500,
+   "hammer": 2400,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/dahmen-karl-fred.html",
+   "note": "Künstlerverzeichnis: 3.024 € inkl. Aufgeld ÷ 1,26 = 2.400 €; Schätzung dort nur „2.500 €“. Datum laut Ergebnisübersicht „02.12.2023“. Losseite und Katalog-PDF nicht abrufbar; Technik offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-11-25",
+   "sale": "362 Kunstauktion",
+   "lot": "404",
+   "title": "Blumen",
+   "year": "um 1965",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 40.5,
+   "w": 31,
+   "hammer": 1500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/108100-karl-fred-dahmen-blumen",
+   "note": "Losseite: Proceeds 1.900 € ÷ 1,2618 = 1.506 → ca. 1.500 € (1.500 × 1,2618 = 1.893 → 1.900). Startpreis nicht angegeben."
+  },
+  {
+   "house": "Stahl",
+   "date": "2023-11-25",
+   "sale": "362 Kunstauktion",
+   "lot": "405",
+   "title": "Erdhafte Komposition",
+   "year": "wohl 1960er Jahre",
+   "tech": "Öl auf Holz, beidseitig bemalt",
+   "medium": "karton",
+   "h": 50,
+   "w": 32.5,
+   "hammer": 1800,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/108101-karl-fred-dahmen-erdhafte-komposition",
+   "note": "Losseite: Proceeds 2.300 € ÷ 1,2618 = 1.823 → ca. 1.800 € (1.800 × 1,2618 = 2.271 → 2.300). Startpreis nicht angegeben."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-12-06",
+   "sale": "601 Day Sale",
+   "lot": "334",
+   "title": "Ohne Titel",
+   "year": "1959",
+   "tech": "Mischtechnik auf Leinwand",
+   "medium": "lw",
+   "h": 135,
+   "w": 110,
+   "lo": 18000,
+   "hi": 24000,
+   "hammer": 30000,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.kettererkunst.com/bio/KarlFredDahmen-1917-1981.php",
+   "note": "Ergebnis 38.700 € (mit Aufgeld) aus der Liste der verkauften Dahmen-Werke auf Ketterers Künstlerseite; ÷ 1,29 = 30.000 € (Regelbesteuerung 29 % seit 15.10.2025, Satz nur aus Zusammenfassung des Katalogs; ÷ 1,34 ergäbe keinen runden Betrag). Datum, Technik, Maße, Schätzung: Katalog https://www.kettererkunst.de/downloads/KettererKunst-601-DaySales-EN.pdf (Samstag, 6.12.2025, Los 334, „Owned by the same family for 35 years“)."
+  }
+ ]
+}

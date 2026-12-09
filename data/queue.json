@@ -457,8 +457,10 @@
    "slug": "karl-fred-dahmen",
    "name": "Karl Fred Dahmen",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-09T17:14:40Z"
+   "status": "done",
+   "claimed_at": "2026-12-09T17:14:40Z",
+   "done_at": "2026-12-09T17:39:35Z",
+   "lots": 23
   },
   {
    "slug": "bernard-schultze",
