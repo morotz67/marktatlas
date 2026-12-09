@@ -6,7 +6,7 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 
 ## Zweige und Veröffentlichung (seit 7.12.2026)
 
-- **Stündliche Läufe arbeiten nur auf dem Zweig `sammeln`** und pushen nur dorthin (`git push origin sammeln`). Nie auf `main` committen oder pushen.
+- **Die regelmäßigen Läufe (Künstlerseiten bauen) arbeiten nur auf dem Zweig `sammeln`** und pushen nur dorthin (`git push origin sammeln`). Nie auf `main` committen oder pushen.
 - **Einmal pro Woche** führt die geplante Aufgabe „Marktatlas – Wochenveröffentlichung“ `sammeln` in `main` zusammen (Schritte unten). Nur dieser Push löst einen Netlify-Build aus.
 - `netlify.toml` lässt Netlify nur `main` bauen (`ignore`-Befehl), damit Pushes auf `sammeln` keine Credits kosten.
 - Wartungs-Commits, die ausnahmsweise auf `main` müssen, tragen `[skip netlify]` in der Commit-Nachricht.

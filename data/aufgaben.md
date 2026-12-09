@@ -1,6 +1,6 @@
 # Aufgaben aus Leser-Feedback (Stand 9.12.2026)
 
-Jeder stündliche Lauf erledigt **zuerst genau eine** offene Aufgabe von oben nach unten (höchstens etwa ein Drittel der Laufzeit), danach wie gewohnt einen Künstler. Eine Aufgabe, die länger dauert, in Teilschritte aufteilen und nur einen Teilschritt erledigen. Nach dem Erledigen hier `[x]` mit Datum und einer Zeile Ergebnis eintragen, committen (`aufgabe: <Kurzname>`) und auf `sammeln` pushen. Blockierte Aufgaben überspringen.
+Jeder Lauf erledigt **zuerst genau eine** offene Aufgabe von oben nach unten (höchstens etwa ein Drittel der Laufzeit), danach wie gewohnt einen Künstler. Eine Aufgabe, die länger dauert, in Teilschritte aufteilen und nur einen Teilschritt erledigen. Nach dem Erledigen hier `[x]` mit Datum und einer Zeile Ergebnis eintragen, committen (`aufgabe: <Kurzname>`) und auf `sammeln` pushen. Blockierte Aufgaben überspringen.
 
 Bereits am 9.12.2026 von Hand erledigt: Platzhalter auf der Clarenbach-Seite entfernt, Studium (1893/1897) vereinheitlicht, Satz „Jede Zahl ist mit ihrer Quelle verlinkt“ auf allen Seiten abgeschwächt, Spitzenpreise bei Clarenbach verlinkt, Hargesheimer-Satz ohne Quelle gestrichen, „Montabaur (?)“ erklärt, Tabelle überall „ohne Zuschlag“, Zeile „Maße unbekannt“, Schätzungsquote nur für Gemälde (passt zu den Diagrammen), Startseite: einheitliche Zeile „Gemälde: meist X–Y € Zuschlag“, Erklärung „Zuschlag“, Datenstand, kleinere Karte auf dem Handy.
 
