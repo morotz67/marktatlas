@@ -18,11 +18,12 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 - **Eigener Bestand offenlegen.** Bei Einträgen mit `"eigener_bestand": true` in der Queue (Karl Raupp, Heinrich Nauen) setzt du in der Künstlerdatei das Feld `eigener_bestand`: „Der Betreiber von Marktatlas besitzt ein Werk von <Name> und könnte es verkaufen. Alle Zahlen auf dieser Seite stammen aus den verlinkten Auktionsergebnissen.“ Diese Seiten werden genauso nüchtern geschrieben wie alle anderen.
 - **Keine Abbildungen von Werken.** Bis die Bildrechte geklärt sind, nutzt jede Seite nur die Regionsillustration.
 - **robots.txt und Sperren respektieren.** Wenn ein Abruf abgelehnt wird, nicht umgehen (kein curl, kein Cache, kein Spiegel); andere Quelle nehmen.
-- **Nicht anfassen:** `site/kuenstler/max-clarenbach/` (handgebaut), `generator/impressum.html`, `generator/datenschutz.html`, `site/impressum/`, `site/datenschutz/` (nur der Generator schreibt diese aus den Vorlagen).
+- **Nicht anfassen:** `site/kuenstler/max-clarenbach/` (handgebaut; Ausnahme: Aufgaben in `data/aufgaben.md`, die diese Seite ausdrücklich nennen), `generator/impressum.html`, `generator/datenschutz.html`, `site/impressum/`, `site/datenschutz/` (nur der Generator schreibt diese aus den Vorlagen).
 
 ## Ablauf eines Laufs
 
-1. `git fetch origin && git checkout sammeln && git pull --rebase origin sammeln && git merge --no-edit origin/main` (holt Änderungen, die von Hand auf `main` kamen). `pip install jinja2 playwright --break-system-packages -q` falls nötig.
+1. `git fetch origin && git checkout sammeln && git pull --rebase origin sammeln && git merge --no-edit origin/main` (holt Änderungen, die von Hand auf `main` kamen). `pip install jinja2 playwright --break-system-packages -q` falls nötig. Gibt die Zusammenführung Konflikte nur in `site/index.html` oder `site/sitemap.xml`: `git checkout --ours` für diese Dateien, `python3 generator/build.py`, `git add -A site`, `git commit --no-edit`.
+1b. **Eine Aufgabe aus `data/aufgaben.md`.** Ist dort eine Aufgabe offen und nicht blockiert, zuerst genau diese eine (oder einen Teilschritt) erledigen, wie in der Datei beschrieben, höchstens etwa ein Drittel der Laufzeit. Selbsttest, Build und Seitenprüfung wie in Schritt 4, dann `[x]` mit Datum eintragen, Commit `aufgabe: <Kurzname>`, `git push origin sammeln`. Danach weiter mit Schritt 2.
 2. **Künstler wählen und reservieren.** In `data/queue.json` den ersten Eintrag nehmen mit `status: "open"` oder `status: "claimed"` und `claimed_at` älter als 3 Stunden (die Reihenfolge in der Datei ist die Priorität; Karl Raupp und Heinrich Nauen stehen bewusst vorn). Setze `status: "claimed"`, `claimed_at` (ISO-Zeit, UTC). Sofort committen und pushen (`claim: <slug>`, `git push origin sammeln`). Schlägt der Push wegen eines Konflikts fehl: `git pull --rebase origin sammeln`, prüfen, ob ein anderer Lauf denselben Künstler genommen hat, dann den nächsten freien wählen.
 3. **Recherchieren** (siehe unten) und `data/artists/<slug>.json` schreiben. Vorlage mit allen Feldern: `generator/tests/beispiel.json`.
 4. **Bauen und prüfen:**
@@ -68,7 +69,9 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 - Deutsch, zugänglich, kurze Sätze, keine Fachsprache ohne Erklärung. Gedankenstriche sparsam.
 - **Euro-Beträge im Text als Platzhalter**, damit sie zu den Daten passen: `{max_hammer}`, `{med_new_main}`, `{q1_new_main}`–`{q3_new_main}`, `{med_old_main}`, `{years_old}`, `{years_new}`, `{main}`, `{sold_rate}`, `{period}`, `{n_lots}`, `{below_est_new_main}` von `{n_est_new_main}`, `{offers_region_pct}` usw. (vollständige Liste: `compute_stats` in `generator/build.py`). Beträge, die nicht aus den Losen kommen (z. B. ältere Rekorde mit Aufgeld), in `euro_ok` eintragen und in `quellen` belegen.
 - `split_year`: Jahr, ab dem die Zeit „jetzt“ zählt (Standard 2024). So wählen, dass beide Hälften genug Lose haben.
-- `figs`: vier Kennzahlen, `list_line`: eine Zeile für die Startseite (z. B. „Brücke-Expressionist · Zuschlag meist {q1_new_main}–{q3_new_main} €“).
+- `figs`: vier Kennzahlen, `list_line`: nur die Kurzbeschreibung für die Startseite (z. B. „Brücke-Expressionist“). Den Preisteil setzt der Generator einheitlich: „Gemälde: meist X–Y € Zuschlag“ (mittlere Hälfte aller Gemälde-Zuschläge; ohne Gemälde die häufigste Technik). Steht noch „ · …“ dahinter, wird es ignoriert.
+- Im `lead` steht am Ende: „Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.“ (nicht „Jede Zahl …“). Jede Zahl im Text, die nicht aus den Losen kommt, braucht einen Eintrag in `quellen`.
+- `{below_est_…}` und `{n_est_…}` zählen nur die Lose der Kennzahlen (Gemälde, ohne Gemälde alle Zuschläge); im Text daher „von {n_est_old} Gemälde-Zuschlägen“.
 - `echtheit`: konkrete Merkmale dieses Künstlers (Signatur, typische Rückseiten, Druckgrafik vs. Unikat, Werkverzeichnis und wer Expertisen ausstellt, bekannte Fälschungsfälle nur mit Quelle).
 - `faq`: 4–6 Fragen, die Käufer und Erben wirklich stellen.
 
@@ -79,3 +82,4 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 - `generator/` – `build.py`, Templates (`artist.html.j2`, `stub.html.j2`, `legal.html.j2`), Startseite `home.html`, Illustrationen `strips/`, Prüfskripte.
 - `site/` – fertige Website, wird committet und von Netlify (nur aus `main`) ausgeliefert. Nie von Hand ändern, immer über `build.py`.
 - `data/log.md` – eine Zeile pro Lauf.
+- `data/aufgaben.md` – Verbesserungen aus Leser-Feedback, je Lauf eine (Schritt 1b).

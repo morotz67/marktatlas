@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marktatlas · Deutsche Kunst auf Auktionen</title>
-<meta name="description" content="Marktatlas: Was deutsche Kunst auf Auktionen erzielt. Künstlerseiten mit Auktionsergebnissen, Marktwert, bestem Absatzmarkt und Echtheitsmerkmalen, jede Zahl mit Quelle.">
+<meta name="description" content="Marktatlas: Was deutsche Kunst auf Auktionen erzielt. Künstlerseiten mit Auktionsergebnissen, Marktwert, bestem Absatzmarkt und Echtheitsmerkmalen, jeder Zuschlag mit Quelle.">
 <link rel="canonical" href="https://marktatlas.netlify.app/">
 <meta property="og:title" content="Marktatlas · Deutsche Kunst auf Auktionen">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#ECEFEA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E151C" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Marktatlas","url":"https://marktatlas.netlify.app/","inLanguage":"de","description":"Auktionsergebnisse und Marktdaten zu deutschen Künstlern, jede Zahl mit Quelle."},{{ITEMLIST}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Marktatlas","url":"https://marktatlas.netlify.app/","inLanguage":"de","description":"Auktionsergebnisse und Marktdaten zu deutschen Künstlern, jeder Zuschlag mit Quelle."},{{ITEMLIST}}]}
 </script>
 <style>
 /* IDEE   Die Startseite ist eine Atlastafel: Deutschland wie in einem gestochenen Atlas, die Küste in Wellenringen,
@@ -34,6 +34,8 @@ a{color:inherit;text-decoration:none}
 .page{max-width:1320px;margin:0 auto;padding:28px 20px 0}
 .hd h1{font:500 clamp(46px,13vw,76px)/.95 var(--serif);letter-spacing:-.015em;margin:0;color:var(--ink)}
 .hd p{font:400 18px/1.45 var(--serif);font-style:italic;color:var(--ink2);margin:10px 0 0;max-width:30ch}
+.hd p.note{font:14px/1.5 var(--sans);font-style:normal;max-width:44ch;margin-top:8px}
+.hd p.note strong{font-weight:600;color:var(--ink)}
 
 /* Karte */
 .atlas{margin:18px 0 0;position:relative}
@@ -86,6 +88,7 @@ footer{margin:40px 0 0;padding:22px 0 34px;border-top:1px solid var(--rule);font
 footer p{margin:0 0 10px}
 footer a{text-decoration:underline;text-underline-offset:3px;margin-right:16px}
 
+@media (max-width:959px){.map{max-height:56vh;width:auto;max-width:100%;margin:0 auto}}
 @media (min-width:600px){.page{padding:40px 32px 0}}
 @media (min-width:960px){
  .page{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);grid-template-areas:"map hd" "map list" "map foot";column-gap:56px;align-items:start;padding:0 40px}
@@ -103,7 +106,8 @@ footer a{text-decoration:underline;text-underline-offset:3px;margin-right:16px}
 <div class="page">
 <header class="hd">
 <h1>Marktatlas</h1>
-<p>Was deutsche Kunst auf Auktionen erzielt. Jede Zahl mit Quelle.</p>
+<p>Was deutsche Kunst auf Auktionen erzielt. Jeder Zuschlag mit Quelle.</p>
+<p class="note"><strong>Zuschlag</strong> = Hammerpreis ohne das Aufgeld des Auktionshauses. Datenstand: {{STAND}}.</p>
 </header>
 
 <figure class="atlas" aria-labelledby="state-txt">

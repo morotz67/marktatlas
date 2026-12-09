@@ -23,7 +23,7 @@
  "split_year": 2024,
  "ort": "Düsseldorf",
  "list_line": "Rheinischer Expressionist · Zuschlag meist {q1_all}–{q3_all} €",
- "lead": "Maler des rheinischen Expressionismus. Er lernte an der Düsseldorfer Akademie bei Eugen Dücker und gründete den Sonderbund und „Das Junge Rheinland“ mit. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "lead": "Maler des rheinischen Expressionismus. Er lernte an der Düsseldorfer Akademie bei Eugen Dücker und gründete den Sonderbund und „Das Junge Rheinland“ mit. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
  "facts": [
   [
    "Ausbildung",
@@ -71,7 +71,7 @@
  "markt": {
   "preis": [
    "Das Entstehungsjahr allein sagt wenig über den Preis. Die meisten geprüften Gemälde mit Jahresangabe stammen aus den Jahren 1903 bis 1910, aus der Zeit an der Akademie und kurz danach. Sie brachten zwischen 3.000 € („Niederkassel bei Regen“, 1905) und 36.000 € (Bildnis Bernhardine Bornemann, um 1909). Über 20.000 € lagen auch „Dachauer Moos“ (um 1907, Van Ham 2025: 28.000 €) und ein Bild ohne Titel bei Van Ham 2022 (24.000 €). Das „Stillleben mit drei Vasen“ von 1918/19 brachte 5.000 €.",
-   "Viele Zuschläge lagen über der Schätzung. Eine Heidelandschaft (um 1905–06) war bei Van Ham 2021 auf 3.000–5.000 € geschätzt und brachte 20.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}.",
+   "Viele Zuschläge lagen über der Schätzung. Eine Heidelandschaft (um 1905–06) war bei Van Ham 2021 auf 3.000–5.000 € geschätzt und brachte 20.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Gemälde-Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}.",
    "Pastelle und Zeichnungen haben eigene Preise. Ein Pastell auf Pergamentpapier brachte bei Van Ham 2024 12.000 € bei 4.000–6.000 € Schätzung, die Farbkreidezeichnung „Monschau II“ bei Lempertz 2021 8.000 €. Kleine Kohlezeichnungen stehen mit 600–800 € im Katalog; eine davon blieb 2025 unverkauft."
   ],
   "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 % (im Juni 2021 noch 29 %), bei Lempertz 25 % (2021), 26 % (2022 bis 2025) und 27 % (2026), jeweils aus den veröffentlichten Ergebnissen errechnet.",

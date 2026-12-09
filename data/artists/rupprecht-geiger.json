@@ -22,7 +22,7 @@
  "split_year": 2024,
  "ort": "München",
  "list_line": "Farbmaler aus München · Gemälde meist {q1_all}–{q3_all} €",
- "lead": "Maler aus München, bekannt für leuchtende Farbflächen und runde Formen, vor allem in Rot. Er war 1949 Mitgründer der Gruppe ZEN 49, lehrte an der Düsseldorfer Kunstakademie und stellte viermal auf der documenta aus. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "lead": "Maler aus München, bekannt für leuchtende Farbflächen und runde Formen, vor allem in Rot. Er war 1949 Mitgründer der Gruppe ZEN 49, lehrte an der Düsseldorfer Kunstakademie und stellte viermal auf der documenta aus. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
  "facts": [
   [
    "Ausbildung",
@@ -70,7 +70,7 @@
  "markt": {
   "preis": [
    "Bei den Gemälden zählen Entstehungszeit und Format. Die höchsten Zuschläge erzielten Bilder der 1950er und frühen 1960er Jahre in Öl auf Leinwand, meist um einen Meter im Format: „377/62“ (1962) brachte bei Ketterer 2022 rund 160.000 €, „OE 306/59 (Rot-Blau)“ 2021 rund 150.000 € und „OE 250a (2 x Blau vor Rot)“ rund 130.000 €. Spätere Acrylbilder lagen niedriger: „568/69“ (150 × 150 cm) 2025 rund 66.000 €, das kleine Bild „Mehr Licht“ von 1999 (45,5 × 50,4 cm) rund {min_all} €.",
-   "Ketterer schätzt solche Bilder meist mit 40.000 oder 50.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} sank der Median der Gemälde von {med_old_main} € ({years_old}) auf {med_new_main} € ({years_new}). Das liegt auch an der Auswahl: 2021 und 2022 kamen dort mehrere große Bilder der 1950er und frühen 1960er Jahre zur Auktion.",
+   "Ketterer schätzt solche Bilder meist mit 40.000 oder 50.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Gemälde-Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}. Bei {main} sank der Median der Gemälde von {med_old_main} € ({years_old}) auf {med_new_main} € ({years_new}). Das liegt auch an der Auswahl: 2021 und 2022 kamen dort mehrere große Bilder der 1950er und frühen 1960er Jahre zur Auktion.",
    "Druckgrafik ist ein eigener Markt. Siebdrucke und Lithografien in Auflage brachten bei Bassenge, Van Ham, Ketterer und Wettmann meist 800 bis 3.000 €. Mehr erzielten Mappen und Bücher mit mehreren Blättern: die Mappe „Modulation“ (1969, 10 Farbserigrafien) bei Ketterer 2021 rund 11.000 €, das Buch „All die roten Farben“ (1981) im November 2026 rund 4.500 €."
   ],
   "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz 25 % (2021) und 26 % (2022), bei Bassenge 25 % zuzüglich Umsatzsteuer. Ketterer nennt nur Preise mit Aufgeld; zurückgerechnet mit 25 % (2021–2022), 27 % (2023 bis Juni 2025) und 29 % (ab Dezember 2025) ergeben sich runde Zuschläge. Die Sätze sind nicht geprüft, die Ketterer-Zuschläge daher geschätzt.",

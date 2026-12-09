@@ -20,7 +20,7 @@
  "sort_name": "Mühlig",
  "split_year": 2023,
  "list_line": "Düsseldorfer Malerschule · Gemälde meist {q1_all}–{q3_all} € Zuschlag",
- "lead": "Maler der späten Düsseldorfer Malerschule, bekannt für winterliche Jagden, Erntebilder und Szenen vom Niederrhein und aus dem Grafenberger Wald. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jede Zahl ist mit ihrer Quelle verlinkt.",
+ "lead": "Maler der späten Düsseldorfer Malerschule, bekannt für winterliche Jagden, Erntebilder und Szenen vom Niederrhein und aus dem Grafenberger Wald. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
  "facts": [
   [
    "Schule",
@@ -61,7 +61,7 @@
   "preis": [
    "Das Format allein erklärt die Preise nicht. Die höchsten Zuschläge erzielten eine Winterjagd und ein Bild von der Grafenberger Allee bei Düsseldorf: „Nach der winterlichen Jagd“ (60,2 × 80,5 cm) brachte im November 2024 {max_hammer} € bei einer Schätzung von 15.000–20.000 €, das Ölbild „Pferdefuhrwerk auf der Grafenberger Allee“ (50 × 39,5 cm) im Mai 2022 19.000 € bei einer unteren Schätzung von 10.000 €. „Kartoffelernte am Niederrhein“ (55,5 × 90,5 cm) erzielte 2023 13.000 €.",
    "Wie weit die Preise auseinanderliegen, zeigen zwei Jagdbilder fast gleicher Größe: „Nach der Jagd“ (60,5 × 80,5 cm) brachte im November 2023 4.000 €, „Nach der winterlichen Jagd“ ein Jahr später {max_hammer} €. Auch große Formate sind kein Selbstläufer: „Spaziergänger an der Uferpromenade am Rhein“ (58,5 × 96 cm) blieb 2024 mit 3.300 € unter der Schätzung von 4.000–8.000 €.",
-   "Kleine Ölbilder auf Holz und Karton, oft Studien vom Niederrhein, aus Hessen oder der Eifel, liegen meist zwischen 1.300 und 4.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Zuschlägen ({years_old}) und {below_est_new} von {n_est_new} ({years_new}).",
+   "Kleine Ölbilder auf Holz und Karton, oft Studien vom Niederrhein, aus Hessen oder der Eifel, liegen meist zwischen 1.300 und 4.000 €. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Gemälde-Zuschlägen ({years_old}) und {below_est_new} von {n_est_new} ({years_new}).",
    "Aquarelle und Gouachen brachten 650 bis 2.200 €. Das Blatt „Am Strand auf Sylt“ erzielte 2024 2.200 €, obwohl Van Ham die Signatur als möglicherweise von fremder Hand bezeichnete."
   ],
   "kaeufer": "Auf den Zuschlag kommt das Aufgeld: bei Van Ham 32 % laut Losseiten, in der Online-Auktion vom September 2021 29 %.",

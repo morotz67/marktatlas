@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN, DATA, SITE = f"{ROOT}/generator", f"{ROOT}/data", f"{ROOT}/site"
 BASE = "https://marktatlas.netlify.app"
 STATIC = [  # handgebaute Seiten, die der Generator nicht anfasst
-    dict(slug="max-clarenbach", name="Max Clarenbach", dates="1880–1952", line="Düsseldorfer Malerschule · Zuschlag meist 1.550–2.900 €", sort="Clarenbach", ort="Düsseldorf"),
+    dict(slug="max-clarenbach", name="Max Clarenbach", dates="1880–1952", line="Düsseldorfer Malerschule · Gemälde: meist 2.200–4.500\u00a0€ Zuschlag", sort="Clarenbach", ort="Düsseldorf"),
 ]
 # Orte der Karte auf der Startseite: Name -> (Breite, Länge, Seite des Namens: r rechts, l links)
 PLACES = {
@@ -126,10 +126,10 @@ def compute_stats(a):
         if old: S.update(med_old=de(pct(old, .5)), n_old=len(old))
         if new: S.update(med_new=de(pct(new, .5)), q1_new=de(pct(new, .25)), q3_new=de(pct(new, .75)), n_new=len(new))
         for lab, rng in (("old", lambda y: y < split), ("new", lambda y: y >= split)):
-            e = [l for l in sold if l.get("lo") and rng(int(l["date"][:4]))]
+            e = [l for l in base if l.get("lo") and rng(int(l["date"][:4]))]
             S[f"n_est_{lab}"] = len(e); S[f"below_est_{lab}"] = sum(1 for l in e if l["hammer"] < l["lo"])
         for lab, rng in (("old", lambda y: y < split), ("new", lambda y: y >= split)):
-            e = [l for l in sold if l.get("lo") and l["house"] == houses[0] and rng(int(l["date"][:4]))]
+            e = [l for l in base if l.get("lo") and l["house"] == houses[0] and rng(int(l["date"][:4]))]
             S[f"n_est_{lab}_main"] = len(e); S[f"below_est_{lab}_main"] = sum(1 for l in e if l["hammer"] < l["lo"])
         mb = [l for l in base if l["house"] == houses[0]]
         mo = [l["hammer"] for l in mb if int(l["date"][:4]) < split]; mn = [l["hammer"] for l in mb if int(l["date"][:4]) >= split]
@@ -146,6 +146,24 @@ def compute_stats(a):
         tot = sum(h[1] for h in o["houses"]); reg = sum(h[1] for h in o["houses"] if h[2])
         S.update(offers_total=tot, offers_region=reg, offers_region_pct=round(reg / tot * 100), offers_houses=len(o["houses"]))
     return S, houses
+
+MED_LABEL = {"lw": "Gemälde", "karton": "Gemälde", "papier": "Papierarbeiten", "druck": "Druckgrafik", "skulptur": "Skulpturen", "foto": "Fotografien"}
+
+def home_line(a, S):
+    """Zeile der Startseite nach festem Muster: Kurzbeschreibung (list_line bis „ · “) und „Gemälde: meist X–Y € Zuschlag“."""
+    desc = a.get("list_line", "").split(" · ")[0].strip()
+    sold = [l for l in a["lots"] if l["status"] == "v"]
+    paint = [l for l in sold if l["medium"] in MED_PAINT]
+    base = paint or sold
+    if not base: return f"{desc} · noch kein Zuschlag belegt" if desc else "noch kein Zuschlag belegt"
+    meds = [l["medium"] for l in base]
+    label = "Gemälde" if paint else MED_LABEL.get(max(set(meds), key=meds.count), "Arbeiten")
+    n = len(base)
+    E = "\u00a0€"  # Betrag und Euro-Zeichen nicht trennen
+    if n >= 4: price = f"meist um {S['med_all']}{E} Zuschlag" if S["q1_all"] == S["q3_all"] else f"meist {S['q1_all']}–{S['q3_all']}{E} Zuschlag"
+    elif n > 1: price = f"{S['min_all']}–{S['max_all']}{E} Zuschlag, wenige Verkäufe"
+    else: price = f"{S['min_all']}{E} Zuschlag, ein Verkauf"
+    return f"{desc} · {label}: {price}" if desc else f"{label}: {price}"
 
 def fmt_num(x): return str(x).replace(".", ",")
 
@@ -279,6 +297,7 @@ def build_artist(a, env, strict=True):
           ("klein, bis 55 cm", [l["hammer"] for l in mb if size_class(l) == "klein"], ""),
           ("mittel, 56–90 cm", [l["hammer"] for l in mb if size_class(l) == "mittel"], ""),
           ("groß, über 90 cm", [l["hammer"] for l in mb if size_class(l) == "gross"], ""),
+          ("Maße unbekannt", [l["hammer"] for l in mb if size_class(l) is None] if any(size_class(l) for l in mb) else [], ""),
           ("Papierarbeiten", tk("papier"), ""),
           ("Druckgrafik", tk("druck"), "")]
     gv = [g for g in gv if g[1]]
@@ -289,7 +308,7 @@ def build_artist(a, env, strict=True):
         size = f'{fmt_num(l["h"])} × {fmt_num(l["w"])}' if l.get("h") else ""
         est = (de(l["lo"]) + ("–" + de(l["hi"]) if l.get("hi") else "")) if l.get("lo") else ""
         rows.append(dict(l, t=t, size=size, est=est, dd=ddmmyyyy(l["date"]),
-                         ham=(("ca. " if l.get("est_hammer") else "") + de(l["hammer"]) + ("*" if l.get("est_hammer") else "")) if l["status"] == "v" else ("unverkauft" if l["status"] == "u" else "ohne Zuschlag"),
+                         ham=(("ca. " if l.get("est_hammer") else "") + de(l["hammer"]) + ("*" if l.get("est_hammer") else "")) if l["status"] == "v" else "ohne Zuschlag",
                          src=l.get("src") or f'{l["house"]}{(" " + str(l["sale"]).split(" ")[0]) if str(l.get("sale", "")).split(" ")[0][:1].isdigit() else ""}, Los {l["lot"]}'))
     data_js = [dict(date=l["date"], house=l["house"], title=r["t"], size=(r["size"] + " cm") if r["size"] else "", est=r["est"], lo=l.get("lo"),
                     hammer=l.get("hammer"), status=l["status"], est_h=bool(l.get("est_hammer")), url=l["url"], sale=str(l.get("sale", "")), lot=str(l["lot"]), tech=l["tech"])
@@ -328,7 +347,7 @@ def build(check_only=False):
                 page = env.get_template("stub.html.j2").render(a=a, lifespan=lifespan(a), base=BASE)
             else:
                 page, S = build_artist(a, env)
-                published.append(dict(slug=a["slug"], name=a["name"], dates=lifespan(a), line=fill(a.get("list_line", "{years_new}: Median {med_all} €"), S, "list_line"),
+                published.append(dict(slug=a["slug"], name=a["name"], dates=lifespan(a), line=home_line(a, S),
                                       sort=a.get("sort_name", a["name"].split()[-1]), ort=place_of(a)))
             if not check_only:
                 os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w", encoding="utf-8").write(page)
@@ -346,7 +365,8 @@ def build(check_only=False):
     for x in allp: counts[x["ort"]] = counts.get(x["ort"], 0) + 1
     itemlist = json.dumps({"@type": "ItemList", "name": "Künstler im Marktatlas", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/kuenstler/{x['slug']}/", "name": x["name"]} for i, x in enumerate(allp)]}, ensure_ascii=False)
     n = len(allp)
-    out = tpl.replace("{{ARTISTS}}", lis).replace("{{ITEMLIST}}", itemlist).replace("{{COUNT}}", str(n)).replace("{{MAP}}", map_svg(counts)).replace("{{PLACES}}", str(len(counts)))
+    stand = max([json.load(open(p, encoding="utf-8")).get("stand", "") for p in glob.glob(f"{DATA}/artists/*.json")] or [datetime.date.today().isoformat()])
+    out = tpl.replace("{{STAND}}", ddmmyyyy(stand)).replace("{{ARTISTS}}", lis).replace("{{ITEMLIST}}", itemlist).replace("{{COUNT}}", str(n)).replace("{{MAP}}", map_svg(counts)).replace("{{PLACES}}", str(len(counts)))
     open(f"{SITE}/index.html", "w", encoding="utf-8").write(out)
     for slug, title in (("impressum", "Impressum"), ("datenschutz", "Datenschutz")):
         os.makedirs(f"{SITE}/{slug}", exist_ok=True)
