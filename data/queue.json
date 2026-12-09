@@ -448,14 +448,17 @@
    "slug": "joseph-fassbender",
    "name": "Joseph Fassbender",
    "wave": 1,
-   "status": "claimed",
-   "claimed_at": "2026-12-09T14:04:07Z"
+   "status": "zu_wenig_daten",
+   "claimed_at": "2026-12-09T14:04:07Z",
+   "done_at": "2026-12-09T14:14:28Z",
+   "note": "Lauf 9.12.2026: nur 4 belegte Zuschläge seit 2021 – Van Ham „Palette“ (Gouache über Lithografie, 11.01.2023, Los 39) 528 € inkl. ÷ 1,32 = 400; A1203 Los 65 o. T. 1964, Öl/Lw 140 × 200 (10.01.2024) Regelbesteuerung 27 % + 7 % USt 1.088 € ≈ 800 (Archivseite 1.209 € mit 19 %); A1262 Los 52 o. T. 1960, Öl auf Papier 70 × 93 (12.06.2025) 2.039 € ≈ 1.500; Lempertz 1303/240 „JuJu (Testudo)“ 1957, Gobelin (05.12.2026) 6.604 € ÷ 1,27 = 5.200. Ohne Ergebnis/nicht belegbar: Van Ham A1270 Los 60 „Vogeleierdieb“ (18.09.2025, nur Vorab-Kopie der Losseite), A1180 Los 29 (25.05.2023, nur VIL). Lempertz Auktion 1310 (Sammlung Kulturkreis, 27.11.2026, 19 Fassbender-Lose 51–69, Zeichnungen, Aquarelle, Grafik, Öl auf Papier) zeigte noch keine Ergebnisse – sobald veröffentlicht, reicht es vermutlich für eine Seite (dann Status auf open setzen). Andere Häuser 2021–2026 ohne prüfbaren Fund (Ketterer result.php client_error, Karl & Faber Server-Fehler: Auktion 924 „Ehrung an die Pappkameraden II“, Hargesheimer A122/A129/A140 ohne Fassbender). Van-Ham-Archivübersicht hat nur 10 Einträge. Biografie und WVZ (Haupenthal/Herzogenrath 1988 Farbwerke; Trier-Franzen 1994 Grafik) recherchiert, GND 118686178, Wikidata Q872698."
   },
   {
    "slug": "karl-fred-dahmen",
    "name": "Karl Fred Dahmen",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-09T14:14:28Z"
   },
   {
    "slug": "bernard-schultze",
