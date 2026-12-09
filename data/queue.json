@@ -448,7 +448,8 @@
    "slug": "joseph-fassbender",
    "name": "Joseph Fassbender",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-09T14:04:07Z"
   },
   {
    "slug": "karl-fred-dahmen",
