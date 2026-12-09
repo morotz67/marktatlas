@@ -466,7 +466,8 @@
    "slug": "bernard-schultze",
    "name": "Bernard Schultze",
    "wave": 1,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-09T17:39:53Z"
   },
   {
    "slug": "caspar-david-friedrich",
