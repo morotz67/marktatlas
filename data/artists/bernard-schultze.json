@@ -1,0 +1,681 @@
+{
+ "slug": "bernard-schultze",
+ "name": "Bernard Schultze",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-09",
+ "birth": {
+  "date": "1915-05-31",
+  "place": "Schneidemühl",
+  "text": "31. Mai 1915 Schneidemühl (Westpreußen)"
+ },
+ "death": {
+  "date": "2005-04-14",
+  "place": "Köln",
+  "text": "14. April 2005 Köln"
+ },
+ "same_as": [
+  "https://www.deutsche-biographie.de/pnd118611429.html",
+  "https://d-nb.info/gnd/118611429",
+  "https://en.wikipedia.org/wiki/Bernard_Schultze"
+ ],
+ "sort_name": "Schultze",
+ "split_year": 2024,
+ "ort": "Köln",
+ "list_line": "Informel der Quadriga, später die Migofs",
+ "lead": "Maler des Informel und Mitglied der Frankfurter Künstlergruppe Quadriga, später bekannt für seine „Migofs“: Bild- und Figurenwesen aus Farbe, Draht und Stoff. Ab 1968 lebte er in Köln. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Hochschule für Kunsterziehung Berlin 1934–1939, unter anderem bei Willy Jaeckel, dazu Kunstakademie Düsseldorf"
+  ],
+  [
+   "Wirkungsort",
+   "Frankfurt am Main ab 1947, Köln ab 1968"
+  ],
+  [
+   "Werkphasen",
+   "Informel ab 1951; Reliefs ab Mitte der 1950er Jahre, „Tabuskris“ ab 1957; Migofs ab Anfang der 1960er Jahre als Bilder, Reliefs und Figuren; große Aquarelle ab den 1970er Jahren, große Leinwände in den 1980er Jahren"
+  ],
+  [
+   "Kreis",
+   "Quadriga (1952) mit Karl Otto Götz, Otto Greis und Heinz Kreutz; documenta II (1959), III (1964) und 6 (1977)"
+  ],
+  [
+   "Familie",
+   "ab 1955 verheiratet mit der Malerin Ursula Schultze-Bluhm (1921–1999)"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines gefunden"
+  ],
+  [
+   "Nachlass",
+   "Van Ham Art Estate, Köln, führt Schultze unter seinen Künstlern"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; Bilder der 1950er Jahre bis {max_hammer} €",
+ "absatzmarkt": "Köln (Van Ham)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Bilder der 1950er Jahre bis {max_hammer} €",
+ "kurz": "Von {period} ließen sich {n_lots} Lose belegen, {n_house1} davon bei {house1} in Köln. {n_sold} fanden einen Käufer. Die mittlere Hälfte der Gemälde-Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lag „Penthesilea“ (1954) mit {max_hammer} € bei {house1} im Juni 2024, dreimal so hoch wie die Schätzung von 20.000 €. Die seltenen Bilder der 1950er Jahre bringen deutlich mehr als die späten großen Leinwände.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“ (1954), {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_house1} von {n_lots}",
+   "Losen bei {house1} in Köln"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend ist die Werkphase. Die zwei belegten Bilder aus den 1950er Jahren erzielten die höchsten Preise: „Penthesilea“ (1954, Öl und Collage auf Hartfaser) 60.000 € und „Jazz“ (1953) 28.000 €, beide bei Van Ham im Juni 2024 und weit über der Schätzung. Die späten großen Bilder der 1980er bis 2000er Jahre lagen bei Van Ham zwischen 7.000 und 28.000 €, im Median bei 10.000 €.",
+   "Auch das Format zählt. Die Leinwände ab 150 cm Seitenlänge brachten bei Van Ham 8.000 bis 28.000 €, am meisten „Auf der Waage des Abenteuers“ (1983, 250 × 190 cm) mit 28.000 € und „wie ein Brückenschlag“ (1995, 200 × 260 cm) mit 20.000 €. Zwei Bilder um 120 × 100 cm lagen bei je 7.000 €.",
+   "Migof-Figuren aus Draht und Stoff brachten 2024 in Online-Auktionen 1.100 und 1.400 €, die große Skulptur „Moosmauer/Mooswand“ (1984, 225 × 210 cm) 2023 18.000 €. Bei Van Ham fiel der Zuschlag bei 7 von 14 Losen genau auf die untere Schätzung.",
+   "Lempertz verkaufte 2021 und 2023 zwei Werke für 7.500 und 6.200 €; Technik und Maße ließen sich dort nicht prüfen. Bei Stahl in Hamburg kamen kleinere Arbeiten zum Aufruf: Aquarelle und eine Bleistiftarbeit für rund 1.500 und 2.400 €, das Ölbild „Vogelhochzeit“ (2001, 100 × 80 cm) für rund 3.500 €, eine kleine Bronze für rund 500 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 % bei Differenzbesteuerung, bei Regelbesteuerung 27 % plus Umsatzsteuer auf Zuschlag und Aufgeld (bei „Migof aus den Fugen“ 19 %); bei Lempertz 25 % (2021) und 26 % (2023); bei Stahl 22 % plus Umsatzsteuer auf das Aufgeld. Bei Van Ham kommt laut Losseiten die Folgerechtsabgabe hinzu.",
+  "spitzen": "Ketterer in München verkaufte im Dezember 2020 das zweiteilige Bild „Walpurgis-Tag“ (1989) für 65.000 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "65.000"
+ ],
+ "absatz": {
+  "text": [
+   "Schultze wird vor allem in Köln gehandelt, wo er ab 1968 lebte. Von {n_lots} belegten Losen kamen {n_house1} bei {house1} zum Aufruf, darunter alle Zuschläge über 10.000 €. Van Ham führt Schultze unter den Künstlern seines Art Estate. Auf den Online-Seiten des Hauses stehen zahlreiche weitere Schultze-Lose, deren Auktionsdatum sich nicht belegen ließ; sie fehlen in Tabelle und Kennzahlen.",
+   "Lempertz in Köln verkaufte 2021 und 2023 je ein Werk. Stahl in Hamburg bot von 2022 bis 2026 sechs Lose an, meist Arbeiten auf Papier; eine große Bleistiftarbeit von 1982 blieb im September 2025 ohne Ergebnis und wurde im März 2026 verkauft.",
+   "Ketterer in München verkaufte frühere Hauptwerke; aus der Zeit ab 2021 ließ sich dort kein Ergebnis mit Datum belegen."
+  ],
+  "liquiditaet": "Gut, mit Vorbehalt. {sold_rate} Losen fanden einen Käufer; ohne Ergebnis blieben nur zwei Papierarbeiten bei Stahl. Unverkaufte Online-Lose bei Van Ham ließen sich meist nicht datieren und fehlen deshalb, darunter das Relief „O-imb“ (1958)."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Werkphase",
+    "Die Datierung entscheidet über den Preis. Die beiden belegten Bilder der 1950er Jahre, „Penthesilea“ (1954, mit Collage) und „Jazz“ (1953), sind auf Hartfaser gemalt. Späte Bilder sind meist große Leinwände; viele Titel enthalten das Wort „Migof“."
+   ],
+   [
+    "Migof-Objekte",
+    "Die Figuren bestehen aus Draht und Textilien, farbig gefasst; größere Arbeiten zusätzlich aus Holz und Stoff, so die Van-Ham-Beschreibungen. Bei solchen Objekten auf den Zustand von Stoff und Farbe achten."
+   ],
+   [
+    "Bronzen und Druckgrafik",
+    "Es gibt kleine Bronzen wie den „Hornstachel-Migof“ (1975/76) sowie Radierungen und Farbradierungen in Auflage, etwa die Folge „Migof-Gestrüpp 1–6“ (1981) oder die Mappe „Im Sieb die gelbroten Körner“ (1972) mit sechs Farbradierungen. Solche Blätter nicht mit Unikaten vergleichen."
+   ],
+   [
+    "Nicht verwechseln",
+    "Seine Frau Ursula Schultze-Bluhm (1921–1999) war ebenfalls Malerin. Bei Angeboten auf den vollen Namen achten."
+   ],
+   [
+    "Kein Werkverzeichnis",
+    "Ein Werkverzeichnis ließ sich nicht finden. Umso wichtiger sind Herkunft, Ausstellungen und Literatur, die die Auktionshäuser in ihren Losbeschreibungen nennen."
+   ]
+  ],
+  "preis_drueckt": "Kleine Formate und Papierarbeiten: Aquarelle und Zeichnungen brachten bei Stahl rund 1.500 und 2.400 €, und eine Arbeit fand erst im zweiten Anlauf einen Käufer. Bei Objekten aus Draht und Stoff drückt ein schlechter Zustand den Preis.",
+  "werkverzeichnis": "Keines gefunden. Van Ham Art Estate in Köln führt Schultze unter den Künstlern, deren Nachlass es vertritt."
+ },
+ "leben": {
+  "text": [
+   "Bernard Schultze, eigentlich Bernhard, wurde am 31. Mai 1915 in Schneidemühl in Westpreußen geboren, dem heutigen Piła in Polen. 1921 zog die Familie nach Berlin. Von 1934 bis 1939 studierte er an der Hochschule für Kunsterziehung in Berlin, unter anderem bei Willy Jaeckel, und an der Kunstakademie Düsseldorf. Im Krieg war er Soldat in Russland und Afrika; 1944 verbrannte sein frühes Werk bei einem Luftangriff auf Berlin.",
+   "1947 ließ er sich in Frankfurt am Main nieder. Nach einer Reise nach Paris 1951 malte er abstrakt, im Sinne des Tachismus und Informel. Im Dezember 1952 stellte er mit Karl Otto Götz, Otto Greis und Heinz Kreutz in der Zimmergalerie Franck in Frankfurt aus; die vier wurden als Quadriga bekannt. 1955 heiratete er die Malerin Ursula Bluhm. Ab Mitte der 1950er Jahre klebte er Materialien auf die Leinwand und schuf Reliefs, ab 1957 die „Tabuskris“.",
+   "Anfang der 1960er Jahre entstanden die ersten „Migofs“: Mischwesen aus Farbe, Draht, Stoff und Kunststoff, als Bilder, Reliefs und freistehende Figuren. Er war auf der documenta II (1959), III (1964) und 6 (1977) vertreten. 1968 zog er nach Köln. Ab den 1970er Jahren malte er große Aquarelle, in den 1980er Jahren wieder große Leinwände.",
+   "Er erhielt unter anderem den Kunstpreis der Stadt Köln (1969), den Lovis-Corinth-Preis (1986) und die Stefan-Lochner-Medaille der Stadt Köln (1990). 1972 wurde er Mitglied der Akademie der Künste in Berlin. Bernard Schultze starb am 14. April 2005 in Köln."
+  ],
+  "museen": "Laut Neuer Deutscher Biographie unter anderem Städel Museum und Museum für Moderne Kunst in Frankfurt, Museum Ludwig Köln („Migof-Ursula-Ahnentafel“, 1963), Wilhelm-Hack-Museum Ludwigshafen und Hamburger Kunsthalle. Die Tate in London besitzt zwei Bilder von 1953.",
+  "timeline": [
+   [
+    "1915",
+    "geboren in Schneidemühl (Westpreußen)"
+   ],
+   [
+    "1934",
+    "Studium in Berlin (bis 1939), auch in Düsseldorf"
+   ],
+   [
+    "1944",
+    "frühes Werk bei einem Luftangriff auf Berlin verbrannt"
+   ],
+   [
+    "1947",
+    "Umzug nach Frankfurt am Main"
+   ],
+   [
+    "1952",
+    "Ausstellung der Quadriga in der Zimmergalerie Franck, Frankfurt"
+   ],
+   [
+    "1955",
+    "Heirat mit der Malerin Ursula Bluhm"
+   ],
+   [
+    "1959",
+    "documenta II (auch 1964 und 1977)"
+   ],
+   [
+    "um 1960",
+    "erste Migofs"
+   ],
+   [
+    "1968",
+    "Umzug nach Köln"
+   ],
+   [
+    "1986",
+    "Lovis-Corinth-Preis"
+   ],
+   [
+    "2005",
+    "gestorben in Köln"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Informel der 1950er Jahre",
+   "d": "Tachistische Bilder, Reliefs und Tabuskris aus der Frankfurter Zeit. Selten im Handel und am teuersten: zwei Zuschläge von 28.000 und 60.000 €.",
+   "bsp": "„Penthesilea“ (1954), Van Ham 2024: {max_hammer} €"
+  },
+  {
+   "t": "Große Bilder der 1980er bis 2000er Jahre",
+   "d": "Großformatige, farbige Leinwände, viele mit „Migof“ im Titel. Das breite Angebot: neun Zuschläge bei Van Ham zwischen 7.000 und 28.000 €."
+  },
+  {
+   "t": "Migof-Objekte",
+   "d": "Figuren und Skulpturen aus Draht, Stoff, Holz und Farbe, dazu kleine Bronzen. Kleine Figuren brachten 1.100 und 1.400 €, die große „Moosmauer/Mooswand“ 18.000 €."
+  },
+  {
+   "t": "Aquarelle, Zeichnungen und Druckgrafik",
+   "d": "Aquarelle und Zeichnungen brachten bei Stahl rund 1.500 und 2.400 €. Radierungen und Farbradierungen gibt es in Auflage; für sie ließ sich kein Ergebnis mit Datum belegen."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Bernard Schultze wert?",
+   "a": "Gemälde brachten von {period} meist {q1_all} bis {q3_all} € Zuschlag, der Median lag bei {med_all} €. Die späten großen Bilder lagen bei Van Ham zwischen 7.000 und 28.000 €. Seltene Bilder aus den 1950er Jahren erzielten deutlich mehr, „Penthesilea“ (1954) {max_hammer} €."
+  },
+  {
+   "q": "Was ist ein Migof?",
+   "a": "So nannte Schultze ab Anfang der 1960er Jahre seine Bild- und Figurenwesen. Es gibt sie als Gemälde, als Reliefs und als Figuren aus Draht, Stoff und Farbe, dazu kleine Bronzen. Das Wort steht in vielen Titeln, etwa „Lumpen-Migof“ (1985) oder „Heuschreck-Migof“ (1995)."
+  },
+  {
+   "q": "Wo verkauft man einen Schultze?",
+   "a": "Die meisten und die höchsten belegten Verkäufe liefen bei {house1} in Köln. Kleinere Arbeiten verkaufte auch Stahl in Hamburg, Lempertz in Köln zwei Bilder."
+  },
+  {
+   "q": "Gibt es ein Werkverzeichnis?",
+   "a": "Ein Werkverzeichnis ließ sich nicht finden. Umso wichtiger sind Herkunft, Ausstellungen und Literatur. Van Ham Art Estate führt Schultze unter den Künstlern, deren Nachlass es vertritt."
+  },
+  {
+   "q": "Was bringen Aquarelle und Grafik?",
+   "a": "Aquarelle und Zeichnungen brachten bei Stahl rund 1.500 bis 2.400 € Zuschlag. Für Radierungen fand sich kein Ergebnis mit belegbarem Datum."
+  },
+  {
+   "q": "Was zahlt der Käufer zusätzlich zum Zuschlag?",
+   "a": "Bei Van Ham 32 % Aufgeld, bei Regelbesteuerung 27 % plus Umsatzsteuer. Bei Lempertz 25 % (2021) und 26 % (2023), bei Stahl 22 % plus Umsatzsteuer auf das Aufgeld."
+  }
+ ],
+ "methodik_extra": "Van Ham: Ergebnisse mit Aufgeld von den Losseiten des Hauses (englische Archivseiten und Seiten der Online-Auktionen), mit 32 % zurückgerechnet; alle Zuschläge ergeben runde Beträge. „Migof aus den Fugen“ lief mit Regelbesteuerung (27 % Aufgeld plus 19 % Umsatzsteuer). Die Online-Losseiten nennen meist weder Auktion noch Datum; Datum und Auktion stammen dann von veryimportantlot.com, bei Online-Auktionen gilt der letzte Tag. Bei Live-Auktionen nennt der Kopf der Losseite den ersten Auktionstag; „Migof aus den Fugen“ ist wie die Nachbarlose 540 und 542 auf den 6.6.2024 datiert, „Moosmauer/Mooswand“ und „Lumpen-Migof“ wie Los 474 derselben Auktion auf den 5.6.2023 (veryimportantlot.com nennt den 6.6.). Lempertz: Ergebnisse mit Aufgeld aus dem Künstlerverzeichnis (÷ 1,25 für 2021, ÷ 1,26 für 2023), Datum aus der Ergebnisübersicht; Losseiten nicht abrufbar, Technik und Maße fehlen, beide Lose sind als Gemälde gezählt, und das Verzeichnis nennt nur den unteren Schätzwert. Stahl zeigt den Erlös mit Aufgeld (22 % plus Umsatzsteuer = 26,18 %, auf volle hundert Euro gerundet); die Zuschläge sind daraus zurückgerechnet und geschätzt. Die Stahl-Auktion vom März 2026 ist auf den 7. März datiert (Schmuck und Kunst an zwei Tagen, Kunst laut Titel am zweiten). Nicht aufgenommen: zahlreiche weitere Van-Ham-Lose seit 2021, deren Auktion und Datum sich nicht belegen ließen, darunter Zuschläge für „Himmelfahrt der Kerbtiere“, „Migof-Raumsturz I“ und Druckgrafik; Ketterer-Ergebnisse ohne Datum; ein Los bei Karl & Faber ohne Ergebnis; eine Farbradierung bei Mehlis (2024), deren Preisangabe sich nicht als Zuschlag prüfen ließ; Lose vor 2021. Die Van-Ham-Künstlerübersicht (mindestens zehn Seiten) war nur zur ersten Seite abrufbar.",
+ "quellen": [
+  {
+   "t": "Van Ham, Künstlerseite Bernard Schultze (Ergebnisse mit Aufgeld)",
+   "u": "https://www.van-ham.com/en/artist/bernard-schultze.html"
+  },
+  {
+   "t": "Van Ham Art Estate (Schultze unter den vertretenen Künstlern)",
+   "u": "https://www.van-ham.com/en/art-store/van-ham-art-estate.html"
+  },
+  {
+   "t": "Van Ham, Kataloge und Ergebnisse 2024",
+   "u": "https://van-ham.com/en/auctions/auctions-and-results/catalogues-and-results-2024-van-ham-kunstauktionen.html"
+  },
+  {
+   "t": "Van Ham, Online-Auktion: „O-imb“ (1958), unverkauft",
+   "u": "https://auction.van-ham.com/en/bernard-schultze-o-imb--id-48178-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A500_3 „Moosmauer/Mooswand“ (Los 461)",
+   "u": "https://veryimportantlot.com/en/lot/view/bernard-schultze-964636"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1215 „Migof“ (Los 69, 18.4.2024)",
+   "u": "https://veryimportantlot.com/en/lot/view/bernard-schultze-migofbernard-schultze-migof-1190156"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A1217 „Migof“ (Los 129, 2.5.2024)",
+   "u": "https://veryimportantlot.com/en/lot/view/bernard-schultze-migofbernard-schultze-migof-1208346"
+  },
+  {
+   "t": "veryimportantlot.com, Stahl September 2025, Los 385 „Vogelhochzeit“ (27.9.2025, Startpreis)",
+   "u": "https://veryimportantlot.com/en/lot/view/bernard-schultze-schneidemuhl-1915-koln-2005-1469691"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Bernard Schultze (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/schultze-bernard.html"
+  },
+  {
+   "t": "Lempertz, Übersicht der Auktionsergebnisse (Auktionsdaten)",
+   "u": "https://www.lempertz.com/en/auctions/sale-results.html"
+  },
+  {
+   "t": "Auktionshaus Stahl, Künstlerseite Bernard Schultze",
+   "u": "https://auktionshaus-stahl.de/en/artist/8949-bernard-schultze"
+  },
+  {
+   "t": "Auktionshaus Stahl, Katalog 268, März 2026 („6 and 7 March 2026: Jewellery and Art Auctions“)",
+   "u": "https://www.auktionshaus-stahl.de/en/catalogue/268-art-of-the-20th-and-21st-century/30"
+  },
+  {
+   "t": "Ketterer Kunst, Künstlerseite Bernard Schultze mit verkauften Werken (Auktion 513, „Walpurgis-Tag“: 65.000 €)",
+   "u": "https://www.kettererkunst.com/bio/BernardSchultze-1915-2005.php"
+  },
+  {
+   "t": "Ketterer Kunst, Auktion 513 (Datum 11.12.2020, Losseite Fritz Winter)",
+   "u": "https://kettererkunst.de/kunst/kd/details.php?anummer=513&obnr=120002770"
+  },
+  {
+   "t": "Ketterer Kunst, Lexikon: Gruppe Quadriga",
+   "u": "https://www.kettererkunst.com/dict/gruppe-quadriga.php"
+  },
+  {
+   "t": "Peter Prange: Schultze, Bernard. In: Neue Deutsche Biographie 23 (2007)",
+   "u": "https://www.deutsche-biographie.de/pnd118611429.html"
+  },
+  {
+   "t": "Wikipedia (englisch): Bernard Schultze",
+   "u": "https://en.wikipedia.org/wiki/Bernard_Schultze"
+  },
+  {
+   "t": "Städel Museum, Sammlung: Bernard Schultze",
+   "u": "https://sammlung.staedelmuseum.de/en/person/schultze-bernard"
+  },
+  {
+   "t": "Tate: Bernard Schultze",
+   "u": "https://tate.org.uk/art/artists/bernard-schultze-2277"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2021-12-01",
+   "sale": "Modern, Post War & Contemporary",
+   "lot": "369",
+   "title": "ein Wolken-Wurm-Migof",
+   "year": "2002",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 119,
+   "w": 100,
+   "lo": 7000,
+   "hi": 9000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-ein-wolken-wurm-migof--id-38234-item.html",
+   "note": "Losseite: 9.240 € inkl. Aufgeld ÷ 1,32 = 7.000 €. Datum 01.12.2021 und „Sold € 7 000“ laut veryimportantlot.com https://veryimportantlot.com/en/lot/view/ein-wolken-wurm-migof-660066."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern | Post War | Contemporary | Galerie Michael Schultz",
+   "lot": "222",
+   "title": "wie ein Brückenschlag",
+   "year": "1995",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 200,
+   "w": 260,
+   "lo": 20000,
+   "hammer": 20000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/bernard-schultze/wie-ein-brueckenschlag.html",
+   "note": "Losseite: „on June 1, 2022“, Los 222, 26.400 € inkl. Aufgeld ÷ 1,32 = 20.000 €; Schätzung dort nur „€ 20.000“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern | Post War | Contemporary | Galerie Michael Schultz",
+   "lot": "224",
+   "title": "Heuschreck-Migof",
+   "year": "1995",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120,
+   "w": 100,
+   "lo": 7000,
+   "hi": 9000,
+   "hammer": 7000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-heuschreck-migof--id-45880-item.html",
+   "note": "Losseite: „Auction | 01.06.2022“, 9.240 € inkl. Aufgeld ÷ 1,32 = 7.000 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern | Post War | Contemporary | Galerie Michael Schultz",
+   "lot": "225",
+   "title": "der Unheil-Migof",
+   "year": "1996",
+   "tech": "Öl (Grisaille) auf Leinwand",
+   "medium": "lw",
+   "h": 160,
+   "w": 100,
+   "lo": 8000,
+   "hi": 12000,
+   "hammer": 11000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-der-unheil-migof--id-45881-item.html",
+   "note": "Losseite: „Auction | 01.06.2022“, 14.520 € inkl. Aufgeld ÷ 1,32 = 11.000 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-05",
+   "sale": "500 Modern | Post War | Contemporary Art",
+   "lot": "461",
+   "title": "Moosmauer/Mooswand",
+   "year": "1984",
+   "tech": "Bemalte Skulptur, beidseitig überarbeitet, Öl, Holz, Draht, Stoff; 225 × 210 × 70 cm",
+   "medium": "skulptur",
+   "h": 225,
+   "w": 210,
+   "lo": 18000,
+   "hi": 25000,
+   "hammer": 18000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-moosmauer-mooswand--id-56878-item.html",
+   "note": "Losseite: 23.760 € inkl. Aufgeld ÷ 1,32 = 18.000 €. veryimportantlot.com (https://veryimportantlot.com/en/lot/view/bernard-schultze-964636) führt das Los in A500_3 am 6.6.2023; Van Ham nennt für Los 474 derselben Auktion den 5.6.2023 (Losseite Karl Fred Dahmen, Objektkasten grün 3 Flaschen), dieses Datum gilt hier."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-06-05",
+   "sale": "500 Modern | Post War | Contemporary Art",
+   "lot": "462",
+   "title": "Lumpen-Migof",
+   "year": "1985",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 200,
+   "w": 140,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 10000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-lumpen-migof--id-56879-item.html",
+   "note": "Losseite: 13.200 € inkl. Aufgeld ÷ 1,32 = 10.000 €. Datum über das Nachbarlos 461 derselben Auktion (veryimportantlot.com https://veryimportantlot.com/en/lot/view/bernard-schultze-964637, Los 462, gespeicherte Kopie ohne Datum)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-11-29",
+   "sale": "Evening Sale, Modern, Post War & Contemporary",
+   "lot": "517",
+   "title": "heiteres Inferno",
+   "year": "1993",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 150,
+   "w": 200,
+   "lo": 10000,
+   "hi": 15000,
+   "hammer": 16000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-heiteres-inferno--id-61402-item.html",
+   "note": "Losseite: „Auction | 29.11.2023“ (Beginn der Auktion), 21.120 € inkl. Aufgeld ÷ 1,32 = 16.000 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-01-25",
+   "sale": "Online-Auktion",
+   "lot": "11",
+   "title": "Migofs aus Farbe und Luft",
+   "year": "2001",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 140,
+   "w": 140,
+   "lo": 8000,
+   "hi": 12000,
+   "hammer": 8000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-migofs-aus-farbe-und-luft--id-63569-item.html",
+   "note": "Losseite: 10.560 € inkl. Aufgeld ÷ 1,32 = 8.000 €. Datum 25.01.2024 laut veryimportantlot.com https://veryimportantlot.com/en/lot/view/bernard-schultze-migofs-aus-farbe-und-luft-1139071 (passt zum Ende von A1204 German Post War, 17.–25.1.2024)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-04-18",
+   "sale": "A1215 Abstraction to Figuration. 70 Works from a Rhenish Collection",
+   "lot": "69",
+   "title": "Migof",
+   "tech": "Draht und Textilien, farbig gefasst; 70 × 41 × 16 cm",
+   "medium": "skulptur",
+   "h": 70,
+   "w": 41,
+   "lo": 1200,
+   "hi": 1800,
+   "hammer": 1400,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-migof--id-65154-item.html",
+   "note": "Losseite: 1.848 € inkl. Aufgeld ÷ 1,32 = 1.400 €. Auktion und Datum laut veryimportantlot.com https://veryimportantlot.com/en/lot/view/bernard-schultze-migofbernard-schultze-migof-1190156 (Los 69, gleiche Maße und Schätzung)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-02",
+   "sale": "A1217 The Sense of Abstraction",
+   "lot": "129",
+   "title": "Migof",
+   "tech": "Draht und Textilien, farbig gefasst; ca. 62 × 35 × 25 cm",
+   "medium": "skulptur",
+   "h": 62,
+   "w": 35,
+   "lo": 1200,
+   "hi": 1800,
+   "hammer": 1100,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-migof--id-66499-item.html",
+   "note": "Losseite: 1.452 € inkl. Aufgeld ÷ 1,32 = 1.100 €. Auktion und Datum laut veryimportantlot.com https://veryimportantlot.com/en/lot/view/bernard-schultze-migofbernard-schultze-migof-1208346 (Los 129, gleiche Maße und Schätzung)."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-06",
+   "sale": "517 Modern | Post War | Contemporary",
+   "lot": "16",
+   "title": "Penthesilea",
+   "year": "1954",
+   "tech": "Öl und Collage auf Hartfaser",
+   "medium": "karton",
+   "h": 137.5,
+   "w": 104,
+   "lo": 20000,
+   "hammer": 60000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/bernard-schultze/penthesilea.html",
+   "note": "Losseite: „on June 6, 2024“, Los 16, 79.200 € inkl. Aufgeld ÷ 1,32 = 60.000 €; Schätzung dort nur „€ 20.000“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-06",
+   "sale": "517 Modern | Post War | Contemporary",
+   "lot": "540",
+   "title": "Jazz",
+   "year": "1953",
+   "tech": "Öl auf Hartfaserplatte",
+   "medium": "karton",
+   "h": 72.5,
+   "w": 93,
+   "lo": 5000,
+   "hammer": 28000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/bernard-schultze/jazz.html",
+   "note": "Losseite: „on June 6, 2024“, Los 540, 36.960 € inkl. Aufgeld ÷ 1,32 = 28.000 €; Schätzung dort nur „€ 5.000“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-06",
+   "sale": "517 Modern | Post War | Contemporary",
+   "lot": "542",
+   "title": "Auf der Waage des Abenteuers",
+   "year": "1983",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 250,
+   "w": 190,
+   "lo": 15000,
+   "hammer": 28000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/bernard-schultze/auf-der-waage-des-abenteuers.html",
+   "note": "Losseite: „on June 6, 2024“, Los 542, 36.960 € inkl. Aufgeld ÷ 1,32 = 28.000 €; Schätzung dort nur „€ 15.000“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-06-06",
+   "sale": "517 Modern | Post War | Contemporary",
+   "lot": "543",
+   "title": "Migof aus den Fugen",
+   "year": "1993",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 160,
+   "w": 140,
+   "lo": 8000,
+   "hi": 12000,
+   "hammer": 8000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/bernard-schultze-migof-aus-den-fugen--id-67092-item.html",
+   "note": "Losseite: 12.091 € inkl. Aufgeld, Regelbesteuerung (27 % Aufgeld plus 19 % USt auf Zuschlag und Aufgeld): 8.000 × 1,27 × 1,19 = 12.090 → 8.000 €. Kopf der Seite „Evening Sale … Auction | 05.06.2024“ (Beginn der Auktion); datiert wie die Nachbarlose 540 und 542, für die Van Ham den 6.6.2024 nennt."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2021-06-18",
+   "sale": "1178 Moderne und Zeitgenössische Kunst – Day Sale",
+   "lot": "317",
+   "title": "Der Götter Dämmerung",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 6000,
+   "hammer": 7500,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/schultze-bernard.html",
+   "note": "Künstlerverzeichnis: 9.375 € inkl. Aufgeld ÷ 1,25 (2021) = 7.500 €; Schätzung dort nur „6.000 €“. Datum laut Ergebnisübersicht https://www.lempertz.com/en/auctions/sale-results.html (Auktion 1178, 18.06.2021; nur aus einer Zusammenfassung der Seite). Losseite nicht abrufbar; Technik und Maße offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-07",
+   "sale": "1224 Day Sale – Zeitgenössische Kunst",
+   "lot": "355",
+   "title": "Fafnir's Höhle I",
+   "tech": "Technik nicht angegeben",
+   "medium": "lw",
+   "lo": 5000,
+   "hammer": 6200,
+   "status": "v",
+   "tech_offen": true,
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/schultze-bernard.html",
+   "note": "Künstlerverzeichnis: 7.812 € inkl. Aufgeld ÷ 1,26 = 6.200 €; Schätzung dort nur „5.000 €“. Datum laut Ergebnisübersicht „07.06.2023“. Losseite nicht abrufbar; Technik offen; medium 'lw' nur Platzhalter."
+  },
+  {
+   "house": "Stahl",
+   "date": "2022-05-07",
+   "sale": "Kunst und Antiquitäten (Katalog 170)",
+   "lot": "724",
+   "title": "Hornstachel-Migof",
+   "year": "1975/76",
+   "tech": "Bronze, dunkelbraun patiniert, H. 16 cm",
+   "medium": "skulptur",
+   "h": 16,
+   "w": 11,
+   "hammer": 500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/103390-bernard-schultze-hornstachel-migof",
+   "note": "Losseite: Proceeds 600 € ÷ 1,2618 = 476 → ca. 500 € (450 € ergäbe ebenfalls 600 €). Auktion „6 and 7 May 2022: Jewellery and Watches - Art and Antiques“; Kunst laut Katalogtitel am 7.5.2022."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "Kunst des 20. und 21. Jahrhunderts (Katalog 242)",
+   "lot": "385",
+   "title": "Vogelhochzeit",
+   "year": "2001",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 80,
+   "hammer": 3500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/112245-bernard-schultze-vogelhochzeit",
+   "note": "Losseite: Proceeds 4.400 € ÷ 1,2618 = 3.487 → ca. 3.500 € (3.500 × 1,2618 = 4.416 → 4.400). Startpreis laut veryimportantlot.com 5.000 € (https://veryimportantlot.com/en/lot/view/bernard-schultze-schneidemuhl-1915-koln-2005-1469691, Datum 27.09.2025); der Erlös liegt darunter, vermutlich Nachverkauf."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "Kunst des 20. und 21. Jahrhunderts (Katalog 242)",
+   "lot": "386",
+   "title": "Wie eine Erzählung",
+   "year": "1982",
+   "tech": "Bleistift auf Papier auf Leinwand",
+   "medium": "papier",
+   "h": 230,
+   "w": 142,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/bernard-schultze-schneidemuhl-1915-koln-2005-1469692",
+   "note": "veryimportantlot.com: Los 386, 27.09.2025, kein Ergebnis. Im März 2026 erneut bei Stahl (Los 368, Erlös 3.000 €)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2025-09-27",
+   "sale": "Kunst des 20. und 21. Jahrhunderts (Katalog 242)",
+   "lot": "387",
+   "title": "Vielleicht aus einem Fenster",
+   "year": "1981",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "h": 60.5,
+   "w": 42,
+   "status": "n",
+   "url": "https://www.auktionshaus-stahl.de/en/article/112244-bernard-schultze-vielleicht-aus-einem-fenster",
+   "note": "Losseite ohne Erlös; Startpreis laut veryimportantlot.com 2.000 € (https://veryimportantlot.com/en/lot/view/bernard-schultze-schneidemuhl-1915-koln-2005-1469693, 27.09.2025)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "Kunst des 20. und 21. Jahrhunderts (Katalog 268)",
+   "lot": "368",
+   "title": "Wie eine Erzählung",
+   "year": "1982",
+   "tech": "Bleistift auf Papier auf Leinwand",
+   "medium": "papier",
+   "h": 230,
+   "w": 142,
+   "hammer": 2400,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/111875-bernard-schultze-wie-eine-erzaehlung",
+   "note": "Losseite: Proceeds 3.000 € ÷ 1,2618 = 2.378 → ca. 2.400 € (2.400 × 1,2618 = 3.028 → 3.000). Auktion „6 and 7 March 2026: Jewellery and Art Auctions“; Kunst am zweiten Tag angenommen (Reihenfolge im Titel, wie September 2025 laut veryimportantlot.com)."
+  },
+  {
+   "house": "Stahl",
+   "date": "2026-03-07",
+   "sale": "Kunst des 20. und 21. Jahrhunderts (Katalog 268)",
+   "lot": "370",
+   "title": "Leichte Brise 1",
+   "year": "2002",
+   "tech": "Aquarell",
+   "medium": "papier",
+   "h": 70.5,
+   "w": 49.5,
+   "hammer": 1500,
+   "status": "v",
+   "est_hammer": true,
+   "url": "https://www.auktionshaus-stahl.de/en/article/113519-bernard-schultze-light-breeze-1",
+   "note": "Losseite: Proceeds 1.900 € ÷ 1,2618 = 1.506 → ca. 1.500 € (1.500 × 1,2618 = 1.893 → 1.900). Datum wie Los 368."
+  }
+ ]
+}
