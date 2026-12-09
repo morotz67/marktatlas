@@ -1,0 +1,879 @@
+{
+ "slug": "peter-herkenrath",
+ "name": "Peter Herkenrath",
+ "status": "published",
+ "region": "rhein",
+ "stand": "2026-12-09",
+ "birth": {
+  "date": "1900-04-18",
+  "place": "Köln",
+  "text": "18. April 1900 Köln"
+ },
+ "death": {
+  "date": "1992-11-13",
+  "place": "Mainz",
+  "text": "13. November 1992 Mainz"
+ },
+ "same_as": [
+  "https://de.wikipedia.org/wiki/Peter_Herkenrath_(Maler)",
+  "https://d-nb.info/gnd/118549642",
+  "https://www.wikidata.org/wiki/Q2075651"
+ ],
+ "sort_name": "Herkenrath",
+ "split_year": 2024,
+ "ort": "Köln",
+ "list_line": "Kölner Maler, von der Figur zum Informel",
+ "lead": "Kölner Maler, der sich das Malen selbst beibrachte und lange nebenher das Textilunternehmen der Familie leitete. In den 1930er und 1940er Jahren malte er Menschen im Alltag, danach abstrakte Bilder, die zum Informel gezählt werden. 1959 war er auf der documenta II vertreten. Diese Seite fasst zusammen, was seine Bilder im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Als Maler Autodidakt; 1920–1923 Studium der Volkswirtschaft und Rechtswissenschaft an der Universität Köln"
+  ],
+  [
+   "Wirkungsort",
+   "Köln; ab 1965 zweiter Wohnsitz in Cipressa an der ligurischen Küste"
+  ],
+  [
+   "Werkphasen",
+   "Figürliche Bilder in den 1930er und 1940er Jahren, danach Abstraktion (Informel) mit Serien wie „Strukturen“ und „Mauerbilder“"
+  ],
+  [
+   "Kreis und Ämter",
+   "Gründer der Rheinischen Künstlergemeinschaft Köln (1945), Vorsitzender der Neuen Rheinischen Sezession (1952–1955), Mitglied im Deutschen und im Westdeutschen Künstlerbund"
+  ],
+  [
+   "Lehre",
+   "Professor an der Kunstakademie Karlsruhe 1961–1965"
+  ],
+  [
+   "Werkverzeichnis",
+   "keines gefunden; Monografie von Toni Feldenkirchen (1978)"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag; frühe figürliche Bilder bis {max_hammer} €",
+ "absatzmarkt": "Köln (Van Ham, vor allem online)",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, frühe figürliche Bilder bis {max_hammer} €",
+ "kurz": "Von {period} ließen sich {n_lots} Lose belegen, {n_house1} davon bei {house1} in Köln. {n_sold} fanden einen Käufer. Die mittlere Hälfte der Gemälde-Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lag der „Lumpensammler“ (um 1930) mit {max_hammer} €. Die figürlichen Bilder bis 1950 brachten im Median mehr als doppelt so viel wie die Bilder ab 1955.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "{n_house1} von {n_lots}",
+   "Losen bei {house1} in Köln, die meisten in Online-Auktionen"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend ist die Werkphase. Die sieben Gemälde aus den Jahren bis 1950 brachten im Median 2.500 €, darunter „Kartoffel schälende Frau“ (um 1945–46, 2.600 €) und „Der Lesende“ (1947, 2.500 €). Die zwölf datierten Bilder ab 1955, von den abstrakten Strukturbildern bis zu den späten Bildern aus Cipressa, brachten im Median 1.000 €. Das höchste Ergebnis eines abstrakten Bildes erzielte „Struktur“ (1958) bei Lempertz mit 3.000 €.",
+   "Viele Bilder wurden genau zur unteren Schätzung zugeschlagen, 8 von 17 Gemälden mit Schätzung, darunter der „Lumpensammler“ und „Der Lesende“. Unter der unteren Schätzung blieben {below_est_old} von {n_est_old} Gemälde-Zuschlägen aus den Jahren {years_old} und {below_est_new} von {n_est_new} aus den Jahren {years_new}.",
+   "Schätzungen ab 5.000 € fanden keine Käufer. Bei Lempertz blieben 2023 zwei Bilder mit 5.000–7.000 € Schätzung ohne Ergebnis, bei Hampel 2021 das Bild „Ausgewogen“ (1989) mit derselben Schätzung. Eines der beiden Lempertz-Bilder, ein Ölbild von 1965 (120 × 90 cm), wurde im November 2025 bei Schops Turowski in Krefeld für 1.300 € zugeschlagen.",
+   "„Frau mit Brot“ (1939) brachte bei Van Ham 2015 noch 3.960 € mit Aufgeld. Ein Bild mit gleichem Titel, gleichem Jahr und fast gleichen Maßen erzielte dort 2025 einen Zuschlag von 1.500 € (1.980 € mit Aufgeld)."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld des Hauses: bei Van Ham 32 %, bei Regelbesteuerung 27 % plus Umsatzsteuer auf Zuschlag und Aufgeld; bei Lempertz 26 % (2023), bei Bassenge 25 %. Die Sätze stehen auf den Losseiten oder ergeben sich aus den veröffentlichten Ergebnissen. Schops Turowski nennt auf der Losseite den Zuschlag.",
+  "spitzen": "Vor 2021 lagen die höchsten Ergebnisse bei Van Ham deutlich höher: „Schirme I“ (1951) brachte 2015 34.320 € mit Aufgeld, „Der Frisör“ (1945) im Jahr 2020 12.540 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "34.320",
+  "12.540",
+  "3.960",
+  "1.980",
+  "1.320"
+ ],
+ "absatz": {
+  "text": [
+   "Herkenrath wird vor allem in Köln gehandelt. Von {n_lots} belegten Losen kamen {n_house1} bei {house1} zum Aufruf, 23 davon in reinen Online-Auktionen. Allein zwischen Oktober 2024 und April 2025 bot {house1} zwölf Lose an, viele laut Losseite aus Privatbesitz in Nordrhein-Westfalen.",
+   "Lempertz in Köln bot 2023 drei Bilder an; verkauft wurde nur „Struktur“ (1958). Hampel in München hatte seit 2021 vier Lose im Katalog, keines mit veröffentlichtem Ergebnis; das „Portrait Gustav Stein“ (1968) kam 2026 mit niedrigerer Schätzung erneut. Bassenge in Berlin verkaufte 2022 zwei Mischtechniken auf Karton.",
+   "Ergebnisse weiterer Häuser ließen sich nicht prüfen und fehlen in Tabelle und Kennzahlen, darunter Plückbaum in Bonn, Karbstein in Düsseldorf, Henry's und Karl & Faber."
+  ],
+  "liquiditaet": "Mittel. {sold_rate} Losen fanden einen Käufer, bei {house1} 23 von {n_house1}. Ohne Zuschlag blieben vor allem Bilder mit höheren Schätzungen bei Lempertz und Hampel."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Signatur",
+    "Vorn meist „Herkenrath“ unten rechts oder links, oft mit zweistelliger Jahreszahl wie „Herkenrath 50“ (Der Maler) oder „Herkenrath 84“. Auf der Rückseite „P Herkenrath“ oder „P. Herkenrath“, auf dem Keilrahmen teils „Herkenrath KÖLN“. Manche Bilder sind nur rückseitig signiert, etwa der „Lumpensammler“ und „Kartoffel schälende Frau“."
+   ],
+   [
+    "Ortsangabe Cipressa",
+    "Späte Bilder tragen rückseitig oft den Ort, etwa „Herkenrath Cipr. 1983“, „Herkenrath Cipressa 83 - 4“ oder „Cipr. 1989“. Herkenrath hatte ab 1965 einen zweiten Wohnsitz in Cipressa."
+   ],
+   [
+    "Monogramm und Nachlassstempel",
+    "Papierarbeiten tragen teils das Monogramm „P.H.“, so ein Selbstbildnis aus den 1970er Jahren (Van Ham 2025). Eine Gouache von 1947 trägt rückseitig einen Nachlassstempel (Hampel 2021)."
+   ],
+   [
+    "Galerieetiketten",
+    "Viele Bilder tragen rückseitig Etiketten von Galerien: Ferdinand Möller, Der Spiegel, Malchow und Boisserée in Köln, Vömel in Düsseldorf. Sie helfen bei der Herkunft. Das Bild „Gesichter“ (1947) hat laut Van Ham keine Signatur, aber Etiketten der Galerien Der Spiegel und Vömel."
+   ],
+   [
+    "Unikat oder Druck",
+    "Es gibt signierte Farblithografien mit unbekannter Auflage. Eine davon brachte bei Van Ham 2023 einen Zuschlag von 20 €. Solche Blätter nicht mit Gouachen oder Gemälden vergleichen."
+   ]
+  ],
+  "preis_drueckt": "Hohe Schätzungen: Bilder, die mit 5.000–7.000 € angeboten wurden, blieben ohne Zuschlag. Späte Bilder sind reichlich im Angebot. Bilder ohne Zuschlag kommen oft mit niedrigerer Schätzung wieder, so das „Portrait Gustav Stein“ bei Hampel (2024 und 2026).",
+  "werkverzeichnis": "Ein Werkverzeichnis ließ sich nicht finden, und keine der geprüften Losseiten nennt eines oder eine Expertise. Es gibt eine Monografie von Toni Feldenkirchen (1978) und Ausstellungskataloge, unter anderem zur Retrospektive im Museum Ludwig 1980.",
+  "provenienz": "Herkunftsangaben auf den Losseiten führen oft zu Kölner und Düsseldorfer Galerien der 1950er bis 1980er Jahre oder zu Privatsammlungen in Nordrhein-Westfalen. 1943 wurden Herkenraths Wohnung und Atelier bei einem Bombenangriff zerstört. Bei Bildern, die zwischen 1933 und 1945 den Besitzer wechselten, gehört die Herkunft geprüft."
+ },
+ "leben": {
+  "text": [
+   "Peter Herkenrath wurde am 18. April 1900 in Köln geboren. Er studierte 1920 bis 1923 Volkswirtschaft und Rechtswissenschaft an der Universität Köln. Malen brachte er sich selbst bei. 1923 trat er in die Textilfirma seines Vaters ein, ab 1932 leitete er sie zusammen mit seinem Bruder. Erst Ende der 1950er Jahre zog er sich aus dem Unternehmen zurück.",
+   "1933 zeigte der Kölnische Kunstverein seine erste Einzelausstellung. In dieser Zeit malte er figürlich, mit Anklängen an den Kubismus. 1943 zerstörte ein Bombenangriff Wohnung und Atelier. 1945 gründete er die Rheinische Künstlergemeinschaft Köln, von 1952 bis 1955 leitete er die Neue Rheinische Sezession.",
+   "Ab Mitte der 1940er Jahre wandte er sich der Abstraktion zu; figürliche Bilder wie „Der Maler“ entstanden noch um 1950. Serien nannte er „Strukturen“ und „Mauerbilder“, mit dick und reliefartig aufgetragener Farbe. 1958 erhielt er den Karl-Ernst-Osthaus-Preis der Stadt Hagen, 1959 den Villa-Romana-Preis und den Großen Kunstpreis der Stadt Köln. Im selben Jahr war er auf der documenta II in Kassel vertreten.",
+   "1961 verbrachte er ein Jahr in der Villa Massimo in Rom. Von 1961 bis 1965 war er Professor an der Kunstakademie Karlsruhe. Ab 1965 lebte er zeitweise in Cipressa in Ligurien. 1974 erhielt er das Große Bundesverdienstkreuz, 1980 zeigte das Museum Ludwig in Köln eine Retrospektive. Er starb am 13. November 1992 in Mainz."
+  ],
+  "museen": "Laut Auktionshaus Stahl Werke in Museen in Hagen und Bergisch Gladbach. Die Berlinische Galerie verwahrt Unterlagen der Galerie Ferdinand Möller zu Herkenrath aus den Jahren 1952 bis 1956.",
+  "timeline": [
+   [
+    "1900",
+    "geboren in Köln"
+   ],
+   [
+    "1923",
+    "Eintritt in die Textilfirma des Vaters"
+   ],
+   [
+    "1933",
+    "erste Einzelausstellung, Kölnischer Kunstverein"
+   ],
+   [
+    "1945",
+    "gründet die Rheinische Künstlergemeinschaft Köln"
+   ],
+   [
+    "1952",
+    "Vorsitz der Neuen Rheinischen Sezession (bis 1955)"
+   ],
+   [
+    "1959",
+    "documenta II, Villa-Romana-Preis"
+   ],
+   [
+    "1961",
+    "Villa Massimo, Rom; Professor in Karlsruhe (bis 1965)"
+   ],
+   [
+    "1965",
+    "zweiter Wohnsitz in Cipressa, Ligurien"
+   ],
+   [
+    "1980",
+    "Retrospektive im Museum Ludwig, Köln"
+   ],
+   [
+    "1992",
+    "gestorben in Mainz"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Figürliche Bilder bis 1950",
+   "d": "Bildnisse und Menschen im Alltag, oft nur auf der Rückseite signiert. Die gefragteste Gruppe: sieben Zuschläge zwischen 1.500 und 8.000 €.",
+   "bsp": "Spitze: {max_hammer} € („Lumpensammler“, um 1930)"
+  },
+  {
+   "t": "Bilder der 1950er und 1960er Jahre",
+   "d": "Abstrakte Strukturen und Mauerbilder mit dick aufgetragener Farbe, daneben Ansichten wie „Florenz“ (1959). Fünf Zuschläge zwischen 600 und 3.000 €.",
+   "bsp": "„Struktur“ (1958), Lempertz 2023: 3.000 €"
+  },
+  {
+   "t": "Späte Bilder der 1980er Jahre",
+   "d": "Abstrakte Bilder und Stillleben, rückseitig teils mit „Cipr.“ für Cipressa bezeichnet. Sieben Zuschläge zwischen 490 und 1.500 €."
+  },
+  {
+   "t": "Papierarbeiten und Druckgrafik",
+   "d": "Gouachen, Aquarelle und Mischtechniken brachten 160 bis 550 € Zuschlag, eine Farblithografie 20 €."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Peter Herkenrath wert?",
+   "a": "Gemälde brachten von {period} meist {q1_all} bis {q3_all} € Zuschlag, der Median lag bei {med_all} €. Figürliche Bilder bis 1950 lagen höher, bis {max_hammer} € für den „Lumpensammler“ (um 1930). Späte Bilder der 1980er Jahre brachten 490 bis 1.500 €."
+  },
+  {
+   "q": "Wo werden Bilder von Herkenrath verkauft?",
+   "a": "Die meisten belegten Verkäufe liefen bei {house1} in Köln, fast alle in Online-Auktionen. Lempertz verkaufte 2023 „Struktur“ (1958) für 3.000 €; zwei Bilder mit 5.000–7.000 € Schätzung blieben dort ohne Ergebnis."
+  },
+  {
+   "q": "Was bedeutet „Cipr.“ auf der Rückseite?",
+   "a": "Herkenrath hatte ab 1965 einen zweiten Wohnsitz in Cipressa an der ligurischen Küste. Späte Bilder tragen rückseitig oft den Ortsnamen oder die Abkürzung „Cipr.“ mit Jahr."
+  },
+  {
+   "q": "Mein Bild ist nur auf der Rückseite signiert. Ist das ungewöhnlich?",
+   "a": "Nein. Mehrere verkaufte Bilder tragen die Signatur „P Herkenrath“ nur auf der Rückseite, etwa der „Lumpensammler“. Ein Werkverzeichnis ließ sich nicht finden; umso wichtiger sind Galerieetiketten und Herkunftsangaben."
+  },
+  {
+   "q": "Was bringen Papierarbeiten und Grafik?",
+   "a": "Gouachen, Aquarelle und Mischtechniken brachten 160 bis 550 € Zuschlag. Eine signierte Farblithografie kam bei Van Ham 2023 auf 20 €."
+  },
+  {
+   "q": "Was zahlt der Käufer zusätzlich zum Zuschlag?",
+   "a": "Das Aufgeld des Hauses: bei Van Ham 32 %, bei Lempertz 26 % (2023), bei Bassenge 25 %. Bei Regelbesteuerung kommt die Umsatzsteuer hinzu."
+  }
+ ],
+ "methodik_extra": "Van Ham: Ergebnisse, Datum und Losnummer von den englischen Archivseiten des Hauses (Künstlerübersicht und Losseiten), mit 32 % Aufgeld zurückgerechnet. Bei Regelbesteuerung gilt 27 % Aufgeld plus Umsatzsteuer: „Gesichter“ (2023, 19 % Umsatzsteuer) ergibt keinen runden Zuschlag und ist als geschätzt markiert; bei den zwei Losen der Bayer-Sammlung (2025) passen Archivseite und Auktionsseite zu Zuschlägen von 490 und 800 €. Bei Online-Auktionen mit Laufzeit gilt der letzte Tag. Für „Aufbruch“ (2024) meldet die Seite der Online-Auktion „Unsold“, die Archivseite ein Ergebnis von 1.320 € mit Aufgeld; gezählt ist das Ergebnis. Die zwei unverkauften Van-Ham-Lose von 2023 sind über das Nachbarlos derselben Auktion bzw. über veryimportantlot.com datiert. Lempertz ÷ 1,26 (2023), Bassenge ÷ 1,25. Hampel-Daten aus den Katalogübersichten des Hauses. Nicht aufgenommen: Lempertz Auktion 1310 vom 27.11.2026 (zwei Bilder, Ergebnis noch nicht veröffentlicht), Schmidt Dresden 2022 (zwei Lose ohne Ergebnis, Seiten per robots.txt gesperrt) sowie Lose bei Plückbaum, Karbstein, Henry's, Karl & Faber, Nagel, Lehr und Hargesheimer, deren Losseiten nicht abrufbar oder nicht auffindbar waren.",
+ "quellen": [
+  {
+   "t": "Van Ham, Künstlerseite Peter Herkenrath (Ergebnisse mit Aufgeld)",
+   "u": "https://www.van-ham.com/en/artist/peter-herkenrath.html"
+  },
+  {
+   "t": "Van Ham, „Schirme I“ (1951), Auktion 353, 2.6.2015: 34.320 € mit Aufgeld",
+   "u": "https://www.van-ham.com/en/artist/peter-herkenrath/peter-herkenrath-schirme-i.html"
+  },
+  {
+   "t": "Van Ham, „Der Frisör“ (1945), Auktion 450, 10.6.2020: 12.540 € mit Aufgeld",
+   "u": "https://www.van-ham.com/en/artist/peter-herkenrath/peter-herkenrath-der-frisoer.html"
+  },
+  {
+   "t": "Van Ham, „Frau mit Brot“ (1939), Auktion 363, 25.11.2015: 3.960 € mit Aufgeld",
+   "u": "https://www.van-ham.com/en/artist/peter-herkenrath/peter-herkenrath-frau-mit-brot.html"
+  },
+  {
+   "t": "Van Ham, Online-Auktion: „Aufbruch“ (1959), Status „Unsold“",
+   "u": "https://auction.van-ham.com/en/peter-herkenrath-aufbruch--id-71734-item.html"
+  },
+  {
+   "t": "Van Ham, Online-Auktion: „Gesichter“ (1947), Regelbesteuerung 27 % + 19 % USt",
+   "u": "https://auction.van-ham.com/en/peter-herkenrath-gesichter--id-53134-item.html"
+  },
+  {
+   "t": "Van Ham, Online-Auktion: Bayer-Sammlung, Los 69 (666 € mit Aufgeld und 7 % USt)",
+   "u": "https://auction.van-ham.com/en/peter-herkenrath-untitled--id-78830-item.html"
+  },
+  {
+   "t": "Van Ham, Online-Auktion: Selbstbildnis mit Monogramm „P.H.“",
+   "u": "https://auction.van-ham.com/en/peter-herkenrath-untitled-selbstbildnis--id-73730-item.html"
+  },
+  {
+   "t": "Wikipedia: Peter Herkenrath (Maler)",
+   "u": "https://de.wikipedia.org/wiki/Peter_Herkenrath_(Maler)"
+  },
+  {
+   "t": "Deutsche Biographie: Herkenrath, Peter (GND 118549642)",
+   "u": "https://www.deutsche-biographie.de/118549642.html"
+  },
+  {
+   "t": "Deutsche Digitale Bibliothek: Peter Herkenrath",
+   "u": "https://www.deutsche-digitale-bibliothek.de/person/gnd/118549642"
+  },
+  {
+   "t": "Berlinische Galerie, Sammlung online: Peter Herkenrath (Archiv Galerie Ferdinand Möller)",
+   "u": "https://sammlung-online.berlinischegalerie.de/de/artists/artist/21728"
+  },
+  {
+   "t": "documenta, Retrospektive II. documenta 1959 (Künstlerliste)",
+   "u": "https://documenta.de/en/retrospective/ii_documenta"
+  },
+  {
+   "t": "Auktionshaus Stahl, Biografie und Museen (Los „Rosa Raum“, 2014)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/81866-peter-herkenrath-rosa-raum"
+  },
+  {
+   "t": "Auktionshaus Stahl, Biografie (Los „Blick aus dem Fenster“)",
+   "u": "https://www.auktionshaus-stahl.de/en/article/81867-peter-herkenrath-view-from-a-window"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Hampel",
+   "date": "2021-09-23",
+   "sale": "Impressionists & Modern Art",
+   "lot": "605",
+   "title": "Ausgewogen",
+   "year": "1989",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 80,
+   "lo": 5000,
+   "hi": 7000,
+   "status": "n",
+   "url": "https://www.hampel-auctions.com/a/Peter-Herkenrath-1900-Koeln-1992-Mainz.html?a=128&s=772&id=567996",
+   "note": "Kein Ergebnis auf der Losseite; rückseitig „Cipr. 1989“; Datum aus der Katalogübersicht"
+  },
+  {
+   "house": "Hampel",
+   "date": "2021-09-23",
+   "sale": "Impressionists & Modern Art",
+   "lot": "607",
+   "title": "Ohne Titel (Pianist am Flügel)",
+   "year": "1947",
+   "tech": "Gouache",
+   "medium": "papier",
+   "h": 43,
+   "w": 52,
+   "lo": 1300,
+   "hi": 1600,
+   "status": "n",
+   "url": "https://www.hampel-auctions.com/a/Peter-Herkenrath-1900-Koeln-1992-Mainz.html?a=128&s=772&id=567998",
+   "note": "Kein Ergebnis auf der Losseite; signiert und datiert „Herkenrath (19)47“, rückseitig Nachlassstempel"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-10-20",
+   "sale": "1111 Online Modern Art",
+   "lot": "69",
+   "title": "Ohne Titel",
+   "year": "1971",
+   "tech": "Mischtechnik auf Karton",
+   "medium": "papier",
+   "h": 66,
+   "w": 52,
+   "lo": 400,
+   "hammer": 400,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1000182.html",
+   "note": "Ergebnis 528 € mit 32 % Aufgeld ÷ 1,32 = 400 €; signiert und datiert unten rechts „Herkenrath 71“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2021-12-01",
+   "sale": "475 Modern – Post War – Contemporary",
+   "lot": "81",
+   "title": "Kartoffel schälende Frau",
+   "year": "um 1945–46",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 80,
+   "w": 56,
+   "lo": 2500,
+   "hammer": 2600,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/kartoffel-schaelende-frau.html",
+   "note": "Künstlerübersicht: 3.432 € mit Aufgeld ÷ 1,32 = 2.600 €; gespeicherte Losseite 3.354 € (÷ 1,29 = 2.600 €); rückseitig signiert „PHerkenrath“; Privatsammlung NRW"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-06-01",
+   "sale": "483 Modern / Post War / Contemporary",
+   "lot": "114",
+   "title": "Lumpensammler",
+   "year": "um 1930",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 97,
+   "w": 120,
+   "lo": 8000,
+   "hammer": 8000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/lumpensammler.html",
+   "note": "Ergebnis 10.560 € mit 32 % Aufgeld ÷ 1,32 = 8.000 €; rückseitig oben links signiert „P Herkenrath“, daneben handschriftlich „57“; Privatsammlung Hessen"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2022-06-03",
+   "sale": "119 Moderne Kunst Teil II",
+   "lot": "7149",
+   "title": "Abstrakte Komposition",
+   "year": "1960",
+   "tech": "Mischtechnik auf Karton",
+   "medium": "papier",
+   "h": 60,
+   "w": 45,
+   "hammer": 320,
+   "status": "v",
+   "url": "https://bassenge.com/lots/119/71490",
+   "note": "Ergebnis 400 € inkl. 25 % Aufgeld ÷ 1,25 = 320 €; keine Schätzung angegeben; unten links mit Bleistift signiert und datiert"
+  },
+  {
+   "house": "Bassenge",
+   "date": "2022-06-03",
+   "sale": "119 Moderne Kunst Teil II",
+   "lot": "7150",
+   "title": "Abstrakte Strukturen",
+   "year": "um 1960",
+   "tech": "Mischtechnik auf Karton",
+   "medium": "papier",
+   "h": 51.5,
+   "w": 39.3,
+   "hammer": 250,
+   "status": "v",
+   "url": "https://bassenge.com/lots/119/71500",
+   "note": "Ergebnis 313 € inkl. 25 % Aufgeld ÷ 1,25 = 250,40 € (gerundete Anzeige), Zuschlag 250 €; keine Schätzung angegeben"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-01-18",
+   "sale": "Online D x C – Artists from the Rhineland",
+   "lot": "65",
+   "title": "Gesichter",
+   "year": "1947",
+   "tech": "Öl auf Velin, auf Hartfaserplatte aufgezogen",
+   "medium": "karton",
+   "h": 67.5,
+   "w": 84,
+   "lo": 1500,
+   "hi": 2000,
+   "hammer": 1575,
+   "est_hammer": true,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/gesichter.html",
+   "note": "Ergebnis 2.380 € inkl. Aufgeld; Regelbesteuerung laut Auktionsseite (27 % Aufgeld, 19 % USt auf Zuschlag und Aufgeld): 2.380 ÷ (1,27 × 1,19) = 1.575 €, keine runde Zahl, daher geschätzt; Schätzung 1.500–2.000 € laut auction.van-ham.com (id-53134); keine Signatur gefunden; Galerie der Spiegel, Köln; Galerie Vömel, Düsseldorf"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-01-18",
+   "sale": "Online D x C – Artists from the Rhineland",
+   "lot": "66",
+   "title": "Ohne Titel",
+   "year": "1972",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 115,
+   "w": 100,
+   "lo": 1800,
+   "hi": 2400,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/peter-herkenrath-untitled--id-53135-item.html",
+   "note": "Losseite: „Unsold“; Datum wie Los 65 derselben Online-Auktion (Archivseite „Gesichter“, fortlaufende Seiten-IDs 53134/53135); signiert unten rechts „Herkenrath“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-05-04",
+   "sale": "Online One of a Kind. Drawings & Paintings",
+   "lot": "15",
+   "title": "Ohne Titel",
+   "tech": "Öl auf dünnem Karton",
+   "medium": "karton",
+   "h": 70,
+   "w": 50,
+   "lo": 700,
+   "hi": 900,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/peter-herkenrath-untitled--id-56040-item.html",
+   "note": "Losseite: „Unsold“; Datum der Online-Auktion A1176 laut veryimportantlot.com"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-07",
+   "sale": "1224 Day Sale – Moderne Kunst",
+   "lot": "261",
+   "title": "Der Ruf",
+   "year": "1940er",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 70.8,
+   "lo": 5000,
+   "hi": 7000,
+   "status": "n",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1224-1/261-peter-herkenrath.html",
+   "note": "Kein Ergebnis auf der Losseite, nicht in der Liste verkaufter Lose des Künstlerverzeichnisses; rückseitig signiert „P. Herkenrath“"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-06-07",
+   "sale": "1224 Day Sale – Moderne Kunst",
+   "lot": "262",
+   "title": "Ohne Titel",
+   "year": "1965",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120.2,
+   "w": 90.2,
+   "lo": 5000,
+   "hi": 7000,
+   "status": "n",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1224-1/262-peter-herkenrath.html",
+   "note": "Kein Ergebnis auf der Losseite; signiert unten rechts „Herkenrath“, rückseitig „Herkenrath 65“; dasselbe Bild (gleiche Maße und Bezeichnungen) im November 2025 bei Schops Turowski für 1.300 € Zuschlag"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-10-04",
+   "sale": "1190 Online German Post War",
+   "lot": "51",
+   "title": "Ohne Titel",
+   "tech": "Farblithografie auf Schoellershammer",
+   "medium": "druck",
+   "h": 24.5,
+   "w": 32,
+   "hammer": 20,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1001832.html",
+   "note": "Ergebnis 26 € mit Aufgeld ÷ 1,32 = 19,70 € (gerundete Anzeige), Zuschlag 20 €; Darstellungsmaß; signiert, Auflage unbekannt"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-11-28",
+   "sale": "1200 Online Discoveries",
+   "lot": "131",
+   "title": "Stühle",
+   "year": "1986",
+   "tech": "Gouache auf leichtem Karton",
+   "medium": "papier",
+   "h": 31,
+   "w": 21.5,
+   "hammer": 160,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/stuehle.html",
+   "note": "Ergebnis 211 € mit Aufgeld ÷ 1,32 = 159,85 € (gerundete Anzeige), Zuschlag 160 €; signiert und datiert „Herkenrath 86“"
+  },
+  {
+   "house": "Lempertz",
+   "date": "2023-12-02",
+   "sale": "1234 Day Sale – Moderne Kunst",
+   "lot": "236",
+   "title": "Struktur",
+   "year": "1958",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 85.5,
+   "w": 115,
+   "lo": 3000,
+   "hi": 4000,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1234-1/236-peter-herkenrath.html",
+   "note": "Ergebnis 3.780 € mit Aufgeld ÷ 1,26 = 3.000 €; signiert unten rechts „Herkenrath“, rückseitig „Struktur, 85 x 115, 58“; Privatsammlung NRW"
+  },
+  {
+   "house": "Hampel",
+   "date": "2024-03-21",
+   "sale": "Living: Modern Art for Young Collectors",
+   "lot": "772",
+   "title": "Portrait Gustav Stein",
+   "year": "1968",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 91,
+   "lo": 600,
+   "hi": 800,
+   "status": "n",
+   "url": "https://www.hampel-auctions.com/a/Peter-Herkenrath-1900-Koeln-1992-Mainz.html?a=139&s=917&id=582024",
+   "note": "Kein Ergebnis auf der Losseite; Datum aus der Katalogübersicht"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-14",
+   "sale": "Online A Journey Through 20th-Century Art",
+   "lot": "67",
+   "title": "Florenz",
+   "year": "1959",
+   "tech": "Öl auf Karton, auf Leinwand aufgezogen",
+   "medium": "karton",
+   "h": 69.5,
+   "w": 88,
+   "lo": 600,
+   "hammer": 600,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/florenz.html",
+   "note": "Ergebnis 792 € mit Aufgeld ÷ 1,32 = 600 €; Galerie Vömel, Düsseldorf"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-16",
+   "sale": "Online On Canvas",
+   "lot": "21",
+   "title": "Stillleben mit Gefässen",
+   "year": "1989/90",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 90,
+   "w": 70,
+   "lo": 1200,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/stillleben-mit-gefaessen.html",
+   "note": "Ergebnis 1.980 € mit Aufgeld ÷ 1,32 = 1.500 €"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-16",
+   "sale": "Online On Canvas",
+   "lot": "95",
+   "title": "Ohne Titel (Frau mit Kaffeemühle)",
+   "year": "1946",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 70,
+   "lo": 2500,
+   "hammer": 2500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-frau-mit-kaffeemuehle.html",
+   "note": "Ergebnis 3.300 € mit Aufgeld ÷ 1,32 = 2.500 €; rückseitig signiert, auf dem Keilrahmen „Herkenrath KÖLN“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-23",
+   "sale": "1236 Online From Beuys to Warhol",
+   "lot": "23",
+   "title": "Ohne Titel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 53,
+   "w": 43.5,
+   "hammer": 325,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1002820.html",
+   "note": "Ergebnis 429 € mit Aufgeld ÷ 1,32 = 325 €; Maß des Passepartoutausschnitts; Galerie Malchow, Köln"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-30",
+   "sale": "Online The Enduring Appeal of Abstraction",
+   "lot": "58",
+   "title": "Blau und grau",
+   "year": "1955",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 80.5,
+   "lo": 1200,
+   "hammer": 1200,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/blau-und-grau.html",
+   "note": "Ergebnis 1.584 € mit Aufgeld ÷ 1,32 = 1.200 €; Galerie Ferdinand Möller, Köln"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-13",
+   "sale": "Online Art after 45",
+   "lot": "65",
+   "title": "Ohne Titel",
+   "year": "1982",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60,
+   "w": 50,
+   "lo": 700,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1002944.html",
+   "note": "Ergebnis 1.980 € mit Aufgeld ÷ 1,32 = 1.500 €; Galerie Malchow, Köln"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-13",
+   "sale": "Online Art after 45",
+   "lot": "66",
+   "title": "Der Maler",
+   "year": "1950",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 60,
+   "lo": 2000,
+   "hammer": 1800,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/der-maler.html",
+   "note": "Ergebnis 2.376 € mit Aufgeld ÷ 1,32 = 1.800 €; signiert und datiert „Herkenrath 50“, rückseitig „P Herkenrath“; Galerie Ferdinand Möller, Köln"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-13",
+   "sale": "Online Art after 45",
+   "lot": "67",
+   "title": "Der Lesende",
+   "year": "1947",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 70,
+   "lo": 2500,
+   "hammer": 2500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/der-lesende.html",
+   "note": "Ergebnis 3.300 € mit Aufgeld ÷ 1,32 = 2.500 €; Galerie Vömel, Düsseldorf"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-11-26",
+   "sale": "1241 Online Finds under 5,000",
+   "lot": "59",
+   "title": "Aufbruch",
+   "year": "1959",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 99,
+   "w": 114,
+   "lo": 1000,
+   "hi": 1500,
+   "hammer": 1000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/aufbruch.html",
+   "note": "Archivseite: Ergebnis 1.320 € mit Aufgeld ÷ 1,32 = 1.000 €; die Seite der Online-Auktion (auction.van-ham.com, id-71734) meldet dagegen „Unsold“; gezählt nach der Archivseite"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-01-02",
+   "sale": "1243 Online Modern Art",
+   "lot": "49",
+   "title": "Nonnen",
+   "tech": "Aquarell auf Velin",
+   "medium": "papier",
+   "h": 29,
+   "w": 41.5,
+   "lo": 500,
+   "hammer": 550,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/nonnen.html",
+   "note": "Ergebnis 726 € mit Aufgeld ÷ 1,32 = 550 €; Datum wie auf der Archivseite („January 2, 2025“); Galerie Vömel, Düsseldorf"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-01-29",
+   "sale": "1247 Online (Hi)storytelling",
+   "lot": "52",
+   "title": "Ohne Titel (Stuhl im Dunkeln)",
+   "year": "1982/83",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 65,
+   "w": 50.5,
+   "lo": 500,
+   "hammer": 500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-stuhl-im-dunkeln.html",
+   "note": "Ergebnis 660 € mit Aufgeld ÷ 1,32 = 500 €; Galerie Vömel, Düsseldorf"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-01-29",
+   "sale": "1247 Online (Hi)storytelling",
+   "lot": "100",
+   "title": "Ohne Titel (Selbstbildnis)",
+   "year": "1970er",
+   "tech": "Aquarell und Farbstift auf Velin",
+   "medium": "papier",
+   "h": 21,
+   "w": 15,
+   "lo": 300,
+   "hammer": 300,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-selbstbildnis-1.html",
+   "note": "Ergebnis 396 € mit Aufgeld ÷ 1,32 = 300 €; signiert und monogrammiert „Herkenrath P.H.“"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-04-30",
+   "sale": "Online German Post War",
+   "lot": "61",
+   "title": "Frau mit Brot",
+   "year": "1939",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 70,
+   "hammer": 1500,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/frau-mit-brot.html",
+   "note": "Ergebnis 1.980 € mit Aufgeld ÷ 1,32 = 1.500 €; keine Schätzung angegeben; dasselbe Motiv erzielte bei Van Ham 2015 (Auktion 363) 3.960 € mit Aufgeld"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-18",
+   "sale": "1270 Online The Bayer Collection – Part III",
+   "lot": "69",
+   "title": "Ohne Titel",
+   "year": "1983",
+   "tech": "Tempera auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 91,
+   "lo": 700,
+   "hi": 900,
+   "hammer": 490,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1003705.html",
+   "note": "Regelbesteuerung, 27 % Aufgeld; Auktionsseite (id-78830) 666 € mit 7 % USt: 666 ÷ (1,27 × 1,07) = 490 €; Archivseite 741 € (= 490 × 1,27 × 1,19); rückseitig „Herkenrath Cipr. 1983“; A.-Otto Müller, Köln; Bayer AG, Leverkusen"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-09-18",
+   "sale": "1270 Online The Bayer Collection – Part III",
+   "lot": "72",
+   "title": "Ohne Titel",
+   "year": "1984",
+   "tech": "Tempera auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 80,
+   "lo": 700,
+   "hi": 900,
+   "hammer": 800,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/ohne-titel-1003708.html",
+   "note": "Regelbesteuerung, 27 % Aufgeld; Archivseite 1.209 € (= 800 × 1,27 × 1,19), Auktionsseite (id-78833) 1.088 € mit 7 % USt (800 × 1,27 × 1,07 = 1.087 €); Galerie Boisserée, Köln; Bayer AG, Leverkusen"
+  },
+  {
+   "house": "Schops Turowski",
+   "date": "2025-11-15",
+   "sale": "K-16B Auktion Teil 2",
+   "lot": "405",
+   "title": "Ohne Titel",
+   "year": "1965",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 120.2,
+   "w": 90.2,
+   "hammer": 1300,
+   "status": "v",
+   "url": "https://www.kunstunddesign-auktionen.de/en/auctions/K-16B/peter-herkenrathuntitled-1965-139367/",
+   "note": "Losseite: „Hammer Price: 1,300 €“ (Zuschlag); keine Schätzung angegeben; signiert unten rechts mit Filzstift „Herkenrath“, rückseitig „Herkenrath 65“; Privatsammlung Düsseldorf; 2023 bei Lempertz (1224/262) ohne Ergebnis"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2026-06-19",
+   "sale": "1301 Online From Beuys to Warhol",
+   "lot": "45",
+   "title": "Ohne Titel",
+   "year": "1984",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 60.5,
+   "w": 50.5,
+   "lo": 400,
+   "hammer": 600,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/untitled-500065-5.html",
+   "note": "Ergebnis 792 € mit Aufgeld ÷ 1,32 = 600 €; Online-Auktion 10.–19.6.2026, Datum = letzter Tag; signiert und datiert „Herkenrath 84“"
+  },
+  {
+   "house": "Hampel",
+   "date": "2026-06-25",
+   "sale": "Living – Furniture & Interior",
+   "lot": "1378",
+   "title": "Portrait Gustav Stein",
+   "year": "1968",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 110,
+   "w": 91,
+   "lo": 400,
+   "hi": 600,
+   "status": "n",
+   "url": "https://www.hampel-auctions.com/a/Peter-Herkenrath-1900-Koeln-1992-Mainz.html?a=148&s=1052&id=593790",
+   "note": "Kein Ergebnis auf der Losseite; dasselbe Bild wie März 2024, nun mit niedrigerer Schätzung"
+  },
+  {
+   "house": "Van Ham",
+   "date": "2026-10-01",
+   "sale": "1310 Online Ways of Seeing Abstraction",
+   "lot": "85",
+   "title": "Cipressa",
+   "year": "1983",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 100,
+   "w": 80,
+   "lo": 800,
+   "hammer": 1000,
+   "status": "v",
+   "url": "https://www.van-ham.com/en/artist/peter-herkenrath/cipressa-2.html",
+   "note": "Ergebnis 1.320 € mit Aufgeld ÷ 1,32 = 1.000 €; Online-Auktion 23.9.–1.10.2026, Datum = letzter Tag; rückseitig „Herkenrath Cipressa 83 - 4“"
+  }
+ ]
+}

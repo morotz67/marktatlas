@@ -438,9 +438,11 @@
    "slug": "peter-herkenrath",
    "name": "Peter Herkenrath",
    "wave": 1,
-   "status": "claimed",
-   "note": "Lauf 8.12.2026 nach Vorrecherche freigegeben: viele Van-Ham-Losseiten (auction.van-ham.com/en/peter-herkenrath-…) mit Ergebnis, aber ohne Datum; VIL-Lotseiten geben Datum, ihre Preise/Status sind unzuverlässig (Aufbruch: VH unverkauft, VIL verkauft). Datiert: VH 475 Los 81 Kartoffel schälende Frau 1.12.2021 3.432 inkl. (÷1,32=2.600); A1162 26.1.2023 Los 65 Gesichter 2.380 (27 % + 19 % USt, VIL 2.000) und Los 66 o.T. 1972 unverkauft; A1176 4.5.2023 Los 15 unverkauft; A1200 7.12.2023 Los 131 Stühle 212 inkl.; A1241 5.12.2024 Los 59 Aufbruch unverkauft; A1270 18.9.2025 Lose 69/72 Bayer-Sammlung (27 % + 7 % USt, Zuschlag unklar). Lempertz 1234/236 Struktur 3.780 inkl. (÷1,26), 1224/261 Der Ruf ohne Ergebnis. Undatiert (Datum fehlt): Der Maler 2.376, Frau mit Kaffeemühle 3.300, Frau mit Brot 1.980, Stillleben mit Gefäßen 1.980, o.T. 1982 1.980, Florenz 792 u. a. Weitere Häuser laut Invaluable 2021–2023: Plückbaum (viele Lose 2022/23), Hampel, Bassenge, Karbstein, Lehr, Hargesheimer, Van Ham Lumpensammler 6/2022 (8–12 T).",
-   "claimed_at": "2026-12-09T13:40:20Z"
+   "status": "done",
+   "note": "Van Ham 25 (Daten von den englischen Archivseiten www.van-ham.com/en/artist/peter-herkenrath/…, die anders als auction.van-ham.com Auktion, Datum und Los nennen), Hampel 4 (ohne Ergebnis), Lempertz 3, Bassenge 2, Schops Turowski 1. Offen: Lempertz 1310/88–89 (27.11.2026, Ergebnis noch nicht veröffentlicht), Plückbaum 2021–2023 (rund 15 Lose laut Invaluable, keine Losseiten gefunden), Karbstein, Henry's, Karl & Faber 11/2022 „Mauerbild“, Nagel 07/2023.",
+   "claimed_at": "2026-12-09T13:40:20Z",
+   "done_at": "2026-12-09T14:03:58Z",
+   "lots": 35
   },
   {
    "slug": "joseph-fassbender",
