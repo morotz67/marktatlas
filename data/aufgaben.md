@@ -6,7 +6,7 @@ Bereits am 9.12.2026 von Hand erledigt: Platzhalter auf der Clarenbach-Seite ent
 
 ## Offen
 
-- [ ] **2. Schriften angleichen (mittel).** Die Startseite nutzt für Titel und Namen eine Buchschrift (`--serif` in `generator/home.html`), die Künstlerseiten Archivo/Systemgrotesk. Ziel: eine Website. Titel (h1–h3), Künstlername und große Kennzahlen auf den Künstlerseiten in denselben Schriftstapel wie die Startseite (`"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",P052,Georgia,serif`), Fließtext, Tabellen und Bedienung bleiben Systemgrotesk. Änderung in `generator/artist_style.css.part`, gleich in der Clarenbach-Seite. Keine fremden Webfonts. Prüfen: Startseite und zwei Künstlerseiten mobil, Desktop und dunkel; nichts darf umbrechen oder überlaufen.
+- [ ] **2b. Schriften auf der Clarenbach-Seite (blockiert).** Dieselben CSS-Änderungen wie in `generator/artist_style.css.part` (Variablen `--serif`/`--sans`, h1–h3, `.brand`, `.figs b`, `.tl dt`, `button.btn`) in `site/kuenstler/max-clarenbach/index.html`. Der automatische Lauf vom 9.12. durfte die Datei nicht ändern, weil CLAUDE.md sie unter „Nicht anfassen“ führt. Von Hand erledigen oder dort ausdrücklich freigeben.
 
 - [ ] **3. Lücken bei Häusern sichtbar machen (mittel).** Wo eine Seite `offers` hat, im Abschnitt Absatzmarkt automatisch einen Satz ergänzen: „Ohne geprüfte Ergebnisse in dieser Seite: <Haus> (<n> Angebote), …“ für jedes Haus aus `offers` mit mindestens 3 Angeboten und ohne Los in `lots`. Umsetzung im Generator (`build_artist`, Vorlage `artist.html.j2`). Bei Clarenbach (handgebaut) denselben Satz von Hand: Düsseldorfer Auktionshaus und Wettmann fehlen in den Preisdaten (Zahlen aus der Angebotsgrafik der Seite übernehmen). Selbsttest und Build müssen durchlaufen.
 
@@ -21,5 +21,6 @@ Bereits am 9.12.2026 von Hand erledigt: Platzhalter auf der Clarenbach-Seite ent
 
 ## Erledigt
 
+- [x] **2. Schriften angleichen** (9.12.2026): `generator/artist_style.css.part` nutzt jetzt `--serif` (Stapel der Startseite) für h1–h3, Markenname, Künstlername und große Kennzahlen, `--sans` (Systemgrotesk wie Startseite) für Text, Tabellen, Knöpfe und Jahreszahlen der Zeitleiste; Archivo und Source Sans 3 (nie geladen) entfernt, h3 19 px halbfett. Alle 41 generierten Seiten neu gebaut; Startseite, Felixmüller und von Bochmann mobil, Desktop und dunkel geprüft, kein Überlauf. Clarenbach-Seite nicht geändert (siehe 2b).
 - [x] **1. Link „verschneoiten“ prüfen** (9.12.2026): Link funktioniert, der Tippfehler steht in Van Hams eigener Adresse (Losseite 75063-5, Auktion 490 Fine Art, 17.11.2022, Los 856, 5.940 € inkl. = 4.500 € Zuschlag, Daten stimmen mit der Seite überein). Nichts geändert.
 
