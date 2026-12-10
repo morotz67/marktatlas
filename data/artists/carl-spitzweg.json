@@ -1,0 +1,766 @@
+{
+ "slug": "carl-spitzweg",
+ "name": "Carl Spitzweg",
+ "status": "published",
+ "region": "alpen",
+ "stand": "2026-12-10",
+ "birth": {
+  "date": "1808-02-05",
+  "place": "München",
+  "text": "5. Februar 1808 München"
+ },
+ "death": {
+  "date": "1885-09-23",
+  "place": "München",
+  "text": "23. September 1885 München"
+ },
+ "same_as": [
+  "https://www.deutsche-biographie.de/sfz80791.html",
+  "https://d-nb.info/gnd/118616307",
+  "https://de.wikipedia.org/wiki/Carl_Spitzweg",
+  "https://en.wikipedia.org/wiki/Carl_Spitzweg"
+ ],
+ "sort_name": "Spitzweg",
+ "split_year": 2024,
+ "ort": "München",
+ "list_line": "Münchner Maler des Biedermeier, Sonderlinge und kleine Landschaften",
+ "lead": "Carl Spitzweg war Apotheker, bevor er Maler wurde, und lebte sein Leben lang in München. Bekannt sind seine kleinformatigen, humorvollen Szenen mit Einsiedlern, Gelehrten und Sonderlingen; daneben malte er viele kleine Landschaften. Diese Seite fasst zusammen, was seine Werke im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Apothekerlehre, Pharmaziestudium an der Universität München bis 1832; als Maler Autodidakt"
+  ],
+  [
+   "Wirkungsort",
+   "München; Reisen nach Italien, Paris und London"
+  ],
+  [
+   "Monogramm",
+   "„S im Rhombus“ (S in einer Raute)"
+  ],
+  [
+   "Werkverzeichnisse",
+   "Roennefahrt 1960; Wichmann 2002 (1622 Gemälde und Aquarelle)"
+  ]
+ ],
+ "marktwert": "Gemälde meist {q1_all}–{q3_all} € Zuschlag, bis {max_hammer} €; Bleistiftzeichnungen 550–3.000 €",
+ "absatzmarkt": "München und Köln",
+ "headline": "Gemälde meist {q1_all}–{q3_all} €, Hauptwerke bis {max_hammer} €",
+ "kurz": "Von {period} ließen sich {n_lots} Lose belegen, {n_sold} davon mit Zuschlag. {n_house1} kamen bei {house1} in Köln zum Aufruf, die übrigen bei Neumeister, Lempertz, Ketterer und Karl & Faber. Die mittlere Hälfte der Gemälde-Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lagen bei Ketterer in München „Der Postbote“ (2023) und „Lesender Einsiedler mit Raben in einer Schlucht“ (2025) mit je {max_hammer} €. Bleistiftstudien brachten bei Van Ham 550 bis 1.000 €.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag, zweimal bei {max_house}: „Der Postbote“ (2023) und „Lesender Einsiedler“ (2025)"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag der Gemälde, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "{sold_rate}",
+   "Losen mit Zuschlag, {period}"
+  ],
+  [
+   "550–3.000 €",
+   "Zuschläge für Bleistiftzeichnungen"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend sind Motiv und Rang des Bildes. Die drei höchsten Zuschläge erzielte Ketterer in München mit Figurenszenen: „Der Postbote“ (um 1860) 280.000 € im Dezember 2023, „Lesender Einsiedler mit Raben in einer Schlucht“ (um 1830–35) 280.000 € im Dezember 2025 und „Der Alchimist (Chemicus)“ (Ende 1840er Jahre, 14,8 × 19,5 cm) 150.000 € im Juni 2022. Bei Lempertz brachten 2024 „Der abgefangene Liebesbrief“ 95.000 € und „Der Hagestolz“ (1847/49) 60.000 €.",
+   "Die übrigen Gemälde, meist kleine Landschaften mit Figuren auf Holz oder Karton, brachten 15.000 bis 38.000 €, etwa „Landschaft mit Windmühle“ (um 1851) 18.000 € oder „Auf der Alm“ (um 1875–80) 38.000 €. Nur „Waschplatz vor der Stadt“ (um 1879) erreichte bei Van Ham 2021 50.000 €.",
+   "Die Schätzungen lagen oft zu niedrig. {years_old} blieb der Zuschlag nur bei {below_est_old} von {n_est_old} Gemälden unter der unteren Schätzung, {years_new} bei {below_est_new} von {n_est_new}. Der „Alchimist“ brachte das Zehnfache der oberen Schätzung (12.000–15.000 €), der „Lesende Einsiedler“ das Dreieinhalbfache (60.000–80.000 €).",
+   "Zugleich bleiben Bilder liegen: Bei Neumeister in München blieben 2024 und 2025 vier von sieben Losen ohne Ergebnis, darunter „Die Frühstückslektüre“ mit 50.000–60.000 € Schätzung.",
+   "Zeichnungen kosten einen Bruchteil. Van Ham versteigerte im November 2022 eine Reihe von Bleistiftstudien, die meisten mit Ort und Datum beschriftet, für 550 bis 1.000 €; Lempertz verkaufte 2022 eine Venedig-Zeichnung für 3.000 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld: bei Van Ham 32 % (2021 laut Losseite 29 %), bei Lempertz 25 % (2022) und 26 % (2024 und 2025), bei Ketterer 25 % (Juni 2022), 27 % (Dezember 2023) und 29 % (Dezember 2025), bei Karl & Faber 27 % ohne Mehrwertsteuer, bei Neumeister laut veryimportantlot.com 30 %.",
+  "spitzen": "Lempertz verkaufte in einer früheren Auktion (Nr. 828) „Die Zollwache (Tiroler Mauthaus)“ für 448.400 € mit Aufgeld, im Mai 2020 „Samstagnachmittag (Der Morgenspaziergang des Dorfpfarrers)“ für 125.000 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "448.400",
+  "125.000",
+  "180.600"
+ ],
+ "absatz": {
+  "text": [
+   "Spitzweg wird vor allem in München und Köln gehandelt. {house1} in Köln bot {n_house1} der {n_lots} Lose an, meist kleinere Gemälde und Zeichnungen. Die höchsten Preise erzielte Ketterer in München mit drei Figurenszenen zwischen 150.000 und 280.000 €.",
+   "Neumeister in München bot 2024 und 2025 sieben Bilder an, drei davon wurden für 15.000 bis 38.000 € verkauft. Lempertz verkaufte 2024 in Berlin zwei Bilder aus einer Privatsammlung und 2025 in Köln ein kleines Bild auf Holz. Karl & Faber in München verkaufte im Mai 2024 „Mädchen im Walde“ für 35.000 €; drei weitere Spitzweg-Bilder derselben Auktion meldete das Haus ohne einzelne Preise als verkauft."
+  ],
+  "liquiditaet": "Gut. {sold_rate} Losen fanden einen Käufer, und kleine Gemälde zu 15.000 bis 40.000 € kommen mehrmals im Jahr zum Aufruf. Bei Neumeister blieben allerdings vier von sieben Losen ohne Ergebnis, darunter „Die Frühstückslektüre“ mit 50.000–60.000 € Schätzung."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Monogramm „S im Rhombus“",
+    "Spitzweg signierte laut Neuer Deutscher Biographie im Allgemeinen mit einem S in einer Raute. Es steht unten links oder rechts, teils eingeritzt oder auf der Rückseite. Ein Monogramm allein beweist nichts."
+   ],
+   [
+    "Werkverzeichnis",
+    "Gute Losbeschreibungen nennen die Nummer bei Wichmann (2002) und oft bei Roennefahrt (1960), etwa „Roennefahrt 321; Wichmann 1434“ für „Mädchen im Walde“ bei Karl & Faber. Ein Bild, das in keinem der beiden Verzeichnisse steht, braucht eine besonders gute Begründung."
+   ],
+   [
+    "Fälschungen",
+    "Laut Neuer Deutscher Biographie gibt es eine kaum überschaubare Zahl von Kopien, Nachahmungen und Fälschungen. In den späten 1930er Jahren wurden in Deutschland 54 Bilder als Spitzweg-Originale verkauft, die ein Kopist nach Reproduktionen und Postkarten gemalt hatte; andere entfernten seinen Namen und alterten die Bilder künstlich (Wikipedia nach Sepp Schuller)."
+   ],
+   [
+    "Nachlassstempel",
+    "Viele Studien tragen den Nachlassstempel. Die Neue Deutsche Biographie nennt seinen ausgiebigen Gebrauch als einen Grund für fragwürdige Zuschreibungen; der Stempel ersetzt keine Prüfung."
+   ],
+   [
+    "Wiederholungen",
+    "Spitzweg wiederholte und variierte seine Motive; von „Der arme Poet“ gibt es zwei Fassungen von 1839. Varianten sind keine Fälschungen, müssen aber jede für sich belegt sein."
+   ]
+  ],
+  "preis_drueckt": "Eine fehlende Werkverzeichnis-Nummer, unsichere Zuschreibung, Übermalungen, Doublierungen und schwache Studien.",
+  "werkverzeichnis": "Siegfried Wichmann: Carl Spitzweg. Verzeichnis der Werke. Gemälde und Aquarelle, Stuttgart 2002, mit 1622 Nummern. Günther Roennefahrt: Carl Spitzweg. Beschreibendes Verzeichnis seiner Gemälde, Ölstudien und Aquarelle, München 1960. Spitzweg führte von 1837 bis 1885 ein Verkaufsbuch mit 480 Gemälden (laut Neuer Deutscher Biographie)."
+ },
+ "leben": {
+  "text": [
+   "Carl Spitzweg wurde am 5. Februar 1808 in München geboren; sein Vater stammte aus Unterpfaffenhofen. 1825 verließ er das Gymnasium und begann eine Apothekerlehre, danach arbeitete er in der Löwenapotheke in Straubing. Ab 1829 studierte er Pharmazie an der Universität München und schloss 1832 ab.",
+   "1833 gab er den Beruf nach einer schweren Krankheit auf. Ein Erbe nach dem Tod von Vater und Bruder sicherte ihn ab, und er widmete sich ganz der Malerei. Eine förmliche Ausbildung als Maler hatte er nicht; Anregung fand er im Freundeskreis, unter anderem bei dem Maler Christian Heinrich Hansonn. Im selben Jahr reiste er über Venedig und Florenz bis Rom und Neapel.",
+   "1839 malte er „Der arme Poet“ in zwei Fassungen; eine hängt in der Neuen Pinakothek in München, die andere wurde 1989 in Berlin gestohlen. 1841 vollendete er den „Sonntagsspaziergang“. Von 1844 bis 1852 zeichnete er für die „Fliegenden Blätter“. 1851 reiste er mit seinem Freund, dem Landschaftsmaler Eduard Schleich d. Ä., nach Paris und zur Weltausstellung nach London.",
+   "Ab 1863 wohnte er am Heumarkt in München. Dort starb er am 23. September 1885 an den Folgen eines Schlaganfalls; begraben ist er auf dem Südfriedhof."
+  ],
+  "museen": "Neue Pinakothek München („Der arme Poet“), Museum Georg Schäfer in Schweinfurt („Der Bücherwurm“, „Der Kaktusliebhaber“), Salzburg Museum, früher Carolino Augusteum („Der Sonntagsspaziergang“).",
+  "timeline": [
+   [
+    "1808",
+    "geboren in München"
+   ],
+   [
+    "1825",
+    "Apothekerlehre"
+   ],
+   [
+    "1832",
+    "Abschluss des Pharmaziestudiums"
+   ],
+   [
+    "1833",
+    "gibt den Apothekerberuf auf, Reise nach Italien"
+   ],
+   [
+    "1839",
+    "„Der arme Poet“"
+   ],
+   [
+    "1844",
+    "Zeichnungen für die „Fliegenden Blätter“ (bis 1852)"
+   ],
+   [
+    "1851",
+    "Paris und London mit Eduard Schleich"
+   ],
+   [
+    "1885",
+    "gestorben in München"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Figurenszenen und Sonderlinge",
+   "d": "Einsiedler, Gelehrte, Postboten, Liebesbriefe: die bekannten Motive. Belegte Zuschläge zwischen 60.000 und 280.000 €.",
+   "bsp": "„Der Postbote“ (um 1860), Ketterer 2023: {max_hammer} €"
+  },
+  {
+   "t": "Kleine Landschaften mit Figuren",
+   "d": "Täler, Almen und Waldwege, oft mit Wanderern oder Mädchen, meist auf Holz oder Karton und unter 30 cm. Zuschläge meist 15.000 bis 38.000 €.",
+   "bsp": "„Auf der Alm“ (um 1875–80), Van Ham 2025: 38.000 €"
+  },
+  {
+   "t": "Bleistiftstudien",
+   "d": "Bäume, Felsen, Burgen und Figuren, oft mit Ort und Datum beschriftet. Bei Van Ham 550 bis 1.000 €, bei Lempertz 3.000 €."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist ein Bild von Carl Spitzweg wert?",
+   "a": "Gemälde brachten von {period} meist {q1_all} bis {q3_all} € Zuschlag, der Median lag bei {med_all} €. Kleine Landschaften lagen meist bei 15.000 bis 38.000 €, bekannte Figurenszenen bei 60.000 bis 280.000 €. Bleistiftzeichnungen brachten 550 bis 3.000 €."
+  },
+  {
+   "q": "Woran erkenne ich ein echtes Bild?",
+   "a": "Nicht am Monogramm „S im Rhombus“ allein, denn es gibt sehr viele Kopien und Fälschungen. Wichtig sind der Eintrag im Werkverzeichnis von Wichmann (2002) oder Roennefahrt (1960) und eine nachvollziehbare Herkunft."
+  },
+  {
+   "q": "Wo verkauft man einen Spitzweg?",
+   "a": "In München und Köln. Die höchsten Zuschläge erzielte Ketterer in München, die meisten Lose bot {house1} in Köln an. Auch Neumeister, Lempertz und Karl & Faber verkauften Bilder."
+  },
+  {
+   "q": "Was sind Zeichnungen von Spitzweg wert?",
+   "a": "Bleistiftstudien mit Bäumen, Felsen oder Burgen brachten bei Van Ham 2022 und 2023 550 bis 1.000 €, eine Venedig-Zeichnung bei Lempertz 2022 3.000 €."
+  },
+  {
+   "q": "Was bedeutet der Nachlassstempel?",
+   "a": "Viele Studien aus Spitzwegs Atelier tragen einen Nachlassstempel. Er ersetzt keine Prüfung: Die Neue Deutsche Biographie nennt seinen ausgiebigen Gebrauch als Grund für fragwürdige Zuschreibungen."
+  },
+  {
+   "q": "Was zahlt der Käufer zusätzlich zum Zuschlag?",
+   "a": "Bei Van Ham 32 %, bei Lempertz 26 %, bei Ketterer zuletzt 29 %, bei Karl & Faber 27 % ohne Mehrwertsteuer, bei Neumeister 30 % (laut veryimportantlot.com)."
+  }
+ ],
+ "methodik_extra": "Van Ham: Ergebnisse mit Aufgeld von den Losseiten, mit 32 % zurückgerechnet (2021 laut Losseite 29 %); Datum und Auktion meist von veryimportantlot.com, weil die Losseiten sie nicht nennen. „Bootshaus am Seeufer“ ist wie die Nachbarlose derselben Einlieferung auf den 17.11.2022 datiert, „Drei rastende Schulmädchen“ über das Nachbarlos 1134 (A516) auf den 17.05.2024. Das Ergebnis von „Auf der Alm“ (2025) und zwei Zeichnungen von 2022 stammen nur von veryimportantlot.com. „Föhre bey Oberaudorf“ ist laut Van Ham unverkauft, laut veryimportantlot.com verkauft; hier gilt das Haus. Neumeister: Daten und Ergebnisse von veryimportantlot.com, eigene Losseiten fanden sich nicht. Die dort genannten Preise sind runde Beträge, die sich mit 30 % Aufgeld nicht glatt ergeben, und sind als Zuschlag übernommen; Lose ohne Preisangabe stehen als „ohne Zuschlag“. Lempertz: Ergebnisse mit Aufgeld aus dem Künstlerverzeichnis (÷ 1,25 für 2022, ÷ 1,26 für 2024 und 2025); bei „Der abgefangene Liebesbrief“ waren Technik und Maße nicht prüfbar, Schätzung aus dem Vorbericht. Ketterer: Ergebnisse mit Aufgeld von der Spitzweg-Seite und der Ergebnisliste Dezember 2025, zurückgerechnet mit dem Aufgeld der Versteigerungsbedingungen (25 %, 27 %, 29 %); alle ergeben glatte Zuschläge. Technik, Maße und Schätzung aus den Katalogen. Karl & Faber: Ergebnis mit 27 % Aufgeld ohne Mehrwertsteuer aus dem Nachbericht, Daten aus dem Katalog 324. Nicht aufgenommen: Lempertz-Lose der Auktionen 1209, 1231, 1254 und 1300 (Datum nicht prüfbar), „Der Mondscheingeiger“ bei Ketterer (Auktion 611, 180.600 € mit Aufgeld, Datum nicht prüfbar), Karl & Faber 2024 Lose 47 bis 49 (ohne Einzelpreis), weitere Ketterer-Lose 2022 und 2023 ohne veröffentlichtes Ergebnis, Grisebach 2023 (Lose 233 und 234, kein Ergebnis gefunden), Koller Zürich (Franken), Nagel und weitere Neumeister-Lose („Der Klausner“), deren Seiten nicht abrufbar waren, sowie Lose vor 2021.",
+ "quellen": [
+  {
+   "t": "Van Ham, Losseite „The Schoolchildren's Way Home“ (Auktion A490, 17.11.2022)",
+   "u": "https://auction.van-ham.com/en/carl-spitzweg-the-schoolchildren-s-way-home--id-49284-item.html"
+  },
+  {
+   "t": "veryimportantlot.com, Van Ham A490 Los 749 (Datum und Auktion)",
+   "u": "https://veryimportantlot.com/de/lot/view/carl-spitzweg-842580"
+  },
+  {
+   "t": "veryimportantlot.com, Neumeister September-Auktion 2024, Los 311",
+   "u": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1293624"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Carl Spitzweg (Ergebnisse mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/spitzweg-carl.html"
+  },
+  {
+   "t": "Lempertz, Vorbericht Auktion 1262, Berlin, 26.10.2024",
+   "u": "https://www.lempertz.com/en/press/a-highly-important-collection-with-passion-and-expertise.html"
+  },
+  {
+   "t": "Lempertz, Katalog 1197, Kunst des 19. Jahrhunderts, 21.05.2022",
+   "u": "https://Lempertz.com/lempertz_api/images/Kat_1197_19JH_Mai_2022_DS.pdf"
+  },
+  {
+   "t": "Lempertz, Losseite „Mountain Landscape with a Mill“, Auktion 1153 (Datum 30.05.2020)",
+   "u": "https://www.lempertz.com/en/catalogues/lot/1153-2/2539-carl-spitzweg.html"
+  },
+  {
+   "t": "Ketterer Kunst, Künstlerseite Carl Spitzweg (verkaufte Lose mit Aufgeld)",
+   "u": "https://kettererkunst.com/bio/carl-spitzweg-1808.php"
+  },
+  {
+   "t": "Ketterer Kunst, Ergebnisse Dezember 2025",
+   "u": "https://www.kettererkunst.com/2025"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 527, Kunst des 19. Jahrhunderts, 11.06.2022",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-527-19J.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 546, Kunst des 19. Jahrhunderts, 09.12.2023",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-546-19thCentury.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 601 Day Sales, 06.12.2025, mit Versteigerungsbedingungen",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-601-DaySales-EN.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 530 (Juni 2022) mit Versteigerungsbedingungen (Aufgeld 25 %)",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-530-ES.pdf"
+  },
+  {
+   "t": "Ketterer Kunst, Katalog 552 (Dezember 2023) mit Versteigerungsbedingungen (Aufgeld 27 %)",
+   "u": "https://www.kettererkunst.de/downloads/KettererKunst-552-Sammlung-Bunte.pdf"
+  },
+  {
+   "t": "Karl & Faber, Nachbericht Alte Meister und 19. Jahrhundert, 24.05.2024",
+   "u": "https://karlundfaber.de/_media/2024/05/kf_nachbericht_am19jh_2024_05_24.pdf"
+  },
+  {
+   "t": "Karl & Faber, Katalog Auktion 324, 17.05.2024",
+   "u": "https://www.karlundfaber.de/_media/2024/04/324_am_web.pdf"
+  },
+  {
+   "t": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie: Spitzweg, Carl",
+   "u": "https://www.deutsche-biographie.de/sfz80791.html"
+  },
+  {
+   "t": "Wikipedia (englisch): Carl Spitzweg",
+   "u": "https://en.wikipedia.org/wiki/Carl_Spitzweg"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Van Ham",
+   "date": "2021-06-02",
+   "sale": "Fine Art",
+   "lot": "1092",
+   "title": "Waschplatz vor der Stadt",
+   "year": "um 1879",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 40,
+   "w": 20,
+   "lo": 50000,
+   "hi": 70000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-washing-place-in-front-of-the-town--id-32777-item.html",
+   "note": "Losseite: „Result: (incl. premium) 64.500 €“, Aufgeld laut Seite 29 % → 50.000 €; Datum 02.06.2021 und „Sold € 50 000“ laut https://veryimportantlot.com/en/lot/view/washing-place-in-front-of-the-town-548934. Titel aus dem Englischen übersetzt.",
+   "hammer": 50000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "749",
+   "title": "Der Heimweg der Schulkinder",
+   "year": "um 1870–75",
+   "tech": "Öl auf Leinwand",
+   "medium": "lw",
+   "h": 53.5,
+   "w": 31.5,
+   "lo": 15000,
+   "hi": 20000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-the-schoolchildren-s-way-home--id-49284-item.html",
+   "note": "Losseite: 46.200 € inkl. Aufgeld ÷ 1,32 = 35.000 €. Auktion A490 und Datum 17.11.2022 laut https://veryimportantlot.com/de/lot/view/carl-spitzweg-842580. Monogramm „S im Rhombus“. Titel aus dem Englischen übersetzt.",
+   "hammer": 35000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "750",
+   "title": "Die Kaiserburg in Lauf an der Pegnitz",
+   "year": "1860",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 9.5,
+   "w": 16.5,
+   "lo": 500,
+   "hi": 600,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzweg-842581",
+   "note": "veryimportantlot.com (Van-Ham-Daten): „Sold € 1 254“ inkl. 32 % ÷ 1,32 = 950 €; bez. „Altes Schloß / Lauf 8. Juli 1860“. Losseite des Hauses nicht abrufbar.",
+   "hammer": 950
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "752",
+   "title": "Zwei mächtige Bäume am Feldrand",
+   "year": "1856",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 30.5,
+   "w": 31,
+   "lo": 800,
+   "hi": 1000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-two-mighty-trees-at-the-edge-of-the-field--id-49287-item.html",
+   "note": "Losseite: 858 € inkl. Aufgeld ÷ 1,32 = 650 €; bez. „14. Aug 56 / Rottenbuch“. Datum laut https://veryimportantlot.com/en/lot/view/carl-spitzweg-842583.",
+   "hammer": 650
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "754",
+   "title": "Baumstudie im Garten",
+   "year": "1847",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 21,
+   "w": 16.5,
+   "lo": 600,
+   "hi": 800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-tree-study-in-the-garden--id-49289-item.html",
+   "note": "Losseite: 726 € inkl. Aufgeld ÷ 1,32 = 550 €; bez. „26 Aug 47“. Datum laut https://veryimportantlot.com/en/lot/view/carl-spitzweg-842585.",
+   "hammer": 550
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "755",
+   "title": "Felsblock im Wald",
+   "year": "1842",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 34.5,
+   "w": 22,
+   "lo": 600,
+   "hi": 800,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzweg-842586",
+   "note": "veryimportantlot.com (Van-Ham-Daten): „Sold € 1 320“ inkl. 32 % ÷ 1,32 = 1.000 €; bez. „Oberaudorf / 7 Aug 42“.",
+   "hammer": 1000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "756",
+   "title": "Föhre bey Oberaudorf",
+   "year": "1842",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 30,
+   "w": 22.5,
+   "lo": 600,
+   "hi": 800,
+   "status": "u",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-foehre-bey-oberaudorf--id-49291-item.html",
+   "note": "Losseite: „Lot closed“, „Result: Unsold“. veryimportantlot.com (842587) meldet dagegen „Sold € 726“; maßgeblich ist hier die Seite des Hauses."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "757",
+   "title": "Baumstudie",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 27.5,
+   "w": 26,
+   "lo": 600,
+   "hi": 800,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-tree-study--id-49292-item.html",
+   "note": "Losseite: 726 € inkl. Aufgeld ÷ 1,32 = 550 €. Datum laut https://veryimportantlot.com/en/lot/view/carl-spitzweg-842588.",
+   "hammer": 550
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "758",
+   "title": "Bootshaus am Seeufer",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 21,
+   "w": 33.5,
+   "lo": 800,
+   "hi": 1000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-boathouse-on-the-lakeside--id-49293-item.html",
+   "note": "Losseite: 858 € inkl. Aufgeld ÷ 1,32 = 650 €. Datum wie die Nachbarlose 749–763 derselben Einlieferung auf den 17.11.2022 gesetzt.",
+   "hammer": 650
+  },
+  {
+   "house": "Van Ham",
+   "date": "2022-11-17",
+   "sale": "490 Fine Art",
+   "lot": "763",
+   "title": "Landschaft mit Windmühle",
+   "year": "um 1851",
+   "tech": "Öl auf Papier, auf Sperrholz kaschiert",
+   "medium": "karton",
+   "h": 15.5,
+   "w": 25.5,
+   "lo": 20000,
+   "hi": 24000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-landscape-with-a-windmill--id-49298-item.html",
+   "note": "Losseite: 23.760 € inkl. Aufgeld ÷ 1,32 = 18.000 €. Datum laut https://veryimportantlot.com/en/lot/view/carl-spitzweg-842594.",
+   "hammer": 18000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2023-05-15",
+   "sale": "Van Ham (Mai 2023)",
+   "lot": "156",
+   "title": "Frau mit Last (Studie)",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 33,
+   "w": 22.5,
+   "lo": 800,
+   "hi": 1000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-woman-carrying-a-load--id-54868-item.html",
+   "note": "Losseite: 1.320 € inkl. Aufgeld ÷ 1,32 = 1.000 €. Datum 15.05.2023 laut https://veryimportantlot.com/en/lot/view/carl-spitzweg-951003.",
+   "hammer": 1000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-05-17",
+   "sale": "516 Fine Art",
+   "lot": "1133",
+   "title": "Drei rastende Schulmädchen",
+   "year": "um 1875",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 21.5,
+   "w": 13.5,
+   "lo": 30000,
+   "hi": 40000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-three-school-girls-resting--id-66034-item.html",
+   "note": "Losseite: „Result: (incl. premium) 39.600 €“ ÷ 1,32 = 30.000 €. Die Seite nennt kein Datum; datiert über das Nachbarlos 1134 (Auktion A516, 17.05.2024), das Van Ham auf der Losseite von „Föhre bey Oberaudorf“ verlinkt.",
+   "hammer": 30000
+  },
+  {
+   "house": "Van Ham",
+   "date": "2025-05-16",
+   "sale": "532 Fine Art",
+   "lot": "1288",
+   "title": "Auf der Alm (Berglandschaft – Mädchen auf einer Anhöhe)",
+   "year": "um 1875–80",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 15.5,
+   "w": 25.5,
+   "lo": 25000,
+   "hi": 35000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/carl-spitzweg-auf-der-alm-mountainscape-girls-on-a-plateau--id-76101-item.html",
+   "note": "Losseite (Aufruf 16.05.2025) ohne Ergebnis; „Sold € 50 160“ (32 % Aufgeld) und Auktion A532 laut https://veryimportantlot.com/en/lot/view/auf-der-alm-berglandschaft-madchen-auf-einer-an-1424167 ÷ 1,32 = 38.000 €.",
+   "hammer": 38000
+  },
+  {
+   "house": "Neumeister",
+   "date": "2024-06-26",
+   "sale": "Juni-Auktion 2024",
+   "lot": "181",
+   "title": "Die Frühstückslektüre",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 20.6,
+   "w": 13.6,
+   "lo": 50000,
+   "hi": 60000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1237557",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); kein Zuschlag angegeben („The auction is completed“)."
+  },
+  {
+   "house": "Neumeister",
+   "date": "2024-09-25",
+   "sale": "September-Auktion 2024",
+   "lot": "311",
+   "title": "Die Heimkehrer (Wanderndes Paar in einer Felsschlucht)",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 29.8,
+   "w": 21.9,
+   "lo": 25000,
+   "hi": 30000,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1293624",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); „Sold € 38 000“ als Zuschlag übernommen (mit 30 % Aufgeld kein glatter Zuschlag). „S im Rhombus“. Titel teils aus dem Englischen übersetzt.",
+   "year": "um 1871–75",
+   "hammer": 38000
+  },
+  {
+   "house": "Neumeister",
+   "date": "2024-09-25",
+   "sale": "September-Auktion 2024",
+   "lot": "312",
+   "title": "Voralpenlandschaft",
+   "tech": "Öl auf Papier, auf Karton kaschiert",
+   "medium": "karton",
+   "h": 14.7,
+   "w": 31.1,
+   "lo": 10000,
+   "hi": 12000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1293625",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); kein Zuschlag angegeben. Titel aus dem Englischen übersetzt."
+  },
+  {
+   "house": "Neumeister",
+   "date": "2024-09-25",
+   "sale": "September-Auktion 2024",
+   "lot": "313",
+   "title": "Anhöhe über dem Ampertal mit rastendem Wanderer",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 12.8,
+   "w": 25.7,
+   "lo": 15000,
+   "hi": 18000,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1293626",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); „Sold € 15 000“ als Zuschlag übernommen. Titel aus dem Englischen übersetzt.",
+   "hammer": 15000
+  },
+  {
+   "house": "Neumeister",
+   "date": "2025-12-03",
+   "sale": "419 Kunst und Antiquitäten Winter 2025",
+   "lot": "261",
+   "title": "Einsiedelei in einer Bergschlucht, mit Katze vor der Hütte am Bach",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 48,
+   "w": 26.3,
+   "lo": 35000,
+   "hi": 40000,
+   "status": "v",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1512540",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); „Sold € 28 000“ als Zuschlag übernommen. „S im Rhombus“. Titel aus dem Englischen übersetzt.",
+   "hammer": 28000
+  },
+  {
+   "house": "Neumeister",
+   "date": "2025-12-03",
+   "sale": "419 Kunst und Antiquitäten Winter 2025",
+   "lot": "262",
+   "title": "Mondnacht mit dorischem Tempel",
+   "tech": "Öl auf Karton",
+   "medium": "karton",
+   "h": 35.6,
+   "w": 46.9,
+   "lo": 20000,
+   "hi": 25000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1512541",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); kein Zuschlag angegeben.",
+   "year": "um 1875"
+  },
+  {
+   "house": "Neumeister",
+   "date": "2025-12-03",
+   "sale": "419 Kunst und Antiquitäten Winter 2025",
+   "lot": "263",
+   "title": "Landschaft mit Resten einer römischen Tempelruine",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 20.9,
+   "w": 14.4,
+   "lo": 12000,
+   "hi": 15000,
+   "status": "n",
+   "url": "https://veryimportantlot.com/en/lot/view/carl-spitzwegcarl-spitzweg-1512542",
+   "note": "Ergebnis und Daten von veryimportantlot.com (Neumeister-Losseiten nicht gefunden); kein Zuschlag angegeben. Titel aus dem Englischen übersetzt."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2022-05-21",
+   "sale": "1197 Kunst des 19. Jahrhunderts",
+   "lot": "2359",
+   "title": "Segelschiffe in einem venezianischen Kanal",
+   "tech": "Bleistift",
+   "medium": "papier",
+   "h": 27.7,
+   "w": 21.6,
+   "lo": 2000,
+   "hi": 3000,
+   "hammer": 3000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/spitzweg-carl.html",
+   "note": "Künstlerverzeichnis: 3.750 € inkl. Aufgeld ÷ 1,25 = 3.000 €. Datum, Technik, Maße und Schätzung aus dem Katalog 1197 (https://Lempertz.com/lempertz_api/images/Kat_1197_19JH_Mai_2022_DS.pdf); Losseite nicht abrufbar."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-10-26",
+   "sale": "1262 Romantik und Realismus (Privatsammlung), Berlin",
+   "lot": "12",
+   "title": "Der abgefangene Liebesbrief",
+   "tech": "Gemälde, Technik nicht geprüft",
+   "medium": "lw",
+   "tech_offen": true,
+   "lo": 80000,
+   "hi": 100000,
+   "hammer": 95000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/artist-index/detail/spitzweg-carl.html",
+   "note": "Künstlerverzeichnis: 119.700 € inkl. Aufgeld ÷ 1,26 = 95.000 €. Schätzung und Datum laut Vorbericht https://www.lempertz.com/en/press/a-highly-important-collection-with-passion-and-expertise.html; Losseite nicht abrufbar, Technik und Maße offen."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2024-10-26",
+   "sale": "1262 Romantik und Realismus (Privatsammlung), Berlin",
+   "lot": "14",
+   "title": "Der Hagestolz",
+   "year": "1847/49",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 38,
+   "w": 46,
+   "lo": 50000,
+   "hi": 70000,
+   "hammer": 60000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1262-1/14-carl-spitzweg.html",
+   "note": "Losseite: 75.600 € inkl. Aufgeld ÷ 1,26 = 60.000 €. Wichmann 458."
+  },
+  {
+   "house": "Lempertz",
+   "date": "2025-05-17",
+   "sale": "1266 Alte Meister und 19. Jahrhundert, Teil I",
+   "lot": "1108",
+   "title": "In der Schlucht (Haus im Grund mit rauchendem Kamin)",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 22,
+   "w": 14,
+   "lo": 20000,
+   "hi": 30000,
+   "hammer": 26000,
+   "status": "v",
+   "url": "https://www.lempertz.com/en/catalogues/lot/1266-1/1108-carl-spitzweg.html",
+   "note": "Losseite: 32.760 € inkl. Aufgeld ÷ 1,26 = 26.000 €. Monogramm „S im Rhombus“; Wichmann 1328."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2022-06-11",
+   "sale": "527 Kunst des 19. Jahrhunderts",
+   "lot": "301",
+   "title": "Der Alchimist (Chemicus)",
+   "year": "Ende 1840er Jahre",
+   "tech": "Öl auf Papier, kaschiert auf Karton",
+   "medium": "karton",
+   "h": 14.8,
+   "w": 19.5,
+   "lo": 12000,
+   "hi": 15000,
+   "hammer": 150000,
+   "status": "v",
+   "url": "https://kettererkunst.com/bio/carl-spitzweg-1808.php",
+   "note": "Künstlerseite Ketterer, „Lots sold“: 187.500 € (mit Aufgeld, 25 % im Juni 2022) → 150.000 €. Technik, Maße, Schätzung und Datum aus dem Katalog 527 (https://www.kettererkunst.de/downloads/KettererKunst-527-19J.pdf)."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2023-12-09",
+   "sale": "546 Kunst des 19. Jahrhunderts",
+   "lot": "303",
+   "title": "Der Postbote",
+   "year": "um 1860",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 27.2,
+   "w": 20.8,
+   "lo": 280000,
+   "hi": 340000,
+   "hammer": 280000,
+   "status": "v",
+   "url": "https://kettererkunst.com/bio/carl-spitzweg-1808.php",
+   "note": "Künstlerseite Ketterer: 355.600 € (mit Aufgeld, 27 % im Dezember 2023) → 280.000 €. Details aus dem Katalog 546 (https://www.kettererkunst.de/downloads/KettererKunst-546-19thCentury.pdf)."
+  },
+  {
+   "house": "Ketterer",
+   "date": "2025-12-06",
+   "sale": "601 Day Sale",
+   "lot": "131",
+   "title": "Lesender Einsiedler mit Raben in einer Schlucht",
+   "year": "um 1830–35",
+   "tech": "Öl auf Karton, auf Leinwand",
+   "medium": "karton",
+   "h": 41.5,
+   "w": 33.5,
+   "lo": 60000,
+   "hi": 80000,
+   "hammer": 280000,
+   "status": "v",
+   "url": "https://www.kettererkunst.com/2025",
+   "note": "Ergebnisliste Ketterer Dezember 2025 und Künstlerseite: 361.200 € (mit Aufgeld, 29 % ab Oktober 2025) → 280.000 €. Details aus dem Katalog 601 (https://www.kettererkunst.de/downloads/KettererKunst-601-DaySales-EN.pdf), Technik übersetzt."
+  },
+  {
+   "house": "Karl & Faber",
+   "date": "2024-05-17",
+   "sale": "324 Alte Meister & Kunst des 19. Jahrhunderts",
+   "lot": "46",
+   "title": "Mädchen im Walde (Schattiges Waldtal – Sennerin mit Kopflast)",
+   "year": "um 1860",
+   "tech": "Öl auf Holz",
+   "medium": "karton",
+   "h": 20.2,
+   "w": 27.4,
+   "lo": 25000,
+   "hi": 35000,
+   "hammer": 35000,
+   "status": "v",
+   "url": "https://karlundfaber.de/_media/2024/05/kf_nachbericht_am19jh_2024_05_24.pdf",
+   "note": "Nachbericht: 44.450 € inkl. 27 % Aufgeld ohne MwSt. ÷ 1,27 = 35.000 €. Technik, Maße, Schätzung und Datum aus dem Katalog 324 (https://www.karlundfaber.de/_media/2024/04/324_am_web.pdf). „S im Rhombus“; Roennefahrt 321, Wichmann 1434."
+  }
+ ]
+}

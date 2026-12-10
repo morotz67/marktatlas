@@ -485,8 +485,11 @@
    "slug": "carl-spitzweg",
    "name": "Carl Spitzweg",
    "wave": 2,
-   "status": "claimed",
-   "claimed_at": "2026-12-10T18:51:57Z"
+   "status": "done",
+   "claimed_at": "2026-12-10T18:51:57Z",
+   "done_at": "2026-12-10T19:09:59Z",
+   "lots": 28,
+   "note": "volle Seite; 28 Lose Juni 2021 – Dez. 2025 (23 Zuschläge). Offen: Lempertz-Lose der Auktionen 1209/1231/1254/1300 (Datum nicht prüfbar, Lospages PROVENANCE-gesperrt), Ketterer 611 „Mondscheingeiger“ (180.600 € mit Aufgeld, Datum offen), K&F 324 Lose 47–49 (ohne Einzelpreis), Grisebach 01.06.2023 Lose 233/234 (Ergebnis nicht gefunden)"
   },
   {
    "slug": "adolph-menzel",
