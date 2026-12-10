@@ -475,8 +475,11 @@
    "slug": "caspar-david-friedrich",
    "name": "Caspar David Friedrich",
    "wave": 2,
-   "status": "claimed",
-   "claimed_at": "2026-12-10T18:28:15Z"
+   "status": "done",
+   "claimed_at": "2026-12-10T18:28:15Z",
+   "done_at": "2026-12-10T18:51:43Z",
+   "lots": 12,
+   "note": "volle Seite; 12 Zuschläge Nov. 2023 – Nov. 2025, nur Papierarbeiten. Nicht aufgenommen: Karlsruher Skizzenbuch (Zuschlag 1,45 Mio., Käufer zurückgetreten), K&F 2024 Lose 110/111 und Grisebach 366 Lose 115/170 ohne belegtes Ergebnis, Sotheby's NY 2025 (USD)"
   },
   {
    "slug": "carl-spitzweg",

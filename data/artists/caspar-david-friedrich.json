@@ -1,0 +1,515 @@
+{
+ "slug": "caspar-david-friedrich",
+ "name": "Caspar David Friedrich",
+ "status": "published",
+ "region": "mitte",
+ "stand": "2026-12-10",
+ "birth": {
+  "date": "1774-09-05",
+  "place": "Greifswald",
+  "text": "5. September 1774 Greifswald"
+ },
+ "death": {
+  "date": "1840-05-07",
+  "place": "Dresden",
+  "text": "7. Mai 1840 Dresden"
+ },
+ "same_as": [
+  "https://www.deutsche-biographie.de/pnd118535889.html",
+  "https://d-nb.info/gnd/118535889",
+  "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+  "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+ ],
+ "sort_name": "Friedrich",
+ "split_year": 2025,
+ "ort": "Dresden",
+ "list_line": "Landschaftsmaler der Romantik, Zeichnungen und Aquarelle",
+ "lead": "Caspar David Friedrich war Landschaftsmaler der deutschen Romantik. Er lebte ab 1798 in Dresden. Gemälde von ihm kamen seit 2021 in den geprüften Quellen nicht zur Auktion; gehandelt werden Zeichnungen, Aquarelle, Sepiablätter und Radierungen. Diese Seite fasst zusammen, was sie im Auktionshandel erzielen, wo sie sich verkaufen, woran man Originale erkennt und wer er war. Jeder Zuschlag ist mit seiner Quelle verlinkt, weitere Angaben belegen die Quellen am Ende der Seite.",
+ "facts": [
+  [
+   "Ausbildung",
+   "Zeichenunterricht bei Johann Gottfried Quistorp in Greifswald, Kunstakademie Kopenhagen 1794–1798"
+  ],
+  [
+   "Wirkungsort",
+   "Dresden ab 1798, Studienreisen unter anderem nach Rügen und Böhmen"
+  ],
+  [
+   "Im Handel",
+   "Zeichnungen, Aquarelle, Sepiablätter und Radierungen; seit 2021 kein Gemälde belegt"
+  ],
+  [
+   "Werkverzeichnisse",
+   "Börsch-Supan/Jähnig 1973 (Gemälde, Druckgrafik, bildmäßige Zeichnungen), Grummt 2011 (alle Zeichnungen)"
+  ]
+ ],
+ "marktwert": "Blätter meist {q1_all}–{q3_all} € Zuschlag, Aquarelle bis {max_hammer} €; Radierungen 14.000–17.000 €",
+ "absatzmarkt": "Berlin (Grisebach)",
+ "headline": "Blätter meist {q1_all}–{q3_all} €, Aquarelle bis {max_hammer} €",
+ "kurz": "Von {period} ließen sich {n_lots} Zuschläge belegen, {n_house1} davon bei {house1} in Berlin. Alle sind Arbeiten auf Papier: Zeichnungen, Aquarelle, Sepiablätter und drei Radierungen. Die mittlere Hälfte der Zuschläge lag zwischen {q1_all} und {q3_all} €, der Median bei {med_all} €. Am höchsten lag das Aquarell „{max_title}“ mit {max_hammer} € bei {max_house} im November 2023. Ein Gemälde kam in dieser Zeit in den geprüften Quellen nicht zur Auktion.",
+ "figs": [
+  [
+   "{max_hammer} €",
+   "höchster Zuschlag: „{max_title}“, Aquarell, {max_size}, {max_house} {max_year}"
+  ],
+  [
+   "{med_all} €",
+   "Median-Zuschlag aller Blätter, mittlere Hälfte {q1_all}–{q3_all} €"
+  ],
+  [
+   "14.000–17.000 €",
+   "Zuschläge für drei Radierungen, 2024–2025"
+  ],
+  [
+   "{n_house1} von {n_lots}",
+   "Zuschlägen bei {house1} in Berlin"
+  ]
+ ],
+ "markt": {
+  "preis": [
+   "Entscheidend sind Technik und Ausführung. Ein Aquarell und große Federzeichnungen erzielten die höchsten Preise: „Alte Elbbrücke bei Meißen“ (frühestens 1816) 200.000 €, „Landschaft mit Felsgipfel“ (um 1799) 180.000 € und das Sepiablatt „Feuer in einer Kirchenruine“ (um 1800/01, 50 × 72 cm) 125.000 €. Bleistiftstudien von Wolken, Wald und Baumwurzeln lagen bei 50.000 bis 60.000 €, die frühe Figurenstudie „Zwei wandernde alte Bauern“ (1801) bei 90.000 €.",
+   "Die Schätzungen trafen meist. {years_old} fiel bei keinem der {n_est_old} Lose der Zuschlag unter die untere Schätzung, {years_new} bei {below_est_new} von {n_est_new}. Fünf Zuschläge lagen genau auf der unteren Schätzung. Deutlich darüber gingen „Landschaft mit Felsgipfel“ (Schätzung 80.000–120.000 €) und „Zwei wandernde alte Bauern“ (50.000–70.000 €).",
+   "Die drei Radierungen lagen deutlich darunter. „Die Brandstätte“ (1802) brachte bei Van Ham 2024 17.000 € und bei Grisebach 2025 14.000 €, „Weg zwischen Laubbäumen mit Staffage“ (1800) bei Grisebach 2024 15.000 €.",
+   "Nicht jedes angebotene Blatt wird verkauft. Bei Karl & Faber blieb das Aquarell „Morgennebel – Böhmische Landschaft“ (1828, Schätzung 150.000–200.000 €) im Mai 2024 unter dem Limit; das Haus meldete 152.400 € als Ergebnis unter Vorbehalt. Eine „Landschaft mit Wehr“ (um 1799), die Lempertz 2017 für 43.400 € mit Aufgeld verkauft hatte, bot Karl & Faber im selben Monat mit 40.000–60.000 € Schätzung an; im Nachbericht des Hauses steht dazu kein Ergebnis. Grisebach verkaufte im Juni 2025 ein Blatt gleichen Titels und fast gleicher Maße für 20.000 €."
+  ],
+  "kaeufer": "Auf den Zuschlag kommt das Aufgeld. Grisebach veröffentlicht Ergebnisse mit Aufgeld; bei allen Friedrich-Losen ergibt die Rückrechnung mit 27 % glatte Zuschläge. Die Versteigerungsbedingungen (Stand 10/2024) nennen 32 % bei Differenzbesteuerung und 27 % plus Umsatzsteuer bei Regelbesteuerung, für den Teil über 1.000.000 € weniger; seit Mai 2026 sind es 34 % bzw. 29 %. Van Ham berechnet 32 %, Karl & Faber nannte 2024 27 % ohne Mehrwertsteuer.",
+  "spitzen": "Das „Karlsruher Skizzenbuch“ von 1804 mit Bleistiftzeichnungen auf 33 Seiten erhielt bei Grisebach am 30. November 2023 den Zuschlag bei 1.450.000 €, mit Aufgeld 1.819.000 €. Der Käufer trat zurück; 2024 erwarben das Kupferstichkabinett Berlin, die Staatlichen Kunstsammlungen Dresden und die Klassik Stiftung Weimar das Buch gemeinsam von Grisebach, einen Preis nannten sie nicht. Es fehlt deshalb in Tabelle und Kennzahlen. Vor 2021 brachte bei Grisebach 2018 das Aquarell „Mittelgebirgslandschaft“ (um 1828) 250.000 € mit Aufgeld."
+ },
+ "euro_ok": [
+  "1.450.000",
+  "1.819.000",
+  "152.400",
+  "43.400",
+  "250.000",
+  "1.000.000"
+ ],
+ "absatz": {
+  "text": [
+   "Friedrich wird vor allem in Berlin gehandelt. {n_house1} der {n_lots} belegten Zuschläge erzielte {house1}, darunter alle ab 90.000 €. Zuletzt versteigerte Grisebach im November 2025 zwei Blätter aus der Sammlung Walter Bauer.",
+   "Van Ham in Köln verkaufte 2024 zwei Blätter aus der Sammlung Kasper König, Karl & Faber in München im Mai 2024 eine Bleistiftzeichnung. Das Künstlerverzeichnis von Lempertz in Köln nennt nur zwei ältere Verkäufe.",
+   "International kommen Friedrich-Blätter selten zur Auktion. Sotheby's in New York verkaufte im Februar 2025 die Tuschzeichnung „Der Strand bei Wieck bei Greifswald“ (um 1815–21) für 600.000 US-Dollar Zuschlag, 720.000 Dollar mit Aufgeld, bei einer Schätzung von 250.000–350.000 Dollar.",
+   "Bei sehr bedeutenden Blättern kann der Kulturgutschutz den Verkauf ins Ausland einschränken. Werke können in das Verzeichnis national wertvollen Kulturgutes eingetragen werden; für das Karlsruher Skizzenbuch schlug das Land Berlin 2023 kurz vor der Auktion die Eintragung vor. Solange ein solches Verfahren läuft, darf das Werk nicht ausgeführt werden."
+  ],
+  "liquiditaet": "Gut, mit Vorbehalt. Alle {n_lots} belegten Lose fanden einen Käufer, doch die Häuser zeigen Lose ohne Zuschlag kaum. Ohne belegbares Ergebnis blieben zwei Blätter bei Grisebach im Juni 2025, darunter ein Aquarell von 1809 mit 200.000–300.000 € Schätzung, und zwei bei Karl & Faber im Mai 2024. Das Angebot ist klein: Für 2021 und 2022 ließ sich kein Zuschlag belegen, für 2024 und 2025 je fünf."
+ },
+ "echtheit": {
+  "punkte": [
+   [
+    "Werkverzeichnis-Nummer",
+    "Gute Losbeschreibungen nennen die Nummer bei Börsch-Supan/Jähnig (1973) oder bei Christina Grummt (2011), etwa „Börsch-Supan/Jähnig 18; Grummt 142“ für die „Landschaft mit Wehr“ bei Karl & Faber. Fehlt ein Blatt dort, zählen Gutachten: Der „Wurzelbereich einer Erle“ steht „nicht bei Grummt“ und kam mit Gutachten von Helmut Börsch-Supan und Christina Grummt in den Handel."
+   ],
+   [
+    "Datierungen und Aufschriften",
+    "Friedrich datierte Studien oft auf den Tag, etwa „den 16t Maij 1828“ auf dem Aquarell „Morgennebel“; die Seiten des Karlsruher Skizzenbuchs tragen Daten vom 25. April bis 1. Juni 1804. Die „Waldstudie“ ist rückseitig „Friedrich f“ signiert. Aufschriften auf Unterlagen beweisen nichts: Auf dem Untersatzbogen der „Landschaft mit Wehr“ steht „L. (sic) D. Friedrich fec.“."
+   ],
+   [
+    "Radierungen und Holzschnitte",
+    "Friedrich radierte um 1800 einige kleine Platten, etwa „Die Brandstätte“ (1802, Platte rund 9 × 14 cm). Grisebach gibt dafür Werkverzeichnis-Nummer und Zustand an (Börsch-Supan/Jähnig 84, 2. Zustand). Holzschnitte nach seinen Entwürfen schnitt sein Bruder Christian. Drucke gibt es in mehreren Exemplaren; ihre Preise nicht mit Zeichnungen vergleichen."
+   ],
+   [
+    "Umkreis und Nachfolge",
+    "In Dresden arbeiteten Zeitgenossen wie Carl Gustav Carus in ähnlicher Art. Blätter mit „Umkreis“, „Nachfolge“ oder „zugeschrieben“ nicht mit gesicherten Friedrich-Preisen vergleichen."
+   ],
+   [
+    "Herkunft",
+    "Die belegten Lose nennen ihre Vorbesitzer, etwa die Sammlungen Walter Bauer in Fulda und Kasper König oder den Sammler Woldemar Kunis aus Dohna bei Dresden mit Sammlerstempel. Eine lückenlose Herkunft stützt Zuschreibung und Preis."
+   ]
+  ],
+  "preis_drueckt": "Ein Blatt ohne Werkverzeichnis-Nummer und ohne Gutachten, eine unsichere Zuschreibung, Lichtschäden, Stockflecken und Beschnitt. Bei Radierungen: schwache oder späte Abzüge und fehlende Angabe des Zustands.",
+  "werkverzeichnis": "Helmut Börsch-Supan und Karl Wilhelm Jähnig: Caspar David Friedrich. Gemälde, Druckgraphik und bildmäßige Zeichnungen, München 1973. Christina Grummt: Caspar David Friedrich. Die Zeichnungen. Das gesamte Werk, 2 Bände, München 2011. Bei Karl & Faber lagen 2024 für „Morgennebel“ ein Gutachten von Helmut Börsch-Supan vor, für den „Wurzelbereich einer Erle“ Gutachten von Börsch-Supan und Christina Grummt."
+ },
+ "leben": {
+  "text": [
+   "Caspar David Friedrich wurde am 5. September 1774 in Greifswald geboren, das damals zu Schwedisch-Pommern gehörte. Ab 1790 nahm er Zeichenunterricht bei Johann Gottfried Quistorp, dem Zeichenlehrer der Universität. Von 1794 bis 1798 studierte er an der Kunstakademie in Kopenhagen, unter anderem bei Jens Juel und Christian August Lorentzen. 1798 ließ er sich in Dresden nieder, wo er bis zu seinem Tod lebte.",
+   "In den ersten Dresdner Jahren arbeitete er vor allem mit Feder, Bleistift und Sepia, einer braunen Tusche. 1805 zeichnete Goethe zwei seiner Sepiablätter bei den Weimarer Preisaufgaben mit der Hälfte des Preises aus. 1808 zeigte Friedrich in seinem Atelier das Altarbild „Das Kreuz im Gebirge“, den Tetschener Altar; die Kritik daran löste 1809 einen Streit über die Landschaftsmalerei aus. 1810 kaufte der preußische Kronprinz die Gemälde „Der Mönch am Meer“ und „Abtei im Eichwald“, und Friedrich wurde Mitglied der Berliner Akademie.",
+   "1816 wurde er Mitglied der Dresdner Akademie, 1824 außerordentlicher Professor; eine volle Professur bekam er nie. 1818 heiratete er Caroline Bommer. Seine Bilder komponierte er im Atelier, nach Bleistiftstudien, die er draußen gezeichnet hatte, oft mit Notizen zu Ort und Datum.",
+   "Mitte der 1830er Jahre erlitt er einen Schlaganfall. Danach konnte er kaum noch in Öl malen und arbeitete in Sepia und Aquarell. Sein Ansehen war da schon gesunken. Er starb am 7. Mai 1840 in Dresden. Wiederentdeckt wurde er Anfang des 20. Jahrhunderts, vor allem durch eine große Ausstellung in Berlin 1906. Zum 250. Geburtstag zeigte die Hamburger Kunsthalle 2023/24 „Caspar David Friedrich. Kunst für eine neue Zeit“, danach folgten eigene Ausstellungen in Berlin und Dresden."
+  ],
+  "museen": "Gemälde besitzen unter anderem die Alte Nationalgalerie in Berlin („Der Mönch am Meer“, „Abtei im Eichwald“), die Galerie Neue Meister in Dresden (Tetschener Altar) und die Hamburger Kunsthalle. Das Karlsruher Skizzenbuch gehört seit 2024 gemeinsam dem Kupferstichkabinett Berlin, den Staatlichen Kunstsammlungen Dresden und der Klassik Stiftung Weimar.",
+  "timeline": [
+   [
+    "1774",
+    "geboren in Greifswald"
+   ],
+   [
+    "1794",
+    "Kunstakademie Kopenhagen"
+   ],
+   [
+    "1798",
+    "Umzug nach Dresden"
+   ],
+   [
+    "1805",
+    "Weimarer Preis für zwei Sepiablätter"
+   ],
+   [
+    "1808",
+    "„Das Kreuz im Gebirge“ (Tetschener Altar)"
+   ],
+   [
+    "1810",
+    "Mitglied der Berliner Akademie"
+   ],
+   [
+    "1816",
+    "Mitglied der Dresdner Akademie"
+   ],
+   [
+    "1824",
+    "außerordentlicher Professor"
+   ],
+   [
+    "1840",
+    "gestorben in Dresden"
+   ]
+  ]
+ },
+ "werkgruppen": [
+  {
+   "t": "Aquarelle und große Sepiablätter",
+   "d": "Ausgeführte Landschaften und Architekturansichten. Belegt sind zwei Zuschläge: 125.000 und 200.000 €.",
+   "bsp": "„Alte Elbbrücke bei Meißen“, Grisebach 2023: {max_hammer} €"
+  },
+  {
+   "t": "Frühe Federzeichnungen, 1795–1801",
+   "d": "Landschaften und Figurenstudien in Feder, teils laviert, aus der Kopenhagener und frühen Dresdner Zeit. Zuschläge zwischen 20.000 und 180.000 €.",
+   "bsp": "„Landschaft mit Felsgipfel“ (um 1799), Grisebach 2025: 180.000 €"
+  },
+  {
+   "t": "Bleistiftstudien",
+   "d": "Studien von Wolken, Bäumen und Wald. Drei Zuschläge zwischen 50.000 und 60.000 €."
+  },
+  {
+   "t": "Radierungen",
+   "d": "Kleine Platten um 1800, in mehreren Abzügen erhalten. Drei Zuschläge zwischen 14.000 und 17.000 €."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist eine Zeichnung von Caspar David Friedrich wert?",
+   "a": "Von {period} brachten belegte Blätter meist {q1_all} bis {q3_all} € Zuschlag, der Median lag bei {med_all} €. Bleistiftstudien lagen bei 50.000 bis 60.000 €, frühe Federzeichnungen zwischen 20.000 und 180.000 €, ein Aquarell und ein großes Sepiablatt bei 200.000 und 125.000 €. Radierungen brachten 14.000 bis 17.000 €."
+  },
+  {
+   "q": "Kommen Gemälde von Friedrich auf den Markt?",
+   "a": "Kaum. In den geprüften Auktionsergebnissen seit 2021 fand sich kein Gemälde. Gehandelt werden Zeichnungen, Aquarelle, Sepiablätter und Radierungen."
+  },
+  {
+   "q": "Wo verkauft man ein Blatt von Friedrich?",
+   "a": "Die meisten und die höchsten belegten Zuschläge erzielte {house1} in Berlin. Van Ham in Köln und Karl & Faber in München verkauften 2024 einzelne Blätter, Sotheby's in New York 2025 eine Tuschzeichnung."
+  },
+  {
+   "q": "Wie prüft man, ob ein Blatt echt ist?",
+   "a": "Zuerst in den Werkverzeichnissen nachsehen: Börsch-Supan/Jähnig (1973) und Grummt (2011, alle Zeichnungen). Fehlt das Blatt dort, braucht es ein Gutachten; bei Karl & Faber stammten sie 2024 von Helmut Börsch-Supan und Christina Grummt. Dazu Herkunft und Zustand prüfen."
+  },
+  {
+   "q": "Darf man ein bedeutendes Blatt ins Ausland verkaufen?",
+   "a": "Nicht in jedem Fall. Bedeutende Werke können in das Verzeichnis national wertvollen Kulturgutes eingetragen werden. Für das Karlsruher Skizzenbuch schlug das Land Berlin 2023 vor der Auktion die Eintragung vor; solange ein solches Verfahren läuft, darf das Werk nicht ausgeführt werden."
+  },
+  {
+   "q": "Was zahlt der Käufer zusätzlich zum Zuschlag?",
+   "a": "Bei Grisebach laut Versteigerungsbedingungen (Stand 10/2024) 32 % Aufgeld bei Differenzbesteuerung oder 27 % plus Umsatzsteuer, seit Mai 2026 34 % bzw. 29 %. Bei Van Ham 32 %, bei Karl & Faber 2024 27 % ohne Mehrwertsteuer."
+  }
+ ],
+ "methodik_extra": "Grisebach zeigt im Objektarchiv Ergebnisse mit Aufgeld. Mit 27 % zurückgerechnet ergeben alle Friedrich-Lose glatte Zuschläge, mit den 32 % der Versteigerungsbedingungen für differenzbesteuerte Lose keines. Das Ergebnis der „Landschaft mit Wehr“ (Juni 2025) steht in der Liste weiterer Friedrich-Werke im Objektarchiv, nicht auf der eigenen Losseite. Technikangaben von Grisebach sind aus dem Englischen übersetzt. Van Ham: Ergebnisse mit Aufgeld von den Losseiten, mit 32 % zurückgerechnet. Karl & Faber: Ergebnis mit 27 % Aufgeld ohne Mehrwertsteuer aus dem Nachbericht vom 24.05.2024, Technik, Maße und Schätzung aus dem Katalog 324. Nicht in Tabelle und Kennzahlen: das Karlsruher Skizzenbuch (Zuschlag 2023, der Käufer trat zurück, Verkauf 2024 außerhalb der Auktion); bei Karl & Faber 2024 „Morgennebel“ (Ergebnis unter Vorbehalt) und „Landschaft mit Wehr“ (kein Ergebnis veröffentlicht); bei Grisebach im Juni 2025 die Lose 115 („Gotische Backsteinbauten und kleine Baumstudien“, 1809, Titel übersetzt) und 170 („Ruinendurchblick“, um 1798), für die sich kein Ergebnis belegen ließ; die Tuschzeichnung bei Sotheby's New York 2025 (Ergebnis in US-Dollar, Zuschlag nur aus einem Marktbericht). Grisebach-Verkäufe vor 2021 (2014–2018) fehlen. Bei Ketterer und Lempertz fand sich für die Zeit ab 2021 kein Friedrich-Los; die Künstlerseite von Invaluable war nicht abrufbar.",
+ "quellen": [
+  {
+   "t": "Grisebach, Objektarchiv: „Feuer in einer Kirchenruine“, mit Liste weiterer Friedrich-Werke und Ergebnissen",
+   "u": "https://www.grisebach.com/en/object-archive/4071067"
+  },
+  {
+   "t": "Grisebach, Versteigerungsbedingungen Stand 10/2024 (Aufgeld)",
+   "u": "https://grisebach.com/assets/downloads/grisebach_agb_102024.pdf"
+  },
+  {
+   "t": "Grisebach, Versteigerungsbedingungen Stand 15.5.2026 (Aufgeld)",
+   "u": "https://www.grisebach.com/assets/downloads/grisebach_versteigerungsbedingungen_150526.pdf"
+  },
+  {
+   "t": "Grisebach, Karlsruher Skizzenbuch: Auktion 354, Los 10, Schätzung 1.000.000–1.500.000 €",
+   "u": "https://cdf.grisebach.com/"
+  },
+  {
+   "t": "Grisebach, Pressemitteilung Winterauktionen 2023 (Skizzenbuch 1.819.000 € mit Aufgeld)",
+   "u": "https://www.grisebach.com/en/contact-us/press/spectacular-hammer-prices-in-the-millions-the-results-of-the-winter-auctions-at-grisebach"
+  },
+  {
+   "t": "Tagesspiegel, 30.11.2023: Skizzenbuch, Zuschlag 1,45 Millionen Euro, mit Aufgeld 1,819 Millionen",
+   "u": "https://www.tagesspiegel.de/kunstauktion-in-berlin-skizzenbuch-von-caspar-david-friedrich-fur-18-millionen-versteigert-10865653.html"
+  },
+  {
+   "t": "The Art Newspaper, 30.11.2023: Skizzenbuch zur Eintragung als national wertvolles Kulturgut vorgeschlagen",
+   "u": "https://www.theartnewspaper.com/2023/11/30/caspar-david-friedrich-sketchbook-to-be-sold-in-berlin-proposed-for-national-heritage-list"
+  },
+  {
+   "t": "The Art Newspaper, 12.07.2024: Käufer trat zurück, Erwerb durch Berlin, Dresden und Weimar",
+   "u": "https://www.theartnewspaper.com/2024/07/12/rare-caspar-david-friedrich-sketchbook-jointly-acquired-by-berlin-dresden-and-weimar-museums"
+  },
+  {
+   "t": "Grisebach, Pressemitteilung Juli 2024: Karlsruher Skizzenbuch vermittelt",
+   "u": "https://grisebach.com/assets/downloads/presse/2024/gri_pm_cdf_240711_v1_2_en.pdf"
+  },
+  {
+   "t": "Grisebach, Pressemitteilung 30.11.2025 (Winterauktionen, Sammlung Walter Bauer)",
+   "u": "https://www.grisebach.com/en/contact-us/press/weltrekorde-bieterschlachten-und-hervorragende-verkaufsquoten"
+  },
+  {
+   "t": "Grisebach, Objektarchiv: „Mittelgebirgslandschaft“, 30.05.2018, 250.000 € mit Aufgeld",
+   "u": "https://www.grisebach.com/en/object-archive/4046226"
+  },
+  {
+   "t": "Karl & Faber, Nachbericht Alte Meister und 19. Jahrhundert, 24.05.2024 (Ergebnisse, 27 % Aufgeld)",
+   "u": "https://karlundfaber.de/_media/2024/05/kf_nachbericht_am19jh_2024_05_24.pdf"
+  },
+  {
+   "t": "Karl & Faber, Katalog Auktion 324, 17. Mai 2024 (Lose 110–112, Gutachten, Werkverzeichnis-Nummern)",
+   "u": "https://www.karlundfaber.de/_media/2024/04/324_am_web.pdf"
+  },
+  {
+   "t": "Lempertz, Künstlerverzeichnis Caspar David Friedrich („Landschaft mit Wehr“, 43.400 € mit Aufgeld)",
+   "u": "https://www.lempertz.com/en/catalogues/artist-index/detail/friedrich-caspar-david.html"
+  },
+  {
+   "t": "Rehs Galleries, Bericht Sotheby's New York, Master Works on Paper, Februar 2025 (Zuschlag 600.000 US-Dollar)",
+   "u": "https://rehs.com/eng/2025/02/sothebys-ny-master-works-on-paper/"
+  },
+  {
+   "t": "HENI News: Sotheby's Master Works on Paper, 5. Februar 2025 (720.000 US-Dollar mit Aufgeld)",
+   "u": "https://heni.com/news/article/sotheby-s-master-works-on-paper-from-five-centuries-auction-in-new-york-2025-02-05t11-00-00-05"
+  },
+  {
+   "t": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie: Friedrich, Caspar David",
+   "u": "https://www.deutsche-biographie.de/118535889.html"
+  },
+  {
+   "t": "Sächsische Biografie: Caspar David Friedrich (Gerd-Helge Vogel)",
+   "u": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/1522_Caspar_David_Friedrich_(1774-1840).pdf"
+  },
+  {
+   "t": "Wikipedia (englisch): Caspar David Friedrich",
+   "u": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+  },
+  {
+   "t": "Hamburger Kunsthalle: Caspar David Friedrich. Kunst für eine neue Zeit (15.12.2023–1.4.2024)",
+   "u": "https://www.hamburger-kunsthalle.de/en/press/exhibitions/caspar-david-friedrich-0"
+  }
+ ],
+ "lots": [
+  {
+   "house": "Grisebach",
+   "date": "2023-11-30",
+   "sale": "Kunst des 19. Jahrhunderts (Winterauktionen 2023)",
+   "lot": "119",
+   "title": "Alte Elbbrücke bei Meißen",
+   "year": "frühestens 1816",
+   "tech": "Aquarell und Bleistift auf Velin",
+   "medium": "papier",
+   "h": 12.8,
+   "w": 20.6,
+   "lo": 200000,
+   "hi": 300000,
+   "hammer": 200000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4066401",
+   "note": "Objektarchiv: „Sold for: 254,000 EUR (incl. premium)“ ÷ 1,27 = 200.000 €. Technik aus dem Englischen übersetzt."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2023-11-30",
+   "sale": "Kunst des 19. Jahrhunderts (Winterauktionen 2023)",
+   "lot": "120",
+   "title": "Wolkenstudie in bergiger Landschaft",
+   "year": "um 1803",
+   "tech": "Bleistift auf Velin",
+   "medium": "papier",
+   "h": 13.1,
+   "w": 20.5,
+   "lo": 50000,
+   "hi": 70000,
+   "hammer": 50000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4067176",
+   "note": "Objektarchiv: 63.500 € inkl. Aufgeld ÷ 1,27 = 50.000 €."
+  },
+  {
+   "house": "Karl & Faber",
+   "date": "2024-05-17",
+   "sale": "324 Alte Meister & Kunst des 19. Jahrhunderts",
+   "lot": "112",
+   "title": "Wurzelbereich einer Erle",
+   "year": "um 1808?",
+   "tech": "Bleistift auf Velin",
+   "medium": "papier",
+   "h": 20.2,
+   "w": 18.1,
+   "lo": 60000,
+   "hi": 80000,
+   "hammer": 60000,
+   "status": "v",
+   "url": "https://karlundfaber.de/en/auctions/324/old-masters-19th-century-art/3240112",
+   "note": "Ergebnis 76.200 € inkl. 27 % Aufgeld ohne MwSt. laut Nachbericht vom 24.05.2024 (https://karlundfaber.de/_media/2024/05/kf_nachbericht_am19jh_2024_05_24.pdf) ÷ 1,27 = 60.000 €. Technik, Maße, Schätzung und Datum (Freitag, 17. Mai 2024) aus dem Katalog 324 (https://www.karlundfaber.de/_media/2024/04/324_am_web.pdf). „Nicht bei Grummt“; Gutachten Börsch-Supan (2014) und Grummt (2016)."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2024-05-30",
+   "sale": "Kunst des 19. Jahrhunderts (Sommerauktionen 2024)",
+   "lot": "101",
+   "title": "Weg zwischen Laubbäumen mit Staffage",
+   "year": "1800",
+   "tech": "Radierung",
+   "medium": "druck",
+   "h": 8.9,
+   "w": 12.8,
+   "lo": 15000,
+   "hi": 20000,
+   "hammer": 15000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4068061",
+   "note": "Objektarchiv: 19.050 € inkl. Aufgeld ÷ 1,27 = 15.000 €."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-01",
+   "sale": "The Kasper König Collection – His Private Choice",
+   "lot": "19",
+   "title": "Waldstudie",
+   "year": "um 1811",
+   "tech": "Bleistift auf Papier",
+   "medium": "papier",
+   "h": 19,
+   "w": 12,
+   "lo": 40000,
+   "hi": 60000,
+   "hammer": 50000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/caspar-david-friedrich-waldstudie--id-68405-item.html",
+   "note": "Losseite: „Result: (incl. premium) 66.000 €“ ÷ 1,32 = 50.000 €. Verso signiert „Friedrich f“."
+  },
+  {
+   "house": "Van Ham",
+   "date": "2024-10-01",
+   "sale": "The Kasper König Collection – His Private Choice",
+   "lot": "20",
+   "title": "Die Brandstätte",
+   "year": "1802",
+   "tech": "Radierung auf Papier",
+   "medium": "druck",
+   "h": 9,
+   "w": 14,
+   "lo": 12000,
+   "hi": 20000,
+   "hammer": 17000,
+   "status": "v",
+   "url": "https://auction.van-ham.com/en/caspar-david-friedrich-die-brandstaette--id-68406-item.html",
+   "note": "Losseite: „Result: (incl. premium) 22.440 €“ ÷ 1,32 = 17.000 €. Maße: Platte 9 × 14 cm, Blatt 20 × 28 cm."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2024-11-28",
+   "sale": "Ausgewählte Werke (Winterauktionen 2024)",
+   "lot": "56",
+   "title": "Zwei wandernde alte Bauern, Frau mit Krug, langer Mann",
+   "year": "1801",
+   "tech": "Bleistift und Feder in Sepia, laviert, auf Papier, beidseitig",
+   "medium": "papier",
+   "h": 18.7,
+   "w": 11.8,
+   "lo": 50000,
+   "hi": 70000,
+   "hammer": 90000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4069653",
+   "note": "Objektarchiv: 114.300 € inkl. Aufgeld ÷ 1,27 = 90.000 €. Technik aus dem Englischen übersetzt."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-06-05",
+   "sale": "366 Kunst des 19. Jahrhunderts",
+   "lot": "100",
+   "title": "Kirche von Lyngby",
+   "year": "um 1795/97",
+   "tech": "Feder in Braun, laviert, auf Bütten",
+   "medium": "papier",
+   "h": 16.4,
+   "w": 20.5,
+   "lo": 70000,
+   "hi": 90000,
+   "hammer": 60000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4070910",
+   "note": "Objektarchiv: 76.200 € inkl. Aufgeld ÷ 1,27 = 60.000 €."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-06-05",
+   "sale": "366 Kunst des 19. Jahrhunderts",
+   "lot": "106",
+   "title": "Landschaft mit Wehr",
+   "year": "um 1799",
+   "tech": "Feder und Tusche in Grau, laviert, auf braunem Papier",
+   "medium": "papier",
+   "h": 9.3,
+   "w": 16.8,
+   "lo": 20000,
+   "hi": 30000,
+   "hammer": 20000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/lot/4070923",
+   "note": "Losseite (Auktion 366, 5. Juni 2025). Ergebnis „Sold for: EUR 25,400“ aus der Liste weiterer Friedrich-Werke im Grisebach-Objektarchiv (https://www.grisebach.com/en/object-archive/4070910) ÷ 1,27 = 20.000 €."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-06-05",
+   "sale": "366 Kunst des 19. Jahrhunderts",
+   "lot": "121",
+   "title": "Feuer in einer Kirchenruine",
+   "year": "um 1800/01",
+   "tech": "Sepia über Bleistift auf Papier",
+   "medium": "papier",
+   "h": 50,
+   "w": 72,
+   "lo": 130000,
+   "hi": 150000,
+   "hammer": 125000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4071067",
+   "note": "Objektarchiv: 158.750 € inkl. Aufgeld ÷ 1,27 = 125.000 €. Schätzung laut Erratum der Losseite 130.000–150.000 €."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-11-27",
+   "sale": "370 Die Sammlung Walter Bauer",
+   "lot": "149",
+   "title": "Landschaft mit Felsgipfel",
+   "year": "um 1799",
+   "tech": "Feder und schwarze Tusche, laviert, und Bleistift auf gelblichem Velin",
+   "medium": "papier",
+   "h": 18.3,
+   "w": 26.9,
+   "lo": 80000,
+   "hi": 120000,
+   "hammer": 180000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4071633",
+   "note": "Objektarchiv: 228.600 € inkl. Aufgeld ÷ 1,27 = 180.000 €; dieselbe Summe nennt die Pressemitteilung vom 30.11.2025."
+  },
+  {
+   "house": "Grisebach",
+   "date": "2025-11-27",
+   "sale": "370 Die Sammlung Walter Bauer",
+   "lot": "193",
+   "title": "Die Brandstätte",
+   "year": "1802",
+   "tech": "Radierung auf gelblichem Papier",
+   "medium": "druck",
+   "h": 9.4,
+   "w": 13.6,
+   "lo": 15000,
+   "hi": 20000,
+   "hammer": 14000,
+   "status": "v",
+   "url": "https://www.grisebach.com/en/object-archive/4071634",
+   "note": "Objektarchiv: 17.780 € inkl. Aufgeld ÷ 1,27 = 14.000 €. Maße Platte, Blatt 20,5 × 28,5 cm; Börsch-Supan/Jähnig 84, 2. Zustand."
+  }
+ ]
+}
