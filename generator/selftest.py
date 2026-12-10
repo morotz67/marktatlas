@@ -12,4 +12,6 @@ assert S["n_lots"] == 65 and S["n_sold"] == 53, S
 assert S["max_hammer"] == "21.000", S["max_hammer"]
 assert S["med_old_main"] == "3.400" and S["med_new_main"] == "2.200", (S["med_old_main"], S["med_new_main"])
 assert S["offers_region_pct"] == 73
+assert build.offer_gaps(a) == [("Düsseldorfer Auktionshaus", 8), ("Wettmann", 8), ("Historia Auctionata", 4), ("Hargesheimer", 3)], build.offer_gaps(a)
+assert "Ohne geprüfte Ergebnisse auf dieser Seite: Düsseldorfer Auktionshaus (8 Angebote), Wettmann (8 Angebote), Historia Auctionata (4 Angebote) und Hargesheimer (3 Angebote)." in page
 print("Selbsttest ok:", out)

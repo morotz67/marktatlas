@@ -77,7 +77,8 @@
 <div>{% if offers_html %}<h3>Angebotene Lose nach Auktionshaus, {{ a.offers.zeitraum }}</h3>
 <div class="legend"><span><i class="k-dot" style="border-radius:2px"></i>{{ a.offers.region_label }}</span><span><i class="k-dot" style="border-radius:2px;background:var(--gray)"></i>übrige Häuser</span></div>
 {{ offers_html|safe }}
-<p class="sm" style="margin-top:10px">Gezählt sind Angebote, nicht Verkäufe. Quelle: {{ a.offers.quelle }}</p>{% endif %}</div>
+<p class="sm" style="margin-top:10px">Gezählt sind Angebote, nicht Verkäufe. Quelle: {{ a.offers.quelle }}</p>{% if offers_gap %}
+<p class="sm">{{ offers_gap }}</p>{% endif %}{% endif %}</div>
 </div></section>
 
 <section class="band" id="daten"><div class="wrap">

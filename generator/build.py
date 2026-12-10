@@ -147,6 +147,17 @@ def compute_stats(a):
         S.update(offers_total=tot, offers_region=reg, offers_region_pct=round(reg / tot * 100), offers_houses=len(o["houses"]))
     return S, houses
 
+def offer_gaps(a, min_offers=3):
+    """Häuser aus `offers` mit mindestens `min_offers` Angeboten, aber ohne Los in `lots` (Name bis zum ersten Komma, z. B. „Wettmann“)."""
+    o = a.get("offers")
+    if not o: return []
+    key = lambda n: n.split(",")[0].strip().lower()
+    have = {key(l["house"]) for l in a["lots"]}
+    covered = lambda k: any(k == h or k.startswith(h + " ") or h.startswith(k + " ") for h in have)
+    return [(n.split(",")[0].strip(), c) for n, c, _ in o["houses"] if c >= min_offers and not covered(key(n))]
+
+def join_und(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " und " + xs[-1]
+
 MED_LABEL = {"lw": "Gemälde", "karton": "Gemälde", "papier": "Papierarbeiten", "druck": "Druckgrafik", "skulptur": "Skulpturen", "foto": "Fotografien"}
 
 def home_line(a, S):
@@ -318,11 +329,13 @@ def build_artist(a, env, strict=True):
     if o:
         m = max(h[1] for h in o["houses"])
         offers_html = "\n".join(f'<div class="hb"><span class="hn">{html.escape(n)}</span><span class="ht"><i class="{"nrw" if f else ""}" style="width:{c / m * 100:.1f}%"></i></span><span class="hv">{c}</span></div>' for n, c, f in o["houses"])
+    gaps = offer_gaps(a)
+    offers_gap = ("Ohne geprüfte Ergebnisse auf dieser Seite: " + join_und([f"{n} ({c} Angebote)" for n, c in gaps]) + ".") if gaps else ""
     strip = open(f"{GEN}/strips/{a['region']}.svg", encoding="utf-8").read()
     ymax = nice_max(max([l["hammer"] for l in sold] or [1000]) * 1.05)
     ctx = dict(a=A, S=S, lots=rows, houses=[(h, hc[h][0], hc[h][1]) for h in houses], strip=strip,
                ranges_house=ranges(None, gh, mx_h) if len(gh) > 1 else "", axis_house=axis(mx_h) if len(gh) > 1 else "",
-               ranges_main=ranges(None, gv, mx_v), axis_main=axis(mx_v), main=main, offers_html=offers_html,
+               ranges_main=ranges(None, gv, mx_v), axis_main=axis(mx_v), main=main, offers_html=offers_html, offers_gap=offers_gap,
                data_json=json.dumps(data_js, ensure_ascii=False).replace("</", "<\\/"), ymax=ymax, yticks=ticks_for(ymax),
                house_colors=json.dumps({h: hc[h][0] for h in houses}), house_shapes=json.dumps({h: hc[h][1] for h in houses}),
                lifespan=lifespan(a), copyright=copyright_line(a), base=BASE, style=open(f"{GEN}/artist_style.css.part", encoding="utf-8").read(),
