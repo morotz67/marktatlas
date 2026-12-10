@@ -475,7 +475,8 @@
    "slug": "caspar-david-friedrich",
    "name": "Caspar David Friedrich",
    "wave": 2,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-10T18:28:15Z"
   },
   {
    "slug": "carl-spitzweg",
