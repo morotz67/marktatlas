@@ -485,7 +485,8 @@
    "slug": "carl-spitzweg",
    "name": "Carl Spitzweg",
    "wave": 2,
-   "status": "open"
+   "status": "claimed",
+   "claimed_at": "2026-12-10T18:51:57Z"
   },
   {
    "slug": "adolph-menzel",
