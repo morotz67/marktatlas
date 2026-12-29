@@ -20,6 +20,15 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 - **robots.txt und Sperren respektieren.** Wenn ein Abruf abgelehnt wird, nicht umgehen (kein curl, kein Cache, kein Spiegel); andere Quelle nehmen.
 - **Nicht anfassen:** `site/kuenstler/max-clarenbach/` (handgebaut; Ausnahme: Aufgaben in `data/aufgaben.md`, die diese Seite ausdrücklich nennen), `generator/impressum.html`, `generator/datenschutz.html`, `site/impressum/`, `site/datenschutz/` (nur der Generator schreibt diese aus den Vorlagen).
 
+## Nachtfenster (seit 29.12.2026)
+
+Die Künstler-Läufe starten stündlich um :03 Uhr von Montag 22:03 bis Dienstag 8:03 Uhr (Europe/Berlin), jeder als eigener Lauf. Die Wochenveröffentlichung folgt dienstags um 9:23 Uhr. Ziel: im Fenster möglichst viele Künstler, bei unverändertem Qualitätsstandard. Qualität geht vor Anzahl.
+
+- Beim Start `TZ=Europe/Berlin date` notieren. Einen weiteren Künstler nur beginnen, wenn seit dem Start weniger als 35 Minuten vergangen sind; danach übernimmt der nächste Lauf. Nach 8:35 Uhr keinen neuen Künstler mehr beginnen.
+- Reicht das Suchbudget (rund 200 Websuchen je Lauf) nicht für einen weiteren Künstler, keinen mehr reservieren.
+- Schritt 1b (Aufgabe aus `data/aufgaben.md`) macht im Nachtfenster nur der erste Lauf um 22:03 Uhr, die anderen überspringen ihn.
+- Läufe können sich kurz überschneiden. Fremde Reservierungen unter 3 Stunden nie anfassen, sondern den nächsten freien Künstler nehmen. Meldet `git pull --rebase` Konflikte: in `data/log.md` beide Zeilen und in `data/queue.json` beide Einträge behalten; bei Dateien unter `site/` eine Seite wählen und `python3 generator/build.py` neu laufen lassen. Dann `git add` und `git rebase --continue`. Nie mit Gewalt pushen.
+
 ## Ablauf eines Laufs
 
 1. `git fetch origin && git checkout sammeln && git pull --rebase origin sammeln && git merge --no-edit origin/main` (holt Änderungen, die von Hand auf `main` kamen). `pip install jinja2 playwright --break-system-packages -q` falls nötig. Gibt die Zusammenführung Konflikte nur in `site/index.html` oder `site/sitemap.xml`: `git checkout --ours` für diese Dateien, `python3 generator/build.py`, `git add -A site`, `git commit --no-edit`.
@@ -42,7 +51,8 @@ Ein Lauf baut **eine** neue Künstlerseite (bei viel Restzeit eine zweite) und l
 3. `git checkout sammeln && git pull --rebase origin sammeln`, dann `python3 generator/selftest.py` und `python3 generator/build.py`. Ändert der Build Dateien, als `build: Wochenstand` auf `sammeln` committen und pushen. Bricht der Build ab: nichts veröffentlichen, Betreiber benachrichtigen.
 4. `git checkout main && git pull --rebase origin main && git merge --ff-only origin/sammeln`. Klappt kein Fast-Forward (jemand hat auf `main` committet): `git merge --no-edit origin/sammeln`, `python3 generator/build.py`, Ergebnis committen.
 5. `git push origin main` (ohne `[skip netlify]`). Danach `sammeln` auf denselben Stand bringen: `git checkout sammeln && git merge --ff-only main && git push origin sammeln`.
-6. Keine eigene Log-Zeile schreiben (wäre ein zusätzlicher Commit). Stattdessen den Betreiber kurz benachrichtigen: welche Künstler neu online gehen.
+6. **Online-Prüfung** (Netlify überspringt Builds ohne Fehlermeldung, wenn das Guthaben aufgebraucht ist, so am 8. und 13.12.2026). Zwei Minuten nach dem Push eine der neuen Künstlerseiten und `https://marktatlas.netlify.app/index.html` abrufen: Die Startseite muss dieselbe Zahl („N Künstler an M Orten“) zeigen wie `site/index.html`. Sonst bis zu dreimal im Abstand von fünf Minuten wiederholen (Abrufe werden bis zu 15 Minuten zwischengespeichert, daher jedes Mal einen neuen Zusatz wie `?v=2` anhängen). Sind Netlify-Werkzeuge verfügbar, den Status des letzten Builds nachsehen („skipped“ = nicht online). Bleibt die Seite alt: Betreiber mit Grund benachrichtigen, nicht erneut pushen.
+7. Keine eigene Log-Zeile schreiben (wäre ein zusätzlicher Commit). Stattdessen den Betreiber kurz benachrichtigen: welche Künstler neu online gehen.
 
 ## Recherche
 
